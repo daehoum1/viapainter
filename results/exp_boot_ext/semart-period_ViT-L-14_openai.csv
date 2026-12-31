@@ -1,0 +1,3 @@
+setting,backbone,baseline,role,mean,lo,hi,p_gt0
+semart-period,ViT-L-14_openai,CGPR,CGPR,10.56062521023653,8.558067065262629,12.639807296374064,1.0
+semart-period,ViT-L-14_openai,ZLaP,strongest,6.940082143323743,5.520579377250222,8.376933111838495,1.0

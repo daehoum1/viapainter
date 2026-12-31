@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a Netherlandish school painting looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A Netherlandish school painting typically features meticulous oil-glazed detail, richly textured fabrics, and luminous, almost jewel-like surfaces.\nIt often depicts domestic interiors with tiled floors, leaded windows, and everyday objects imbued with symbolic meaning.\nReligious altarpieces show elongated figures, gold leaf backgrounds, and intricate folds of drapery rendered with painstaking realism.\nLandscapes recede into hazy blue-green distances, often framed by dark foreground trees and winding rivers.\nPortraits present sitters in dark, somber attire against plain backgrounds, with extraordinary attention to facial texture and jewelry.\nStill lifes arrange fruit, flowers, and tableware with startling naturalism, subtle symbolism, and dramatic chiaroscuro lighting.\nGenre scenes capture peasant life, taverns, or markets with lively, crowded compositions and earthy color palettes.\nTriptychs unfold moralizing narratives across panels, blending realistic detail with fantastical, sometimes grotesque imagery.\nThe technique favors thin, transparent oil layers over precise underdrawing, achieving smooth, enamel-like finishes.\nCompositions balance realism and allegory, embedding hidden religious or moral messages within ordinary, richly detailed settings.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 447,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1319,
+   "webSearchRequests": 0,
+   "costUSD": 0.010278200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

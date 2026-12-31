@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what an Italian school painting looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A traditional Italian school painting features rich religious iconography, gold leaf backgrounds, and Renaissance-inspired composition.\nIt often depicts biblical scenes or Madonnas rendered with soft sfumato shading and warm earthy tones.\nExpect harmonious proportions, linear perspective, and idealized human figures reflecting classical humanist ideals.\nThe style typically blends vivid color palettes with meticulous anatomical detail and dramatic chiaroscuro lighting.\nMany examples showcase elegant drapery, serene facial expressions, and balanced symmetrical arrangements.\nIt commonly presents mythological or allegorical subjects framed by ornate architectural settings.\nThe brushwork tends toward smooth, polished surfaces with careful attention to naturalistic textures and depth.\nThese works often emphasize devotional themes, saints, and altarpiece formats meant for churches.\nA hallmark is the fusion of realism and idealism, capturing emotion through subtle gesture and posture.\nCompositions frequently use triangular arrangements, atmospheric perspective, and luminous, jewel-toned hues.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 374,
+   "cacheReadInputTokens": 2618,
+   "cacheCreationInputTokens": 1339,
+   "webSearchRequests": 0,
+   "costUSD": 0.0096236,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

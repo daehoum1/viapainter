@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of a Netherlandish school painting:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A young woman in a fur-trimmed gown stands before a dark, richly draped curtain, her hands folded serenely.\n\nAn elderly merchant counts coins at a cluttered table, illuminated by soft light from an unseen window.\n\nTwo children play with a small dog beside a hearth, their faces rendered in warm, glowing tones.\n\nA stern-faced burgher in black attire holds a pair of gloves, his ruff stiffly framing his neck.\n\nA still life of overripe fruit and wilting flowers hints at the fleeting nature of earthly pleasures.\n\nPeasants gather around a wooden table, sharing bread and ale beneath a low, timbered ceiling.\n\nA mother nurses her infant by candlelight, the scene suffused with quiet domestic devotion.\n\nShips crowd a bustling harbor under a pale, cloud-streaked sky rendered with meticulous precision.\n\nA skull rests atop a stack of books, a memento mori amid symbols of vanished worldly knowledge.\n\nAn unknown artist depicts a solemn Annunciation, angel and Virgin bathed in golden, otherworldly light.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 369,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0095022,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

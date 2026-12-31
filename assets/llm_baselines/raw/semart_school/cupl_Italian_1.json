@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify an Italian school painting?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for elongated figures, refined linear contours, and elegant decorative detailing typical of Italian workshops.\n\nExamine the use of egg tempera on wood panel with gold-leaf backgrounds, common before oil painting spread.\n\nCheck for a strong emphasis on perspective and geometric spatial construction rooted in Renaissance Florentine theory.\n\nNotice idealized, harmonious human proportions reflecting classical Greco-Roman influence.\n\nAssess the palette for luminous, warm colors and subtle sfumato blending characteristic of central Italian masters.\n\nStudy the composition for balanced, pyramidal groupings favored in Roman and Florentine altarpieces.\n\nLook for religious iconography rendered with serene, restrained emotional expression rather than dramatic gesture.\n\nCompare brushwork and glazing techniques to known regional schools like Venetian, Sienese, or Umbrian traditions.\n\nVerify provenance records, inscriptions, or workshop marks linking the piece to Italian guilds or patrons.\n\nConsult scholarly attribution through stylistic comparison, pigment analysis, and dendrochronology of the panel or canvas.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 381,
+   "cacheReadInputTokens": 2618,
+   "cacheCreationInputTokens": 1338,
+   "webSearchRequests": 0,
+   "costUSD": 0.0096896,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

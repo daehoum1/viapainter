@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what an Austrian school painting looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Rich, glossy oil surfaces with dramatic chiaroscuro reminiscent of Baroque masters like Rembrandt and Vermeer, reinterpreted through a modern lens.\nHyperrealistic figures rendered with meticulous, almost photographic precision, often set against dark, undefined backgrounds.\nSymbolic and mythological imagery blended with contemporary or surreal elements, creating dreamlike narrative scenes.\nWarm, earthy color palettes dominated by deep browns, golds, and muted reds that evoke Old Master traditions.\nElaborate compositions featuring nude or classically posed figures juxtaposed with anachronistic modern objects.\nA meticulous layering technique using glazes to achieve luminous skin tones and rich fabric textures.\nFantastical or grotesque elements woven into otherwise realistic settings, echoing the visionary tradition of Vienna Fantastic Realism.\nPrecise anatomical detail combined with theatrical lighting that spotlights the subject against shadowy voids.\nAllegorical themes exploring mortality, sensuality, and transformation, rendered with technical virtuosity.\nA polished, almost sculptural finish to figures, achieved through countless thin layers of paint built up over time.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 473,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1317,
+   "webSearchRequests": 0,
+   "costUSD": 0.0105302,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 51,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

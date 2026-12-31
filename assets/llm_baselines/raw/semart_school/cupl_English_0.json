@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what an English school painting looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A soft, muted countryside scene with rolling green hills, grazing sheep, and a quaint stone cottage under cloudy skies.\n\nA grand estate portrait showing manicured gardens, a manor house, and aristocrats in fine period dress strolling the grounds.\n\nA misty coastal view with cliffs, sailing ships, and gentle waves rendered in delicate, atmospheric brushwork.\n\nA hunting scene featuring horses, hounds, and gentlemen in red coats galloping across an open, foggy field.\n\nA tranquil river landscape with willow trees, a stone bridge, and small boats drifting beneath a pale, watercolor sky.\n\nA formal equestrian portrait of a noble horse standing proudly beside its owner on a manicured lawn.\n\nA pastoral farm scene with haystacks, wandering cattle, and golden afternoon light spilling across the fields.\n\nA romantic ruin painting depicting an ivy-covered abbey or castle set against a dramatic, stormy sky.\n\nA garden party composition with ladies in bonnets, parasols, and flowing dresses gathered beneath blooming trees.\n\nA woodland scene with dappled sunlight filtering through oak trees, a narrow dirt path, and distant grazing deer.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 413,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1314,
+   "webSearchRequests": 0,
+   "costUSD": 0.0099182,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

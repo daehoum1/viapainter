@@ -1,0 +1,119 @@
+[
+ {
+  "row": "Painter recognized",
+  "file": "theodore-gericault_portrait-of-a-kleptomaniac-1822.jpg",
+  "painter": "theodore gericault",
+  "true": "Realism",
+  "vanilla": "Baroque",
+  "ours": "Realism",
+  "top_painters": [
+   "Th\u00e9odore G\u00e9ricault",
+   "Jean-Auguste-Dominique Ingres",
+   "Eug\u00e8ne Carri\u00e8re"
+  ]
+ },
+ {
+  "row": "Painter recognized",
+  "file": "pierre-puvis-de-chavannes_the-sacred-wood-cherished-by-the-arts-and-the-muses-detail-1889-1.jpg",
+  "painter": "pierre puvis de chavannes",
+  "true": "Symbolism",
+  "vanilla": "Northern Renaissance",
+  "ours": "Symbolism",
+  "top_painters": [
+   "Pierre Puvis de Chavannes",
+   "William-Adolphe Bouguereau",
+   "Maxfield Parrish"
+  ]
+ },
+ {
+  "row": "Painter recognized",
+  "file": "pieter-de-hooch_woman-reading-a-letter-1664.jpg",
+  "painter": "pieter de hooch",
+  "true": "Baroque",
+  "vanilla": "Rococo",
+  "ours": "Baroque",
+  "top_painters": [
+   "Pieter de Hooch",
+   "Jean-L\u00e9on G\u00e9r\u00f4me",
+   "Vilhelm Hammersh\u00f8i"
+  ]
+ },
+ {
+  "row": "Painter not in KB",
+  "file": "paul-bril_coastal-landscape-1596.jpg",
+  "painter": "paul bril",
+  "true": "Baroque",
+  "vanilla": "Italian Renaissance",
+  "ours": "Baroque",
+  "top_painters": [
+   "Salvator Rosa",
+   "Jacopo Tintoretto",
+   "Lorenzo Lotto"
+  ]
+ },
+ {
+  "row": "Painter not in KB",
+  "file": "mykola-yaroshenko_the-prisoner-1878.jpg",
+  "painter": "mykola yaroshenko",
+  "true": "Realism",
+  "vanilla": "Symbolism",
+  "ours": "Realism",
+  "top_painters": [
+   "Carl Spitzweg",
+   "Godfried Schalcken",
+   "Honor\u00e9 Daumier"
+  ]
+ },
+ {
+  "row": "Painter not in KB",
+  "file": "benjamin-west_the-death-of-general-wolfe-1770.jpg",
+  "painter": "benjamin west",
+  "true": "Rococo",
+  "vanilla": "Baroque",
+  "ours": "Rococo",
+  "top_painters": [
+   "Nicolas de Largilli\u00e8re",
+   "Jean-Fran\u00e7ois de Troy",
+   "Th\u00e9odore G\u00e9ricault"
+  ]
+ },
+ {
+  "row": "Failure",
+  "file": "claude-lorrain_pastoral-landscape-1677.jpg",
+  "painter": "claude lorrain",
+  "true": "Rococo",
+  "vanilla": "Rococo",
+  "ours": "Baroque",
+  "top_painters": [
+   "Claude Lorrain",
+   "Jan Brueghel the Younger",
+   "Jan Brueghel the Elder"
+  ]
+ },
+ {
+  "row": "Failure",
+  "file": "arkhip-kuindzhi_forest-1887.jpg",
+  "painter": "arkhip kuindzhi",
+  "true": "Impressionism",
+  "vanilla": "Impressionism",
+  "ours": "Realism",
+  "top_painters": [
+   "Ivan Shishkin",
+   "Konstantin Korovin",
+   "Daniel Garber"
+  ]
+ },
+ {
+  "row": "Failure",
+  "file": "nikolaos-gyzis_the-spider-1884(1).jpg",
+  "painter": "nikolaos gyzis",
+  "true": "Art Nouveau Modern",
+  "vanilla": "Art Nouveau Modern",
+  "ours": "Impressionism",
+  "top_painters": [
+   "Paul C\u00e9sar Helleu",
+   "F\u00e9licien Rops",
+   "Giovanni Boldini"
+  ]
+ }
+]

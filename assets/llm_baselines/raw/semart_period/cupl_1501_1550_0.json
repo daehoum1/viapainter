@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a painting from 1501 to 1550 looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A richly glazed oil portrait with a dark background, soft sfumato shading, and a sitter's steady, enigmatic gaze.\nA High Renaissance altarpiece with a pyramidal composition of saints arranged around a serene Madonna and Child.\nA fresco depicting biblical scenes with idealized, muscular figures rendered in dynamic, twisting poses.\nA Northern European panel painting with meticulous detail, jewel-toned drapery, and a distant landscape through a window.\nA Venetian canvas glowing with warm color and loose brushwork, emphasizing light over precise outline.\nA mythological scene populated by graceful nude figures set within a lush, idealized pastoral landscape.\nA formal court portrait showing an aristocrat in richly patterned brocade against a plain, dark backdrop.\nA Mannerist composition with elongated figures, unnatural poses, and unusually cool, artificial coloring.\nA devotional triptych with gold-leaf accents, elongated saints, and a hierarchical, symmetrical arrangement.\nAn allegorical work dense with symbolic objects, muted earth tones, and a hazy atmospheric perspective.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 388,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.009700199999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

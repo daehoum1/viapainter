@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a painting from 1401 to 1450 looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A richly gilded egg-tempera panel showing a serene Madonna and Child with stiff drapery folds and a shimmering gold-leaf background.\nAn International Gothic altarpiece filled with elongated, graceful figures in flowing robes against a decorative, pattern-like landscape.\nA tender fresco depicting saints with delicate, linear outlines and soft pastel colors typical of early Sienese painting.\nAn intimate Northern European oil panel with astonishing surface detail, jewel-like colors, and a convincing sense of enclosed interior space.\nA devotional diptych with elongated faces, almond eyes, and abundant gold ornamentation surrounding sacred figures.\nA newly perspectival Florentine fresco where architecture recedes convincingly and figures gain sculptural, three-dimensional weight.\nA crowded narrative scene combining medieval flatness with emerging naturalism, blending gold backgrounds and modeled human forms.\nA small private portrait rendered in oil, showing crisp linear precision and a meticulously detailed brocade costume.\nA biblical scene painted with luminous, jewel-toned pigments and graceful, curving lines reminiscent of manuscript illumination.\nA large polyptych with saints in separate gilded compartments, each rendered with quiet dignity and formal symmetry.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 438,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.0102002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

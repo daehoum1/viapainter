@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a Hungarian school painting\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A faded oil painting shows children in a rustic Hungarian classroom, sunlight streaming through tall windows onto worn wooden desks.\nThe artwork depicts a stern teacher standing before a chalkboard while village students in traditional dress listen attentively.\nA sepia-toned scene captures barefoot children clustered around a single textbook in a modest countryside Hungarian schoolhouse.\nThe painting portrays a crowded 19th-century classroom with a wood stove, peeling plaster walls, and rows of attentive pupils.\nAn impressionistic canvas shows girls in embroidered pinafores reciting lessons under a portrait of a national hero on the wall.\nThe image reveals a dim, candlelit interior where a priest-teacher instructs young boys from a large leather-bound book.\nA folk-art style painting depicts a one-room school in the Hungarian plains, complete with a map of the kingdom on the wall.\nThe composition highlights a young girl at a blackboard solving arithmetic while classmates in kerchiefs watch curiously.\nA muted watercolor captures children napping over their slates during a hot afternoon in a rural Hungarian classroom.\nThe painting shows a proud teacher holding a pointer beside a chart, framed by children in coarse linen school uniforms.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 485,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1321,
+   "webSearchRequests": 0,
+   "costUSD": 0.0106662,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 61,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

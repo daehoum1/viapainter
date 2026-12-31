@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Q: What are useful visual features for distinguishing a lemur in a photo?\nA: There are several useful visual features to tell there is a lemur in a photo:\n- four-limbed primate\n- black, grey, white, brown, or red-brown\n- wet and hairless nose with curved nostrils\n- long tail\n- large eyes\n- furry bodies\n- clawed hands and feet\n\nQ: What are useful visual features for distinguishing a television in a photo?\nA: There are several useful visual features to tell there is a television in a photo:\n- electronic device\n- black or grey\n- a large, rectangular screen\n- a stand or mount to support the screen\n- one or more speakers\n- a power cord\n- input ports for connecting to other devices\n- a remote control\n\nQ: What are useful features for distinguishing a Hungarian school painting in a photo?\nA: There are several useful visual features to tell there is a Hungarian school painting in a photo:\n-\n",
+ "result": "- oil on canvas texture\n- rich, warm color palette\n- realistic or academic style figures\n- rural or pastoral landscape scenes\n- depictions of peasant life or folk traditions\n- ornate gilded frame\n- muted earth tones (brown, green, ochre)\n- soft, atmospheric lighting\n- portraits with traditional Hungarian clothing\n- 19th or early 20th century artistic style\n- brushwork typical of Impressionism or Realism\n- signature in the lower corner",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 188,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1558,
+   "webSearchRequests": 0,
+   "costUSD": 0.0086442,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 23,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

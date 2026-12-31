@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a German school painting looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Muted earth tones depict a tidy classroom with rows of wooden desks and a chalkboard covered in neat cursive script.\nA stern-faced teacher stands before attentive children in simple uniforms, evoking early twentieth-century German discipline.\nSoft natural light streams through tall windows onto students bent over slates and inkwells in a rustic village schoolhouse.\nExpressionist brushstrokes exaggerate the children's wide eyes and elongated limbs, capturing tension within the strict classroom setting.\nA folk-art style scene shows barefoot pupils reciting lessons beneath a portrait of a historical German ruler.\nDark, moody oils portray a candlelit schoolroom where a teacher looms with a switch over frightened students.\nBright, naive brushwork renders cheerful children singing together around an upright piano in a sunlit classroom.\nThe painting's Biedermeier charm shows orderly rows of girls in aprons stitching samplers under a governess's watchful eye.\nBauhaus-inspired geometry reduces the schoolroom to clean lines, primary colors, and abstracted figures at their desks.\nA nostalgic genre painting captures boys in lederhosen whispering secrets while the schoolmaster's back is turned at the blackboard.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 424,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1314,
+   "webSearchRequests": 0,
+   "costUSD": 0.010028200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a painting from 1351 to 1400 looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A gilded egg-tempera panel shows an elongated Madonna and Child against a flat gold background, hallmarks of Sienese International Gothic style.\n\nRigid, hierarchical figures with stern expressions stand in shallow gold niches, reflecting lingering Byzantine influence in altarpiece design.\n\nFresco cycles on church walls depict biblical narratives in muted earth tones, with simplified architecture and crowded, gesturing figures.\n\nA tempera diptych features saints with delicate linear drapery folds, pale elongated faces, and haloed heads rimmed in punched gold leaf.\n\nBright ultramarine and vermilion pigments color a Crucifixion scene, its figures stylized and emotionally expressive despite limited spatial depth.\n\nA small devotional panel shows the Madonna enthroned, surrounded by angels, painted with meticulous tooled gold ornamentation and jewel-toned robes.\n\nGiottesque influence appears in modeled, weighty figures set within tentative architectural spaces suggesting early experiments with three-dimensional form.\n\nA polyptych altarpiece divides saints into separate gilded compartments, each figure static, iconic, and rendered with fine decorative patterning.\n\nManuscript-like precision marks a narrative predella panel, its tiny figures enacting saints' lives against gold or deep blue backgrounds.\n\nA Northern European panel painting shows courtly, elegant figures in flowing robes, reflecting the refined elongation typical of International Gothic taste.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 502,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 560,
+   "webSearchRequests": 0,
+   "costUSD": 0.007792199999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

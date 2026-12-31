@@ -1,0 +1,17 @@
+{
+ "dataset": "wikiart",
+ "dataset_artists": 1731,
+ "artists_resolved": 1682,
+ "kb_entities": 2923,
+ "removed_by_qid": 801,
+ "removed_by_string_only": 8,
+ "kb_after_entity_removal": 2114,
+ "residual_exact": 0,
+ "residual_tokens": 7,
+ "residual_initial": 16,
+ "residual_contain": 26,
+ "residual_fuzzy": 20,
+ "residual_surname": 209,
+ "kb_after_lexical": 2058,
+ "kb_after_surname": 1876
+}

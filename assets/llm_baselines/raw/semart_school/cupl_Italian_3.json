@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of an Italian school painting\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A Renaissance fresco shows a haloed Madonna and Child surrounded by kneeling saints in gold-leafed robes.\n\nThe painting depicts a bustling piazza scene with merchants, pigeons, and terracotta rooftops under a warm Tuscan sky.\n\nA dramatic Baroque canvas captures Saint Sebastian pierced by arrows, his muscular body illuminated against a dark background.\n\nThe artwork portrays a serene countryside villa with cypress trees lining a dusty road toward distant hills.\n\nA richly detailed altarpiece features the Last Supper, with Christ and the apostles seated at a long wooden table.\n\nThe image shows a Venetian canal scene with gondolas gliding past pastel-colored buildings reflected in still water.\n\nA tender Piet\u00e0 painting depicts the Virgin Mary cradling the lifeless body of Christ with sorrowful, tear-streaked eyes.\n\nThe fresco illustrates cherubic angels floating among swirling clouds beneath an ornate cathedral dome ceiling.\n\nA still life composition arranges ripe grapes, wine, and bread on a marble table, symbolizing abundance and faith.\n\nThe canvas presents a noblewoman in an elaborate silk gown, posed formally against a dark, textured backdrop.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 425,
+   "cacheReadInputTokens": 2618,
+   "cacheCreationInputTokens": 1342,
+   "webSearchRequests": 0,
+   "costUSD": 0.0101456,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

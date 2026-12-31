@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a painting from 1751 to 1800 looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Rich impasto brushwork in warm earth tones depicts an aristocratic subject in powdered wig amid classical drapery.\n\nA pastoral landscape unfolds with soft, feathery clouds, grazing sheep, and idealized rustic figures at leisure.\n\nElegant Rococo swirls of pastel pink and blue frame a playful garden scene with cherubs and silk-clad lovers.\n\nA formal portrait shows a stern nobleman in dark velvet, illuminated by a single dramatic light source against shadow.\n\nDelicate still-life arrangements of porcelain, fruit, and flowers glisten under a soft, diffused golden light.\n\nNeoclassical austerity emerges with clean lines, marble columns, and a mythological scene rendered in muted, dignified colors.\n\nA bustling harbor scene captures ships under billowing sails, painted with meticulous detail and atmospheric perspective.\n\nGenre painting portrays everyday domestic life, with candlelit interiors and finely rendered textures of fabric and wood.\n\nGrand historical battle scenes unfold with sweeping diagonal compositions, smoke, and heroic figures caught mid-action.\n\nA tender family portrait glows with warm lamplight, children in lace collars, and a subtly religious undertone of devotion.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 425,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.0100702,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

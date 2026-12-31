@@ -1,0 +1,16 @@
+setting,backbone,seed,method,bacc
+semart-period,SigLIP,42,Ours,0.392774782978041
+semart-period,SigLIP,42,CGPR,0.2846726249062653
+semart-period,SigLIP,42,ZLaP,0.3045436608930107
+semart-period,SigLIP,43,Ours,0.4286429965018776
+semart-period,SigLIP,43,CGPR,0.29133904993948145
+semart-period,SigLIP,43,ZLaP,0.3145470814795137
+semart-period,SigLIP,44,Ours,0.4167654702047197
+semart-period,SigLIP,44,CGPR,0.30119000087324943
+semart-period,SigLIP,44,ZLaP,0.3177136589799036
+semart-period,SigLIP,45,Ours,0.4149346530749509
+semart-period,SigLIP,45,CGPR,0.28864826518977216
+semart-period,SigLIP,45,ZLaP,0.3117167270838673
+semart-period,SigLIP,46,Ours,0.40992423798998145
+semart-period,SigLIP,46,CGPR,0.28917843849565195
+semart-period,SigLIP,46,ZLaP,0.31298098957076087

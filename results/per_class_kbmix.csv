@@ -1,0 +1,36 @@
+dataset,style,vanilla,ours,gain
+mp100k,Abstract Expressionism,59.43,78.54,19.11
+mp100k,Art Informel,7.86,9.15,1.29
+mp100k,Art Nouveau (Modern),24.14,40.68,16.54
+mp100k,Baroque,11.91,52.2,40.29
+mp100k,Cubism,71.7,71.45,-0.24
+mp100k,Early Renaissance,48.21,78.0,29.79
+mp100k,Expressionism,14.81,39.87,25.06
+mp100k,High Renaissance,13.87,10.58,-3.3
+mp100k,Impressionism,58.07,52.63,-5.44
+mp100k,Mannerism (Late Renaissance),43.74,58.37,14.63
+mp100k,Naïve Art (Primitivism),26.86,45.75,18.89
+mp100k,Neoclassicism,27.31,33.59,6.28
+mp100k,Northern Renaissance,19.73,54.6,34.87
+mp100k,Post-Impressionism,32.16,42.18,10.03
+mp100k,Realism,14.8,42.08,27.28
+mp100k,Rococo,40.11,40.62,0.51
+mp100k,Romanticism,39.29,37.67,-1.62
+mp100k,Surrealism,35.13,53.25,18.13
+mp100k,Symbolism,10.29,39.38,29.09
+mp100k,Ukiyo-e,96.68,96.73,0.04
+wikiart,Abstract Expressionism,44.23,68.41,24.18
+wikiart,Art Nouveau Modern,31.23,48.21,16.99
+wikiart,Baroque,24.87,57.65,32.78
+wikiart,Cubism,79.61,77.34,-2.26
+wikiart,Expressionism,15.14,36.14,21.01
+wikiart,Impressionism,50.07,34.92,-15.14
+wikiart,Italian Renaissance,64.69,63.79,-0.9
+wikiart,Minimalism,80.45,91.27,10.82
+wikiart,Northern Renaissance,55.49,61.93,6.44
+wikiart,Pointillism,73.54,84.97,11.43
+wikiart,Pop Art,34.37,69.85,35.48
+wikiart,Post Impressionism,39.73,30.64,-9.09
+wikiart,Realism,31.9,45.56,13.66
+wikiart,Rococo,60.73,72.07,11.34
+wikiart,Symbolism,20.97,40.79,19.81

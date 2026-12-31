@@ -1,0 +1,146 @@
+{
+ "_meta": {
+  "model": "claude-sonnet-5",
+  "system_prompt": "Complete the text the user provides. Output only the continuation, nothing else.",
+  "category_strings": {
+   "High Renaissance": "High Renaissance painting",
+   "Impressionism": "Impressionism painting",
+   "Dutch Golden Age": "Dutch Golden Age painting",
+   "Romanticism": "Romanticism painting",
+   "Mannerism": "Mannerism painting",
+   "Baroque": "Baroque painting",
+   "Art Nouveau": "Art Nouveau painting",
+   "Rococo": "Rococo painting",
+   "Neoclassicism": "Neoclassicism painting",
+   "Realism": "Realism painting",
+   "Post-Impressionism": "Post-Impressionism painting"
+  },
+  "cupl_wrapper": "{q}\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering."
+ },
+ "High Renaissance": [
+  "religious or mythological subject matter",
+  "balanced, symmetrical composition",
+  "realistic human anatomy and proportions",
+  "use of linear perspective and depth",
+  "soft transitions between light and shadow (sfumato)",
+  "rich, warm color palette",
+  "classical architectural elements (columns, arches, domes)",
+  "serene or idealized facial expressions",
+  "fresco or oil-on-panel technique",
+  "pyramidal or triangular grouping of figures",
+  "muted or aged varnish tone",
+  "drapery with naturalistic folds"
+ ],
+ "Impressionism": [
+  "visible brushstrokes",
+  "vibrant, unblended colors",
+  "soft or blurred edges",
+  "outdoor scenes with natural light",
+  "depictions of everyday life or landscapes",
+  "emphasis on light and its changing qualities",
+  "lack of fine detail",
+  "painted with a sense of movement or spontaneity"
+ ],
+ "Dutch Golden Age": [
+  "oil painting on canvas or wood panel",
+  "realistic, detailed rendering of subjects",
+  "dramatic use of light and shadow (chiaroscuro)",
+  "dark, muted background tones",
+  "domestic scenes, portraits, still lifes, or landscapes",
+  "fine attention to texture (fabric, glass, metal)",
+  "subdued, earthy color palette",
+  "ornate period clothing or furnishings",
+  "symbolic or moralistic objects (skulls, flowers, hourglasses)",
+  "visible brushwork and layered glazes"
+ ],
+ "Romanticism": [
+  "soft, dreamy, or hazy lighting",
+  "dramatic, emotional, or turbulent scenes",
+  "vivid, rich colors",
+  "natural landscapes, such as mountains, seas, or storms",
+  "exotic or historical settings",
+  "figures shown as small in comparison to grand nature",
+  "loose, expressive brushstrokes",
+  "themes of nostalgia, mystery, or the sublime"
+ ],
+ "Mannerism": [
+  "painted or drawn image",
+  "elongated, exaggerated body proportions",
+  "twisted or contorted poses (figura serpentinata)",
+  "crowded, ambiguous, or shallow spatial composition",
+  "vivid, sometimes acidic or unnatural color palette",
+  "dramatic, unnatural lighting contrasts",
+  "small heads relative to elongated limbs",
+  "ornate, elaborate costumes or drapery",
+  "theatrical or artificial-looking gestures and expressions",
+  "classical or religious subject matter with stylized, non-naturalistic rendering"
+ ],
+ "Baroque": [
+  "rich, deep colors with strong contrast between light and dark areas",
+  "dramatic use of light and shadow (chiaroscuro)",
+  "realistic, detailed human figures and dynamic poses",
+  "ornate, elaborate compositions",
+  "religious, mythological, or historical subject matter",
+  "heavy use of gold, red, and brown tones",
+  "dark or muted backgrounds",
+  "oil on canvas texture",
+  "emotional or theatrical expressions on subjects' faces",
+  "swirling drapery and rich fabric details"
+ ],
+ "Art Nouveau": [
+  "painting or illustration",
+  "flowing, curvilinear lines and organic, whiplash curves",
+  "floral, vine, and plant-inspired motifs",
+  "stylized female figures with long, flowing hair",
+  "muted, natural color palette with occasional gold accents",
+  "decorative, ornamental borders or framing",
+  "flat, two-dimensional composition",
+  "elegant, elongated forms and figures"
+ ],
+ "Rococo": [
+  "ornate, curved, and asymmetrical gold frames",
+  "pastel color palette (soft pinks, blues, greens)",
+  "scenes of aristocratic leisure, romance, or mythology",
+  "soft, delicate brushwork",
+  "elaborate, flowing drapery on figures",
+  "cherubs or cupids",
+  "lush gardens, foliage, or pastoral landscapes",
+  "ornamental, decorative details (scrollwork, shells, flowers)",
+  "figures in elegant, playful poses",
+  "diffused, soft lighting"
+ ],
+ "Neoclassicism": [
+  "classical Greek and Roman subject matter, such as mythology or history",
+  "balanced, symmetrical composition",
+  "smooth, polished brushwork with minimal visible texture",
+  "clear, precise lines and defined contours",
+  "muted or restrained color palette",
+  "figures in idealized, statuesque poses",
+  "draped clothing resembling classical togas",
+  "architectural elements like columns or classical buildings",
+  "dramatic lighting emphasizing form and depth",
+  "emphasis on order, reason, and moral seriousness over emotion"
+ ],
+ "Realism": [
+  "realistic, detailed depiction of subjects",
+  "naturalistic colors and lighting",
+  "fine, smooth brushstrokes with minimal visible texture",
+  "accurate proportions and perspective",
+  "everyday, ordinary subject matter (people, landscapes, still life)",
+  "absence of idealization or exaggeration",
+  "attention to shadow, depth, and three-dimensionality",
+  "muted or earthy color palette",
+  "lifelike skin tones and textures",
+  "careful rendering of light and reflection on surfaces"
+ ],
+ "Post-Impressionism": [
+  "visible brushstrokes with bold, distinct texture",
+  "bright, vivid, and often non-naturalistic colors",
+  "geometric or simplified shapes and forms",
+  "thick application of paint (impasto)",
+  "outlines or contours around objects",
+  "pointillist dots or patterns in some works",
+  "landscapes, still lifes, or portraits as common subjects",
+  "painted on canvas, often displayed with a frame"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a Hungarian school painting?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for muted, earthy color palettes often inspired by rural Hungarian landscapes and folk traditions.\n\nNotice thick, expressive brushstrokes reminiscent of the Nagyb\u00e1nya artist colony style.\n\nCheck for depictions of Hungarian peasant life, market scenes, or traditional village architecture.\n\nLook for signatures of known Hungarian painters like Munk\u00e1csy, Csontv\u00e1ry, or Rippl-R\u00f3nai.\n\nIdentify motifs from Hungarian folk art, such as embroidery patterns or traditional costumes.\n\nExamine the light quality, as many Hungarian plein-air painters emphasized natural Pannonian sunlight.\n\nLook for Puszta (Great Hungarian Plain) landscapes featuring vast skies and grazing livestock.\n\nCheck for Hungarian-language inscriptions or gallery stamps on the back of the canvas.\n\nConsider the historical period, since many Hungarian works reflect 19th\u201320th century nationalist romanticism.\n\nConsult provenance records or auction house documentation confirming Hungarian origin.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 351,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1317,
+   "webSearchRequests": 0,
+   "costUSD": 0.009310200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

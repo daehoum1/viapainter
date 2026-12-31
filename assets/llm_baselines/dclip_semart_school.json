@@ -1,0 +1,136 @@
+{
+ "_meta": {
+  "model": "claude-sonnet-5",
+  "system_prompt": "Complete the text the user provides. Output only the continuation, nothing else.",
+  "category_strings": {
+   "Italian": "Italian school painting",
+   "Dutch": "Dutch school painting",
+   "French": "French school painting",
+   "Flemish": "Flemish school painting",
+   "German": "German school painting",
+   "Spanish": "Spanish school painting",
+   "English": "English school painting",
+   "Netherlandish": "Netherlandish school painting",
+   "Austrian": "Austrian school painting",
+   "Hungarian": "Hungarian school painting"
+  },
+  "cupl_wrapper": "{q}\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering."
+ },
+ "Italian": [
+  "2D flat artwork",
+  "egg tempera or oil paint on wood panel or canvas",
+  "gold leaf background or halo details",
+  "religious subject matter (Madonna, saints, biblical scenes)",
+  "elongated figures with stylized, graceful poses",
+  "muted or jewel-toned color palette (deep reds, blues, golds)",
+  "linear perspective or shallow spatial depth",
+  "ornate frame, often arched or gilded",
+  "fine, precise brushwork with minimal visible texture",
+  "symbolic objects (lilies, halos, drapery folds)"
+ ],
+ "Dutch": [
+  "oil on canvas or wood panel texture",
+  "dark, muted background with dramatic lighting (chiaroscuro)",
+  "domestic interior scenes or still life subjects",
+  "realistic, detailed rendering of everyday objects",
+  "rich, warm color palette with deep browns and golds",
+  "subjects like merchants, households, or genre scenes",
+  "ornate gilded frame",
+  "subtle symbolism in objects (skulls, flowers, glassware)",
+  "soft, diffused natural light from a window",
+  "fine brushwork with attention to texture and fabric folds"
+ ],
+ "French": [
+  "oil paint on canvas",
+  "ornate gilded frame",
+  "soft, muted color palette",
+  "realistic, detailed brushwork",
+  "classical or historical subject matter",
+  "figures in period clothing",
+  "balanced, symmetrical composition",
+  "rich use of light and shadow (chiaroscuro)",
+  "pastoral or courtly scenery",
+  "signature or inscription in the corner"
+ ],
+ "Flemish": [
+  "oil paint on wood panel or canvas",
+  "highly detailed and realistic textures",
+  "rich, deep colors with subtle gradations",
+  "meticulous attention to light and shadow",
+  "domestic or religious scenes",
+  "fine detail in fabrics, jewelry, and household objects",
+  "landscapes visible through windows",
+  "symbolic objects (skulls, flowers, mirrors)",
+  "portraits with dark, neutral backgrounds",
+  "glossy, smooth finish from oil glazing techniques"
+ ],
+ "German": [
+  "oil on canvas or wood panel texture",
+  "dark, muted color palette with rich shadows",
+  "religious, portrait, or landscape subject matter",
+  "ornate gilded frame",
+  "visible brushstrokes and craquelure (aged cracking)",
+  "meticulous detail and realism, especially in figures",
+  "warm varnish tone or yellowed patina",
+  "Gothic, Renaissance, or Romantic stylistic elements"
+ ],
+ "Spanish": [
+  "oil on canvas",
+  "dark, muted color palette",
+  "religious or portrait subject matter",
+  "dramatic use of light and shadow (chiaroscuro)",
+  "ornate gilded frame",
+  "visible brushstrokes",
+  "aged or cracked varnish",
+  "somber or solemn facial expressions"
+ ],
+ "English": [
+  "oil on canvas texture",
+  "ornate gilded frame",
+  "muted or earthy color palette",
+  "pastoral or countryside landscape",
+  "portraits of aristocratic figures",
+  "horses, dogs, or hunting scenes",
+  "soft, realistic lighting",
+  "visible brushstrokes",
+  "classical or period clothing",
+  "rural estates, gardens, or manor houses in background"
+ ],
+ "Netherlandish": [
+  "muted, dark color palette with rich blacks and browns",
+  "oil paint on wood panel",
+  "highly detailed, realistic textures",
+  "domestic or religious interior scenes",
+  "meticulous attention to small objects and symbolism",
+  "soft, diffused lighting",
+  "fine linear detail and precision",
+  "landscapes visible through windows",
+  "portraits with dark, plain backgrounds"
+ ],
+ "Austrian": [
+  "oil on canvas texture",
+  "dark, muted color palette",
+  "ornate gilded frame",
+  "religious or portrait subject matter",
+  "rich, deep browns and golds",
+  "realistic, detailed rendering of figures",
+  "dramatic lighting and shadow (chiaroscuro)",
+  "formal, posed composition",
+  "aged, varnished appearance",
+  "classical or biblical iconography"
+ ],
+ "Hungarian": [
+  "oil on canvas texture",
+  "rich, warm color palette",
+  "realistic or academic style figures",
+  "rural or pastoral landscape scenes",
+  "depictions of peasant life or folk traditions",
+  "ornate gilded frame",
+  "muted earth tones (brown, green, ochre)",
+  "soft, atmospheric lighting",
+  "portraits with traditional Hungarian clothing",
+  "19th or early 20th century artistic style",
+  "brushwork typical of Impressionism or Realism",
+  "signature in the lower corner"
+ ]
+}

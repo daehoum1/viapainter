@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a Dutch school painting?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for the characteristic domestic interior scenes with tiled floors, leaded windows, and soft northern light typical of the Dutch Golden Age.\n\nCheck for meticulous realism in textures like fabric, metal, and glass, a hallmark of Dutch technical skill.\n\nExamine the subject matter for genre scenes of everyday life such as taverns, kitchens, or family gatherings.\n\nLook for still life elements featuring flowers, fruit, or \"vanitas\" symbols like skulls and hourglasses.\n\nNotice the muted, earthy palette often used, contrasted with a single bright focal color like ultramarine or red.\n\nCheck for a signature or monogram, as many Dutch masters like Vermeer or Steen signed their works distinctly.\n\nLook at the panel or canvas support and craquelure pattern, which can indicate age and regional production methods.\n\nIdentify recurring motifs like Delftware pottery, oriental rugs, or maps hanging on walls.\n\nConsult provenance records and auction house catalogs for attribution to known 17th-century Dutch guilds or workshops.\n\nUse technical analysis like infrared reflectography or pigment testing to confirm materials consistent with Dutch Golden Age painting practices.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 400,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1316,
+   "webSearchRequests": 0,
+   "costUSD": 0.0097962,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

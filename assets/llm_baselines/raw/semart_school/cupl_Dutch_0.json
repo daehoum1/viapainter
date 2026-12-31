@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a Dutch school painting looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A Dutch school painting often depicts a dim interior with figures gathered around a table lit by soft window light.\n\nIt typically shows a tranquil landscape with low horizons, windmills, and vast cloud-filled skies.\n\nMany feature meticulously arranged still lifes of fruit, flowers, and glassware rendered with striking realism.\n\nDomestic genre scenes showing women engaged in quiet household tasks are a common subject.\n\nGroup portraits of guild members or civic guards arranged in formal, dignified poses appear frequently.\n\nSeascapes with sailing ships navigating choppy waters under dramatic skies are a recurring theme.\n\nSubtle chiaroscuro lighting creates a warm, intimate atmosphere within modest, well-furnished rooms.\n\nVillage scenes bustling with peasants drinking, dancing, or celebrating at taverns are typical.\n\nVanitas symbols like skulls, hourglasses, and wilting flowers convey themes of mortality and time.\n\nRich, muted color palettes with careful attention to texture and everyday detail define the style.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 540,
+   "outputTokens": 351,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.00459,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

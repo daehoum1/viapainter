@@ -1,0 +1,50 @@
+{
+ "High Renaissance": [
+  "Leonardo da Vinci's Last Supper",
+  "Raphael's serene Madonna compositions",
+  "Michelangelo's Sistine Chapel ceiling figures"
+ ],
+ "Impressionism": [
+  "Claude Monet's Impression Sunrise",
+  "Pierre-Auguste Renoir's dance and café scenes"
+ ],
+ "Dutch Golden Age": [
+  "Vermeer's serene rooms with soft window light"
+ ],
+ "Romanticism": [
+  "Stormy skies and wild seascapes",
+  "Sublime, awe-inspiring natural landscapes",
+  "Emotionally charged, dynamic diagonal composition",
+  "Solitary figures dwarfed by nature",
+  "Rich, saturated, moody color palette",
+  "Ruins, moonlight, and mist-shrouded scenes"
+ ],
+ "Mannerism": [
+  "Contorted, straining muscular poses"
+ ],
+ "Baroque": [
+  "Ornate drapery with heavy folds",
+  "Caravaggio's candlelit chiaroscuro figures"
+ ],
+ "Art Nouveau": [
+  "stylized peacock and iris motifs",
+  "Alphonse Mucha decorative posters",
+  "Gustav Klimt gilded figures"
+ ],
+ "Rococo": [
+  "Jean-Honoré Fragonard's The Swing",
+  "Antoine Watteau's dreamy pastoral scenes"
+ ],
+ "Neoclassicism": [
+  "Togas, columns, and classical architecture"
+ ],
+ "Realism": [
+  "Dramatic natural light and shadow",
+  "Detailed textures of skin and fabric",
+  "Balanced traditional perspective composition"
+ ],
+ "Post-Impressionism": [
+  "Van Gogh's Starry Night swirls",
+  "Cézanne's faceted apples and mountains"
+ ]
+}

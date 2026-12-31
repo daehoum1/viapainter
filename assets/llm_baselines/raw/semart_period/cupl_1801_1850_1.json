@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a painting from 1801 to 1850?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for Empire, Regency, or early Romantic-era stylistic traits like bold color and dramatic composition.\nCheck for Napoleonic-era costume, military uniforms, or Neoclassical dress in the subjects depicted.\nExamine brushwork transitioning from Neoclassical precision toward looser, more emotional Romantic techniques.\nLook for signatures, dates, or inscriptions directly on the canvas or frame from that period.\nAnalyze the canvas weave, stretcher construction, and wood panel type typical of early 19th-century materials.\nConsult provenance records, auction history, or gallery documentation tracing ownership back to that era.\nIdentify pigments used, since certain synthetic colors weren't invented until after 1850.\nCompare stylistic elements to known works by artists active during that specific half-century window.\nLook for period-appropriate subject matter like Romantic landscapes, historical scenes, or early photography influence.\nHave the painting authenticated by an art historian using X-ray, infrared, or craquelure pattern analysis.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 344,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0092522,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

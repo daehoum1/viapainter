@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a painting from 1801 to 1850\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A grand oil portrait of a stern nobleman in a dark velvet coat, standing beside an ornate marble column and heavy drapery.\nA moody Romantic seascape showing a small ship battling towering waves under a bruised, stormy sky.\nA serene pastoral landscape with grazing sheep, a winding stream, and golden late-afternoon light filtering through oak trees.\nA dramatic historical battle scene with mounted soldiers, smoke, and a fallen flag amid chaotic hand-to-hand combat.\nAn intimate domestic interior showing a woman in an empire-waist gown reading a letter by candlelight.\nA neoclassical mythological scene depicting gods and nymphs draped in flowing white fabric on a sunlit hillside.\nA somber deathbed scene rendered in dark tones, with grieving figures gathered around a pale, dying subject.\nA vibrant marketplace painting crowded with peasants, baskets of produce, and a church spire rising in the background.\nA moonlit ruin of a Gothic abbey, ivy-covered stones glowing faintly beneath a silvery, clouded sky.\nA tender family portrait of a mother and children in modest dress, seated in a simply furnished parlor.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 442,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1324,
+   "webSearchRequests": 0,
+   "costUSD": 0.0102482,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 34,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a Hungarian school painting looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A muted color palette of browns and creams depicts children in wooden desks facing a chalkboard.\n\nA folk-art style painting shows a rural schoolroom with a stern teacher and rows of attentive students.\n\nThe scene features a crucifix on the wall above a blackboard covered in Hungarian script.\n\nSunlight streams through small windows onto peasant children dressed in traditional embroidered clothing.\n\nA naive-art composition shows barefoot village children clutching slates and primers.\n\nThe painting captures a one-room schoolhouse with a wood stove and simple benches.\n\nChildren with braided hair and patched clothes sit attentively before an elderly instructor.\n\nEarthy tones and folk motifs frame a scene of rural Hungarian education from the early 1900s.\n\nA teacher points to a map of Hungary while students watch from crowded wooden rows.\n\nThe artwork depicts a modest classroom with religious icons, exposed beams, and worn textbooks.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 309,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1318,
+   "webSearchRequests": 0,
+   "costUSD": 0.0088942,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

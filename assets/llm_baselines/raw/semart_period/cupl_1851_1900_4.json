@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of a painting from 1851 to 1900:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A woman in a flowing silk gown stands beside a marble balustrade overlooking a misty garden.\nA weathered fisherman mends his nets on the shore as fog rolls in over the harbor.\nTwo children chase a hoop across a sunlit village square lined with thatched cottages.\nAn elegant gentleman in a top hat converses with a lady beneath blossoming cherry trees.\nA shepherdess rests among grazing sheep on a hillside beneath a golden evening sky.\nPeasants gather wheat in a sun-drenched field as clouds gather on the horizon.\nA still life of ripe fruit, wine, and porcelain arranged upon a richly draped table.\nA cavalry officer on horseback surveys a smoke-filled battlefield at dawn.\nA young mother cradles her infant beside a flickering hearth in a dim cottage room.\nFishing boats drift on a calm river as the sun sets behind distant church spires.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 310,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.0089202,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

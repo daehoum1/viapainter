@@ -1,0 +1,8 @@
+ENTITY_LEXICAL=1 scripts/exp_confirm.py wikiart ViT-L-14_openai 'Vanilla,DCLIP,CuPL,WaffleCLIP,CHiLS,Ours (inductive),kNN-SP,ZLaP,DCLIP+ZLaP,CuPL+ZLaP,CGPR,Ours,Ours (no labels),Ours (strict KB)' results/exp_confirm_large
+ENTITY_LEXICAL=1 scripts/exp_confirm.py wikiart SO400M-SigLIP-384 'Vanilla,DCLIP,CuPL,WaffleCLIP,CHiLS,Ours (inductive),kNN-SP,ZLaP,DCLIP+ZLaP,CuPL+ZLaP,CGPR,Ours,Ours (no labels),Ours (strict KB)' results/exp_confirm_large
+ENTITY_LEXICAL=1 scripts/exp_confirm.py mp100k ViT-L-14_openai 'Vanilla,DCLIP,CuPL,WaffleCLIP,CHiLS,Ours (inductive),kNN-SP,ZLaP,DCLIP+ZLaP,CuPL+ZLaP,CGPR,Ours,Ours (no labels),Ours (strict KB)' results/exp_confirm_large
+ENTITY_LEXICAL=1 scripts/exp_confirm.py mp100k SO400M-SigLIP-384 'Vanilla,DCLIP,CuPL,WaffleCLIP,CHiLS,Ours (inductive),kNN-SP,ZLaP,DCLIP+ZLaP,CuPL+ZLaP,CGPR,Ours,Ours (no labels),Ours (strict KB)' results/exp_confirm_large
+TTA_GRID=1 scripts/exp_confirm.py wikiart ViT-L-14_openai 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_confirm_large_grid
+TTA_GRID=1 scripts/exp_confirm.py wikiart SO400M-SigLIP-384 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_confirm_large_grid
+TTA_GRID=1 scripts/exp_confirm.py mp100k ViT-L-14_openai 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_confirm_large_grid
+TTA_GRID=1 scripts/exp_confirm.py mp100k SO400M-SigLIP-384 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_confirm_large_grid

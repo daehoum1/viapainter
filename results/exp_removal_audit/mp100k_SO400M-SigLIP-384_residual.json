@@ -1,0 +1,672 @@
+[
+ {
+  "kb": "Kikuo Saito",
+  "key": "Q21467200",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Toshio Yoshida",
+  "key": "Q96035221",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": true,
+  "match": "toshi yoshida"
+ },
+ {
+  "kb": "Georges Mathieu-Dessin",
+  "key": "s:georges mathieu dessin",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "John Duncan",
+  "key": "Q1521460",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Jan Matejko School",
+  "key": "s:jan matejko school",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Walter Crane II",
+  "key": "s:walter crane ii",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Eugène Grasset II",
+  "key": "s:eugene grasset ii",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": true,
+  "match": "eugene grasset"
+ },
+ {
+  "kb": "Giovanni Battista Crespi",
+  "key": "Q1525857",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Matthias Grünewald the Younger",
+  "key": "s:matthias grunewald the younger",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Francesco Guarino",
+  "key": "s:francesco guarino",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "francesco guardi"
+ },
+ {
+  "kb": "Peter Paul Rubens Workshop",
+  "key": "s:peter paul rubens workshop",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Marcoussis Louis",
+  "key": "s:marcoussis louis",
+  "exact": false,
+  "tokens": true,
+  "initial": true,
+  "contain": false,
+  "fuzzy": true,
+  "match": "louis marcoussis"
+ },
+ {
+  "kb": "Filippino Lippi",
+  "key": "Q296265",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": true,
+  "match": "filippo lippi"
+ },
+ {
+  "kb": "Gentile Bellini",
+  "key": "Q290407",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Davide Ghirlandaio",
+  "key": "Q1145811",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Giovanni Boldini da Ferrara",
+  "key": "s:giovanni boldini da ferrara",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Kai Nielsen",
+  "key": "Q3543184",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": true,
+  "match": "kay nielsen"
+ },
+ {
+  "kb": "Fermo Stella",
+  "key": "Q3069001",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Antonio Solario (Lo Zingaro)|Antonio de Solario",
+  "key": "Q1610244",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Antonio Solario (Lo Zingaro)|Antonio de Solario",
+  "key": "Q1610244",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Henri Moret|Henry Moret",
+  "key": "Q2076864",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "henry moore"
+ },
+ {
+  "kb": "Alessandro Allori|Alessandro Bronzino",
+  "key": "Q333369",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Giovanni Maria Morandi",
+  "key": "Q1773095",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Popeye Reed",
+  "key": "Q110229000",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Emile Bernard follower Duval",
+  "key": "s:emile bernard follower duval",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Vivin Louis",
+  "key": "s:vivin louis",
+  "exact": false,
+  "tokens": true,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "louis vivin"
+ },
+ {
+  "kb": "Andrei Ivanov",
+  "key": "s:andrei ivanov",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Juan Antonio Ribera",
+  "key": "Q3187562",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Paulin Guérin",
+  "key": "Q3372678",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Per Krafft the Elder",
+  "key": "Q927577",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Lorenzo Bartolini",
+  "key": "Q693288",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Joseph-Charles Marin",
+  "key": "Q3184747",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Anton Ivanov",
+  "key": "Q4195986",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Antoine-Jean-Baptiste Thomas",
+  "key": "Q384625",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Ludger tom Ring the Elder",
+  "key": "Q1873864",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Dirk Bouts the Younger",
+  "key": "s:dirk bouts the younger",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Peter Vischer the Elder",
+  "key": "Q644278",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Bernhard Strigel the Younger",
+  "key": "s:bernhard strigel the younger",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Dieric Bouts the Younger",
+  "key": "Q1221267",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Jan Provoost the Younger",
+  "key": "s:jan provoost the younger",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Angrand Charles",
+  "key": "s:angrand charles",
+  "exact": false,
+  "tokens": true,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "charles angrand"
+ },
+ {
+  "kb": "Vincent van Gogh the Younger",
+  "key": "s:vincent van gogh the younger",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "William Nicholson",
+  "key": "Q2066520",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Eastman Johnson|Jonathan Eastman Johnson",
+  "key": "Q1278282",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Grigoriy Myasoedov",
+  "key": "s:grigoriy myasoedov",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "grigoriy myasoyedov"
+ },
+ {
+  "kb": "Alexey Antropov",
+  "key": "s:alexey antropov",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": true,
+  "match": "aleksey antropov"
+ },
+ {
+  "kb": "Jacques-Charles Oudry",
+  "key": "Q21289146",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Jean-Marc Nattier fils",
+  "key": "s:jean marc nattier fils",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Jean-Baptiste Martin",
+  "key": "Q938108",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Chassériau Théodore",
+  "key": "s:chasseriau theodore",
+  "exact": false,
+  "tokens": true,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "theodore chasseriau"
+ },
+ {
+  "kb": "Alfred Bierstadt",
+  "key": "s:alfred bierstadt",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Édouard Manet early",
+  "key": "s:edouard manet early",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Mihály Munkácsy early",
+  "key": "s:mihaly munkacsy early",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Hérold Jacques",
+  "key": "s:herold jacques",
+  "exact": false,
+  "tokens": true,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "jacques herold"
+ },
+ {
+  "kb": "Valentine Hugo",
+  "key": "Q3553651",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Zdzisław Beksiński",
+  "key": "Q169246",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Man Ray Emmanuel Radnitzky",
+  "key": "s:man ray emmanuel radnitzky",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Odilon Redon Circle",
+  "key": "s:odilon redon circle",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "William Blake Richmond",
+  "key": "Q8005615",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Baido Kunimasa|Kunisada III|Utagawa Kunisada III",
+  "key": "Q3552729",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": true,
+  "match": "utagawa kunisada ii"
+ },
+ {
+  "kb": "Kitagawa Utamaro II",
+  "key": "s:kitagawa utamaro ii",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": true,
+  "match": "kitagawa utamaro"
+ },
+ {
+  "kb": "Utagawa Toyokuni IV",
+  "key": "s:utagawa toyokuni iv",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": true,
+  "match": "utagawa toyokuni ii"
+ },
+ {
+  "kb": "Utagawa Kunisada IV",
+  "key": "s:utagawa kunisada iv",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": true,
+  "match": "utagawa kunisada ii"
+ },
+ {
+  "kb": "Kotondo Torii",
+  "key": "s:kotondo torii",
+  "exact": false,
+  "tokens": true,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "torii kotondo"
+ },
+ {
+  "kb": "Utamaro Kitagawa II",
+  "key": "s:utamaro kitagawa ii",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": true,
+  "match": "kitagawa utamaro"
+ },
+ {
+  "kb": "Katsushika Hokuba",
+  "key": "s:katsushika hokuba",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "katsushika hokusai"
+ },
+ {
+  "kb": "Takahashi Shotei",
+  "key": "s:takahashi shotei",
+  "exact": false,
+  "tokens": true,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "shotei takahashi"
+ }
+]

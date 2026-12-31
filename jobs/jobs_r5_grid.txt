@@ -1,0 +1,58 @@
+scripts/exp_main.py wikiart ViT-B-32_openai --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_main_grid
+scripts/exp_heldout.py wikiart ViT-B-32_openai --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_heldout_grid
+scripts/exp_main.py wikiart ViT-B-32_metaclip_fullcc --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_main_grid
+scripts/exp_heldout.py wikiart ViT-B-32_metaclip_fullcc --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_heldout_grid
+scripts/exp_main.py wikiart EVA02-B-16_merged2b_s8b_b131k --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_main_grid
+scripts/exp_heldout.py wikiart EVA02-B-16_merged2b_s8b_b131k --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_heldout_grid
+scripts/exp_main.py wikiart ViT-B-16-SigLIP_webli --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_main_grid
+scripts/exp_heldout.py wikiart ViT-B-16-SigLIP_webli --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_heldout_grid
+scripts/exp_main.py wikiart ViT-L-14_openai --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_main_grid
+scripts/exp_heldout.py wikiart ViT-L-14_openai --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_heldout_grid
+scripts/exp_main.py wikiart SO400M-SigLIP-384 --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_main_grid
+scripts/exp_heldout.py wikiart SO400M-SigLIP-384 --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_heldout_grid
+scripts/exp_main.py wikiart ViT-B-32_openai --protocol image --methods 'TransCLIP,StatA' --out results/exp_image_grid
+scripts/exp_confirm.py wikiart ViT-B-32_openai 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_confirm_grid
+scripts/exp_main.py wikiart ViT-B-32_metaclip_fullcc --protocol image --methods 'TransCLIP,StatA' --out results/exp_image_grid
+scripts/exp_confirm.py wikiart ViT-B-32_metaclip_fullcc 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_confirm_grid
+scripts/exp_main.py wikiart EVA02-B-16_merged2b_s8b_b131k --protocol image --methods 'TransCLIP,StatA' --out results/exp_image_grid
+scripts/exp_confirm.py wikiart EVA02-B-16_merged2b_s8b_b131k 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_confirm_grid
+scripts/exp_main.py wikiart ViT-B-16-SigLIP_webli --protocol image --methods 'TransCLIP,StatA' --out results/exp_image_grid
+scripts/exp_confirm.py wikiart ViT-B-16-SigLIP_webli 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_confirm_grid
+scripts/exp_main.py mp100k ViT-B-32_openai --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_main_grid
+scripts/exp_heldout.py mp100k ViT-B-32_openai --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_heldout_grid
+scripts/exp_main.py mp100k ViT-B-32_metaclip_fullcc --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_main_grid
+scripts/exp_heldout.py mp100k ViT-B-32_metaclip_fullcc --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_heldout_grid
+scripts/exp_main.py mp100k EVA02-B-16_merged2b_s8b_b131k --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_main_grid
+scripts/exp_heldout.py mp100k EVA02-B-16_merged2b_s8b_b131k --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_heldout_grid
+scripts/exp_main.py mp100k ViT-B-16-SigLIP_webli --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_main_grid
+scripts/exp_heldout.py mp100k ViT-B-16-SigLIP_webli --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_heldout_grid
+scripts/exp_main.py mp100k ViT-L-14_openai --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_main_grid
+scripts/exp_heldout.py mp100k ViT-L-14_openai --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_heldout_grid
+scripts/exp_main.py mp100k SO400M-SigLIP-384 --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_main_grid
+scripts/exp_heldout.py mp100k SO400M-SigLIP-384 --methods 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' --out results/exp_heldout_grid
+scripts/exp_main.py mp100k ViT-B-32_openai --protocol image --methods 'TransCLIP,StatA' --out results/exp_image_grid
+scripts/exp_confirm.py mp100k ViT-B-32_openai 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_confirm_grid
+scripts/exp_main.py mp100k ViT-B-32_metaclip_fullcc --protocol image --methods 'TransCLIP,StatA' --out results/exp_image_grid
+scripts/exp_confirm.py mp100k ViT-B-32_metaclip_fullcc 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_confirm_grid
+scripts/exp_main.py mp100k EVA02-B-16_merged2b_s8b_b131k --protocol image --methods 'TransCLIP,StatA' --out results/exp_image_grid
+scripts/exp_confirm.py mp100k EVA02-B-16_merged2b_s8b_b131k 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_confirm_grid
+scripts/exp_main.py mp100k ViT-B-16-SigLIP_webli --protocol image --methods 'TransCLIP,StatA' --out results/exp_image_grid
+scripts/exp_confirm.py mp100k ViT-B-16-SigLIP_webli 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_confirm_grid
+scripts/exp_wdstyle.py ViT-B-32_openai 'TransCLIP;StatA;Ours-KB+TransCLIP;Ours-KB+StatA' results/exp_wdstyle_grid
+scripts/exp_semart.py school ViT-B-32_openai 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_semart_grid
+scripts/exp_semart.py period ViT-B-32_openai 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_semart_grid
+scripts/exp_wdstyle.py ViT-B-32_metaclip_fullcc 'TransCLIP;StatA;Ours-KB+TransCLIP;Ours-KB+StatA' results/exp_wdstyle_grid
+scripts/exp_semart.py school ViT-B-32_metaclip_fullcc 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_semart_grid
+scripts/exp_semart.py period ViT-B-32_metaclip_fullcc 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_semart_grid
+scripts/exp_wdstyle.py EVA02-B-16_merged2b_s8b_b131k 'TransCLIP;StatA;Ours-KB+TransCLIP;Ours-KB+StatA' results/exp_wdstyle_grid
+scripts/exp_semart.py school EVA02-B-16_merged2b_s8b_b131k 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_semart_grid
+scripts/exp_semart.py period EVA02-B-16_merged2b_s8b_b131k 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_semart_grid
+scripts/exp_wdstyle.py ViT-B-16-SigLIP_webli 'TransCLIP;StatA;Ours-KB+TransCLIP;Ours-KB+StatA' results/exp_wdstyle_grid
+scripts/exp_semart.py school ViT-B-16-SigLIP_webli 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_semart_grid
+scripts/exp_semart.py period ViT-B-16-SigLIP_webli 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_semart_grid
+scripts/exp_wdstyle.py ViT-L-14_openai 'TransCLIP;StatA;Ours-KB+TransCLIP;Ours-KB+StatA' results/exp_wdstyle_grid
+scripts/exp_semart.py school ViT-L-14_openai 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_semart_grid
+scripts/exp_semart.py period ViT-L-14_openai 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_semart_grid
+scripts/exp_wdstyle.py SO400M-SigLIP-384 'TransCLIP;StatA;Ours-KB+TransCLIP;Ours-KB+StatA' results/exp_wdstyle_grid
+scripts/exp_semart.py school SO400M-SigLIP-384 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_semart_grid
+scripts/exp_semart.py period SO400M-SigLIP-384 'TransCLIP,StatA,Ours-KB+TransCLIP,Ours-KB+StatA' results/exp_semart_grid

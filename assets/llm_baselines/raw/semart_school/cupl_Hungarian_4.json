@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of a Hungarian school painting:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Rows of children sit stiffly at wooden desks beneath a portrait of a stern schoolmaster.\nSunlight spills through tall windows onto slates and inkwells in a rural classroom.\nA teacher gestures at a blackboard filled with Hungarian script and arithmetic sums.\nBarefoot village children clutch worn primers while awaiting the lesson's start.\nAn elderly instructor stands proudly beside a map of historic Hungary on the wall.\nGirls in braided hair and boys in patched jackets share narrow wooden benches.\nDust motes drift above open books as the schoolmistress reads aloud.\nA crucifix hangs above the chalkboard, watching over the attentive pupils below.\nLate autumn light falls across the classroom, warming rows of curious young faces.\nThe painting captures a quiet moment of discipline and learning in old rural Hungary.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 291,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1319,
+   "webSearchRequests": 0,
+   "costUSD": 0.0087182,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

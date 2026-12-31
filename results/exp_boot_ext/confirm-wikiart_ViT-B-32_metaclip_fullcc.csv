@@ -1,0 +1,3 @@
+setting,backbone,baseline,role,mean,lo,hi,p_gt0
+confirm-wikiart,MetaCLIP,CGPR,CGPR,13.518463139848173,11.085126982883214,15.764487806633692,1.0
+confirm-wikiart,MetaCLIP,CuPL+ZLaP,strongest,9.816845099949948,7.183105622383715,12.33437114123145,1.0

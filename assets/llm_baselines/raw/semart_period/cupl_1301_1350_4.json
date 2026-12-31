@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of a painting from 1301 to 1350:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A gold-ground panel depicting the Madonna and Child enthroned amid attendant saints, tempera on wood.\n\nA fresco fragment from a Tuscan chapel showing the Annunciation in muted ochre and blue pigments.\n\nAn illuminated manuscript leaf portraying a crowned Virgin surrounded by angels in gilded tracery.\n\nA devotional altarpiece panel with the Crucifixion rendered in stark linear Gothic style.\n\nA tempera icon of Christ Pantocrator, his hand raised in blessing against a burnished gold field.\n\nA courtly scene of noble figures at a banquet, painted in the elongated Gothic manner of the period.\n\nA triptych wing showing a haloed saint holding the attributes of martyrdom against a patterned backdrop.\n\nA faded mural depicting the Last Judgment, with tiers of souls rising toward a celestial throne.\n\nA panel painting of the Nativity, shepherds and animals gathered beneath a starlit gabled roof.\n\nA miniature from a psalter illustrating King David enthroned, playing his harp amid foliate borders.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 365,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.0094702,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

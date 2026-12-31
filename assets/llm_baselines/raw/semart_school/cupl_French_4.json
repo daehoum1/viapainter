@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of a French school painting:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A young student sits stiffly at a wooden desk, quill in hand, while sunlight filters through tall classroom windows.\nRows of children in modest uniforms bend over their slates under the watchful gaze of a stern schoolmaster.\nThe painting captures a quiet moment of concentration in a nineteenth-century French village schoolroom.\nA teacher gestures toward a chalkboard filled with cursive script as pupils follow along attentively.\nMuted earth tones and soft brushwork lend the classroom scene a gentle, nostalgic warmth.\nBare plaster walls and a single crucifix suggest the disciplined, austere atmosphere of a rural French school.\nChildren huddle close together on a shared bench, sharing a single open book between them.\nThe artist renders the play of light across worn wooden floors and rows of small inkwells with careful detail.\nAn older boy raises his hand eagerly, eager to answer the teacher's question before the class.\nDust motes drift visibly in a beam of window light, illuminating the hushed, orderly scene of instruction.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 348,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1315,
+   "webSearchRequests": 0,
+   "costUSD": 0.009272200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

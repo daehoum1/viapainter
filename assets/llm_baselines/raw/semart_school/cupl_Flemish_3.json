@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a Flemish school painting\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A dim tavern interior where peasants share drink and laughter beneath heavy wooden beams and shadowed rafters.\n\nA serene Madonna and Child rendered with luminous oil glazes and delicate folds of blue drapery.\n\nA bustling village square filled with merchants, children, and dogs painted in meticulous naturalistic detail.\n\nA still life of overripe fruit, silver goblets, and a half-peeled lemon glowing against a dark background.\n\nA wintry landscape with skaters gliding across a frozen canal beneath a pale, overcast sky.\n\nA richly dressed merchant couple posing stiffly before a draped curtain and ornate table.\n\nA crowded kitchen scene bursting with game, vegetables, and gleaming copper pots on wooden shelves.\n\nA moralizing tavern brawl scene rendered with earthy tones and exaggerated peasant expressions.\n\nA quiet domestic interior showing a woman reading a letter by soft window light.\n\nAn allegorical composition of saints and cherubs swirling above a golden altarpiece backdrop.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 349,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0093022,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

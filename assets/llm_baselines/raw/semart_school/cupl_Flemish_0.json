@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a Flemish school painting looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A Flemish school painting often features richly detailed domestic interiors bathed in soft, naturalistic light.\n\nIt typically shows meticulous realism, with fine attention to texture in fabrics, skin, and everyday objects.\n\nGenre scenes of peasant life, taverns, or markets are common, rendered with lively, sometimes humorous detail.\n\nStill lifes brim with symbolic fruit, flowers, and tableware painted in vivid, glossy detail.\n\nReligious subjects appear in dark, dramatic settings with intense chiaroscuro and emotional expression.\n\nPortraits emphasize individual character through precise rendering of faces and luxurious costume details.\n\nLandscapes recede into hazy blue-green distances, often populated with small figures engaged in daily tasks.\n\nOil paint is layered thinly and smoothly, creating a glowing, almost enamel-like surface finish.\n\nCompositions balance realism with underlying moral or allegorical meaning embedded in ordinary objects.\n\nColors tend toward warm earth tones accented by rich reds, deep blacks, and luminous highlights.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 361,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1317,
+   "webSearchRequests": 0,
+   "costUSD": 0.0094102,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

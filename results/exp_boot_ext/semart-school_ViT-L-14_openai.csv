@@ -1,0 +1,3 @@
+setting,backbone,baseline,role,mean,lo,hi,p_gt0
+semart-school,ViT-L-14_openai,CGPR,CGPR,9.817778022321201,7.579274023295671,11.90881669447994,1.0
+semart-school,ViT-L-14_openai,DCLIP+ZLaP,strongest,3.846025768134499,1.4067455455950033,6.076385417473305,0.9995

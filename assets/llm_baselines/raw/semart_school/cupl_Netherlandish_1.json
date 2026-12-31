@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a Netherlandish school painting?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for meticulous, almost microscopic surface detail rendered through thin, translucent oil glazes.\n\nNotice the emphasis on domestic interiors, everyday objects, and symbolic still-life elements rather than idealized classical settings.\n\nCheck for a high, tilted-up viewpoint with a distant landscape visible through a window or doorway.\n\nObserve the cool, silvery light and precise, almost photographic rendering of fabric textures.\n\nIdentify disguised religious or moral symbolism embedded in ordinary household objects.\n\nLook for panel supports (oak) rather than canvas, especially in earlier fifteenth- and sixteenth-century works.\n\nExamine brushwork so fine that individual strokes are nearly invisible, unlike the visible brushwork of Italian contemporaries.\n\nNotice a preference for genre scenes of peasant life, taverns, and markets over grand mythological narratives.\n\nCheck for linear perspective combined with an almost obsessive attention to reflective surfaces like glass, metal, and mirrors.\n\nLook for a restrained, naturalistic color palette dominated by earth tones, blacks, and cool blues rather than vivid Venetian hues.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 385,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1318,
+   "webSearchRequests": 0,
+   "costUSD": 0.0096542,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

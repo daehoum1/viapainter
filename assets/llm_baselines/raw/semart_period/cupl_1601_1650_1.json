@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a painting from 1601 to 1650?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for a signed date in Roman numerals or Arabic numbers directly on the canvas, often near the artist's signature.\n\nCheck inscriptions on the frame, stretcher, or verso, which sometimes record a completion date.\n\nAnalyze pigments like smalt, lead-tin yellow, and natural ultramarine, common in this period.\n\nExamine costume and fashion details, since clothing styles shifted noticeably across these five decades.\n\nCompare brushwork and composition to known Baroque or Dutch Golden Age styles flourishing then.\n\nStudy provenance records, inventories, or sale catalogs documenting the painting's early ownership history.\n\nUse dendrochronology on wooden panels to date the tree rings of the support.\n\nInvestigate canvas weave patterns and thread counts typical of workshops active in that era.\n\nConsult art historians or auction houses specializing in seventeenth-century European paintings for authentication.\n\nCross-reference the artist's documented working years and known stylistic evolution during that specific period.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 325,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0090622,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

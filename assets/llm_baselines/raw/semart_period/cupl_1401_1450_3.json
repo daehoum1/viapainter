@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a painting from 1401 to 1450\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A tender egg-tempera Madonna and Child sits enthroned against a shimmering gold-leaf background, haloes incised with delicate tooled patterns.\nA crowded panel shows the Crucifixion with mourning figures in flowing robes, painted in rich lapis blue and vermilion pigments.\nAn International Gothic altarpiece fragment depicts an elegant, elongated saint holding a martyr's palm against a decorative punched-gold field.\nA donor portrait kneels in profile at the edge of a devotional diptych, hands clasped, rendered with meticulous linear precision.\nA fresco fragment shows the Annunciation, Gabriel's wings outlined in fading ochre and the Virgin's blue mantle chipped with age.\nA small predella panel narrates a saint's miracle in miniature figures set within a stylized architectural landscape.\nA cracked wooden panel presents Christ in Majesty, surrounded by symbols of the four evangelists in muted, aged colors.\nAn early Renaissance portrait bust shows a Florentine merchant in a red cap, painted with emerging naturalism against a dark background.\nA polyptych wing depicts a haloed apostle holding a book, gold background scratched with a delicate diaper pattern.\nA processional banner painting shows the Lamentation over Christ's body, faces contorted with grief in expressive medieval linework.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 456,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1324,
+   "webSearchRequests": 0,
+   "costUSD": 0.0103882,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

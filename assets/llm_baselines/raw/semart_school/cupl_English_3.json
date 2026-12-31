@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of an English school painting\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A grand oil portrait of a solemn 18th-century schoolmaster standing before rows of attentive uniformed pupils.\nA faded classroom photograph showing Victorian-era students seated at wooden desks beneath a large chalkboard.\nA romanticized watercolor of a countryside boarding school with ivy-covered walls and boys in cricket whites outside.\nA detailed engraving depicting a strict headmaster lecturing rows of silent students in a candlelit stone hall.\nA sepia-toned image of an English grammar school assembly, students standing in neat lines wearing dark blazers.\nA vibrant painting of children in a one-room village school, quill pens in hand, sunlight streaming through tall windows.\nAn academic portrait of a distinguished professor addressing gowned students in an old Oxford-style lecture room.\nA nostalgic illustration of schoolboys playing rugby on manicured grounds beside a Gothic-revival school building.\nA formal group photograph of uniformed schoolgirls posing on stone steps in front of an ivy-draped brick schoolhouse.\nA dramatic classical painting showing a tutor instructing aristocratic children in a richly furnished study room.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 393,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1317,
+   "webSearchRequests": 0,
+   "costUSD": 0.009730200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

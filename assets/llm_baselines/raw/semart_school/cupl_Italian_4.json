@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of an Italian school painting:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A serene fresco depicting saints gathered beneath a gilded arch in a Florentine chapel.\nStudents study a Renaissance altarpiece during their art history class in Rome.\nA weathered mural of the Madonna and Child adorns the ancient schoolhouse wall.\nThe painting captures a bustling piazza scene rendered in warm Venetian tones.\nAn unnamed master's depiction of biblical scholars fills the vaulted ceiling above.\nChildren pose before a centuries-old fresco during a museum field trip in Florence.\nThe tempera panel shows angels ascending amid swirling clouds of gold leaf.\nA restored ceiling painting reveals intricate details once hidden by soot and grime.\nLocal schoolchildren admire the baroque ceiling fresco during their annual art excursion.\nThe canvas portrays a solemn procession of clergy through a sunlit cathedral courtyard.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 299,
+   "cacheReadInputTokens": 2618,
+   "cacheCreationInputTokens": 1340,
+   "webSearchRequests": 0,
+   "costUSD": 0.0088776,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a painting from 1351 to 1400?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for tempera-on-panel technique with a gold leaf background, common in Gothic and early Renaissance altarpieces of this period.\n\nCheck for elongated, stylized figures with flat perspective typical of late medieval religious iconography.\n\nExamine pigments used, since ultramarine, verdigris, and lead-based paints dominate this era's palette.\n\nAnalyze the wood panel support, often poplar in Italy or oak in Northern Europe, for age-consistent craquelure.\n\nLook for dendrochronological dating evidence in the wooden panel to confirm a mid-to-late 14th century origin.\n\nIdentify regional stylistic schools, such as Sienese or Florentine, which had distinct compositional conventions then.\n\nCheck for signatures or inscriptions, though many works remain anonymous or attributed to workshop masters.\n\nStudy the subject matter, since religious scenes, saints, and Madonnas overwhelmingly dominated this period's output.\n\nConsult archival records, guild documents, or provenance history linking the work to a specific dated commission.\n\nUse infrared reflectography to examine underdrawings, revealing techniques characteristic of Trecento workshop practices.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 380,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.009612200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

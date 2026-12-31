@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "What does a Flemish school painting look like?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Rich, glowing oil colors with meticulous, jewel-like detail on wood panels or canvas.\nEveryday domestic scenes\u2014kitchens, taverns, or peasant life\u2014rendered with warm realism.\nDense, atmospheric landscapes with layered greens, browns, and dramatic skies.\nOrnate still lifes bursting with fruit, flowers, and symbolic objects in tight compositions.\nDark, tenebrous backgrounds contrasted against luminous, softly modeled flesh tones.\nCrowded genre scenes filled with lively figures, humor, and moralizing undertones.\nElaborate religious altarpieces with gold accents and emotionally expressive figures.\nFine linear detail combined with subtle chiaroscuro for a naturalistic, tactile feel.\nBustling market or festival scenes packed with texture, movement, and vivid color.\nPortraits with dark, muted backdrops highlighting crisp lace collars and stern expressions.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 327,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1315,
+   "webSearchRequests": 0,
+   "costUSD": 0.0090622,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

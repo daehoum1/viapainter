@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of a painting from 1501 to 1550:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A robed nobleman gazes solemnly outward, rendered in rich oils against a dark, muted background.\n\nAn oil painting depicting a religious scene with the Virgin and Child seated before a distant landscape.\n\nA portrait of a bearded merchant in fur-trimmed attire, hands resting upon a leather-bound ledger.\n\nTempera panel showing saints flanking an enthroned Madonna beneath a gilded architectural niche.\n\nA Renaissance fresco fragment portraying mythological figures amid classical ruins and drapery.\n\nOil on wood depicting a young noblewoman in an embroidered gown, her hair adorned with pearls.\n\nA dramatic altarpiece panel illustrating the Crucifixion with mourning figures gathered below the cross.\n\nPortrait of an elderly scholar surrounded by books, quills, and an hourglass symbolizing mortality.\n\nA courtly double portrait of husband and wife rendered in fine detail against a green curtain backdrop.\n\nAn allegorical composition featuring classical deities set within a verdant, idealized landscape.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 354,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.009360199999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

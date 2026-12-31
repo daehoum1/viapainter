@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "What does an Austrian school painting look like?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Muted earth tones depicting rural landscapes, peasants, and traditional Alpine village life with detailed realism.\nDark, moody portraits emphasizing psychological depth, reminiscent of Klimt's early academic training in Vienna.\nOrnate, gilded surfaces blending Symbolist imagery with decorative Art Nouveau flourishes typical of the Vienna Secession.\nSomber religious scenes rendered in a Baroque-influenced style with dramatic chiaroscuro lighting.\nDelicate watercolor studies of Alpine flora and fauna, precise and scientifically observant in detail.\nExpressionist distortion of the human figure, conveying anxiety through jagged lines and acidic color palettes.\nElegant depictions of Habsburg court life, formal and richly detailed in aristocratic fashion.\nFolk-art inspired imagery featuring woodcarved textures translated onto canvas with rustic charm.\nMelancholic cityscapes of Vienna, capturing fog-shrouded streets and grand imperial architecture.\nAllegorical compositions merging classical mythology with modern anxieties, painted in a richly symbolic style.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 390,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1315,
+   "webSearchRequests": 0,
+   "costUSD": 0.0096922,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

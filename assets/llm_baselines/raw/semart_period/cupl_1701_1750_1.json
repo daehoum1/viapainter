@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a painting from 1701 to 1750?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for early 18th-century stylistic markers like Rococo pastel palettes, ornate asymmetrical framing, and delicate brushwork typical of that era.\nCheck the canvas and pigment composition, since certain paints like Prussian blue were newly available and help date works to this period.\nExamine costume and hairstyle details in portraits, as fashions from 1701-1750 followed distinct wig, lace, and bodice conventions.\nLook for a painter's signature or monogram alongside period-appropriate dating conventions used in the early 1700s.\nAnalyze provenance records, auction history, or estate inventories that trace the work back to this specific fifty-year window.\nStudy the subject matter, since religious and mythological themes gave way to genre scenes and society portraits in this era.\nCompare brushstroke technique to known masters like Watteau, Boucher, or Hogarth who were active during this exact period.\nUse dendrochronology on wooden panel supports or fiber analysis on canvas to scientifically narrow down the creation date.\nLook for stylistic transition markers between Baroque grandeur and emerging Rococo lightness, common in this half-century.\nConsult art historical catalogs raisonn\u00e9s that document verified works and their creation dates within this specific range.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 454,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.010352199999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 45,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

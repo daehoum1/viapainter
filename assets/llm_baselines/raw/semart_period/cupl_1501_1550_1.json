@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a painting from 1501 to 1550?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for a Latin inscription reading \"1501,\" \"1520,\" or similar Roman numerals like \"MDXXX\" painted directly on the canvas or panel.\n\nCheck for a signature style matching a documented Northern Renaissance or High Renaissance master active in that exact half-century.\n\nExamine the wood panel type, since oak was common in Northern Europe while poplar dominated Italian works of this era.\n\nAnalyze pigments used, since certain colors like specific lead-tin yellows were era-typical for early 1500s workshops.\n\nStudy the clothing and armor styles depicted, as fashion details shifted noticeably between 1500 and 1550.\n\nCompare brushwork and sfumato technique, hallmarks refined by artists like Leonardo and Raphael in this exact period.\n\nLook at the composition's use of linear perspective, which was rigorously systematized during this specific fifty-year window.\n\nCheck provenance records or auction house documentation tracing the artwork's ownership back to the early 1500s.\n\nUse dendrochronology on wooden panels to date the tree rings, narrowing the felling date to around 1500.\n\nConsult art historians or museum catalogs cross-referencing stylistic markers unique to the High Renaissance transitional period.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 398,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.009792200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

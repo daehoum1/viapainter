@@ -1,0 +1,592 @@
+[
+ {
+  "kb": "Clyfford Still Jr. era followers",
+  "key": "s:clyfford still jr era followers",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "William Baziotes Jr. contemporaries",
+  "key": "s:william baziotes jr contemporaries",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Leland Bell",
+  "key": "Q6520713",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Gladys Nilsson (early gestural)|Gladys Nilsson",
+  "key": "Q5566442",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Gladys Nilsson (early gestural)|Gladys Nilsson",
+  "key": "Q5566442",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Walter Williams",
+  "key": "Q55642635",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "John Duncan",
+  "key": "Q1521460",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Alphons Mária Mucha",
+  "key": "s:alphons maria mucha",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Miguel Utrillo|Miquel Utrillo",
+  "key": "Q1458434",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Miguel Utrillo|Miquel Utrillo",
+  "key": "Q1458434",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Giovanni Battista Crespi (Cerano)|Giovanni Battista Crespi",
+  "key": "Q1525857",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Giovanni Battista Crespi (Cerano)|Giovanni Battista Crespi",
+  "key": "Q1525857",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Francesco Guarino",
+  "key": "s:francesco guarino",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "francesco guardi"
+ },
+ {
+  "kb": "Adam de Coster",
+  "key": "Q1861631",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Peter Paul Rubens' workshop associate Cornelis Schut",
+  "key": "s:peter paul rubens workshop associate cornelis schut",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "La Fresnaye Roger",
+  "key": "s:la fresnaye roger",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "roger de la fresnaye"
+ },
+ {
+  "kb": "Franciszek Kupka",
+  "key": "s:franciszek kupka",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": true,
+  "match": "frantisek kupka"
+ },
+ {
+  "kb": "Georges Braque Jr.",
+  "key": "s:georges braque jr",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": true,
+  "match": "georges braque"
+ },
+ {
+  "kb": "Jean Dubuffet early",
+  "key": "s:jean dubuffet early",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Kazimierz Malevich",
+  "key": "s:kazimierz malevich",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": true,
+  "match": "kazimir malevich"
+ },
+ {
+  "kb": "Vlaminck Maurice",
+  "key": "s:vlaminck maurice",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "maurice de vlaminck"
+ },
+ {
+  "kb": "Vorticist Edward Wadsworth",
+  "key": "s:vorticist edward wadsworth",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Antoine Pevsner",
+  "key": "Q381950",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "antoine pesne"
+ },
+ {
+  "kb": "Georges Bracque",
+  "key": "s:georges bracque",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "georges braque"
+ },
+ {
+  "kb": "Nolde Emil",
+  "key": "s:nolde emil",
+  "exact": false,
+  "tokens": true,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "emil nolde"
+ },
+ {
+  "kb": "Jacek Malczewski Circle",
+  "key": "s:jacek malczewski circle",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Gustave Caillebotte II",
+  "key": "s:gustave caillebotte ii",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": true,
+  "match": "gustave caillebotte"
+ },
+ {
+  "kb": "Filippino Lippi",
+  "key": "Q296265",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": true,
+  "match": "filippo lippi"
+ },
+ {
+  "kb": "Gentile Bellini",
+  "key": "Q290407",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Signorelli Luca",
+  "key": "s:signorelli luca",
+  "exact": false,
+  "tokens": true,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "luca signorelli"
+ },
+ {
+  "kb": "Andrea Mantegna the Younger",
+  "key": "s:andrea mantegna the younger",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Jan Schoonhoven",
+  "key": "Q1682200",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Geneviève Claisse",
+  "key": "Q531307",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "genevieve asse"
+ },
+ {
+  "kb": "Christopher Wool",
+  "key": "Q1087064",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "christopher wood"
+ },
+ {
+  "kb": "Ludger tom Ring the Elder",
+  "key": "Q1873864",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Peter Vischer the Elder",
+  "key": "Q644278",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Van Rysselberghe",
+  "key": "s:van rysselberghe",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Cross Henri-Edmond",
+  "key": "s:cross henri edmond",
+  "exact": false,
+  "tokens": true,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "henri edmond cross"
+ },
+ {
+  "kb": "Dubois-Pillet Albert",
+  "key": "s:dubois pillet albert",
+  "exact": false,
+  "tokens": true,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "albert dubois pillet"
+ },
+ {
+  "kb": "Rysselberghe Théo van",
+  "key": "s:rysselberghe theo van",
+  "exact": false,
+  "tokens": true,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "theo van rysselberghe"
+ },
+ {
+  "kb": "Angrand Charles",
+  "key": "s:angrand charles",
+  "exact": false,
+  "tokens": true,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "charles angrand"
+ },
+ {
+  "kb": "Balla Giacomo",
+  "key": "s:balla giacomo",
+  "exact": false,
+  "tokens": true,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "giacomo balla"
+ },
+ {
+  "kb": "Charles Angrana",
+  "key": "s:charles angrana",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": false,
+  "fuzzy": true,
+  "match": "charles angrand"
+ },
+ {
+  "kb": "Yves Klein Pop associates",
+  "key": "s:yves klein pop associates",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Öyvind Fahlström works",
+  "key": "s:oyvind fahlstrom works",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Bernard Buffet Pop era",
+  "key": "s:bernard buffet pop era",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Jean-Michel Basquiat early",
+  "key": "s:jean michel basquiat early",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Chuck Close early",
+  "key": "s:chuck close early",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Peter Blake collaborators",
+  "key": "s:peter blake collaborators",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Frank Bowling early",
+  "key": "s:frank bowling early",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Jacob Meijer de Haan",
+  "key": "s:jacob meijer de haan",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Antoine Watteau de Lille",
+  "key": "s:antoine watteau de lille",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Alexander Antropov",
+  "key": "s:alexander antropov",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Jean Marc Nattier the Younger",
+  "key": "s:jean marc nattier the younger",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Antoine Pesne the Elder",
+  "key": "s:antoine pesne the elder",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Gabriel Metsu the Younger",
+  "key": "s:gabriel metsu the younger",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Jean-Honoré Fragonard the Younger",
+  "key": "s:jean honore fragonard the younger",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Jean-Baptiste Martin",
+  "key": "Q938108",
+  "exact": false,
+  "tokens": false,
+  "initial": true,
+  "contain": false,
+  "fuzzy": false,
+  "match": null
+ },
+ {
+  "kb": "Jean-Baptiste Greuze the Younger",
+  "key": "s:jean baptiste greuze the younger",
+  "exact": false,
+  "tokens": false,
+  "initial": false,
+  "contain": true,
+  "fuzzy": false,
+  "match": null
+ }
+]

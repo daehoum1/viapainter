@@ -1,0 +1,226 @@
+{
+ "prompt": "Style: \"{display_name}\"\n\nList 10 to 12 short visual concept phrases (3-6 words each) that describe how a\nviewer could visually recognize a painting in this style, WITHOUT naming the\nstyle itself. Cover a mix of:\n- brushwork / paint application technique\n- color palette / use of light\n- composition / form / spatial treatment\n- recurring subject matter or motifs\n- 1-2 representative artists or landmark works associated with the style\n  (named explicitly)\n\nDo not include the style name or a direct synonym of it in any phrase.\nOutput ONLY a JSON array of strings, nothing else.",
+ "display": {
+  "1301-1350": "period 1301-1350",
+  "1351-1400": "period 1351-1400",
+  "1401-1450": "period 1401-1450",
+  "1451-1500": "period 1451-1500",
+  "1501-1550": "period 1501-1550",
+  "1551-1600": "period 1551-1600",
+  "1601-1650": "period 1601-1650",
+  "1651-1700": "period 1651-1700",
+  "1701-1750": "period 1701-1750",
+  "1751-1800": "period 1751-1800",
+  "1801-1850": "period 1801-1850",
+  "1851-1900": "period 1851-1900"
+ },
+ "raw": {
+  "1301-1350": [
+   "gold leaf background panels",
+   "elongated flattened figures",
+   "tempera egg-based paint layers",
+   "modeled drapery with gold hatching",
+   "shallow stage-like spatial depth",
+   "jewel-toned reds and blues",
+   "enthroned Madonna and Child",
+   "narrative fresco cycles on walls",
+   "gentle emerging naturalism in faces",
+   "Giotto's Scrovegni Chapel frescoes",
+   "Duccio's Maestà altarpiece panels",
+   "halos rendered as incised gold discs"
+  ],
+  "1351-1400": [
+   "elongated graceful figures with swaying poses",
+   "tooled gold leaf background surfaces",
+   "egg tempera on wood panel",
+   "thin fluid brushwork with linear outlines",
+   "flattened shallow pictorial space",
+   "rich jewel-toned reds blues and vermilion",
+   "narrow gothic arched panel framing",
+   "intricate patterned textile and drapery folds",
+   "tiny narrative scenes in predella panels",
+   "Madonna and Child enthroned motif",
+   "Simone Martini's Annunciation altarpiece",
+   "work associated with Giovanni di Paolo and the Sienese school"
+  ],
+  "1401-1450": [
+   "egg tempera on wood panels",
+   "thin layered glazes with fine hatching",
+   "gold leaf backgrounds and haloes",
+   "jewel-toned reds, blues, and greens",
+   "linear perspective with vanishing points",
+   "architectural settings with receding arcades",
+   "elongated figures with graceful drapery folds",
+   "religious scenes of Madonna and saints",
+   "International Gothic courtly elegance and ornament",
+   "Fra Angelico's luminous devotional panels",
+   "Masaccio's solid, volumetric figures in space",
+   "soft sfumato-free clear outlines and modeling"
+  ],
+  "1451-1500": [
+   "Precise linear outlines around figures",
+   "Egg tempera with smooth enamel-like finish",
+   "Clear raking light with sharp cast shadows",
+   "Mathematically constructed one-point perspective backgrounds",
+   "Figures arranged in shallow stage-like space",
+   "Jewel-toned draperies with gilded hems",
+   "Idealized Madonnas with elongated graceful necks",
+   "Classical architecture framing religious scenes",
+   "Profile portraits against distant landscape vistas",
+   "Botanical detail in foreground meadows",
+   "Sandro Botticelli's Birth of Venus",
+   "Domenico Ghirlandaio's fresco narrative cycles"
+  ],
+  "1501-1550": [
+   "smooth sfumato blending of flesh tones",
+   "elongated graceful figures with serpentine poses",
+   "rich saturated colors with dramatic shadow contrasts",
+   "pyramidal composition centered on holy figures",
+   "idealized anatomical proportion and balanced symmetry",
+   "soft atmospheric perspective in background landscapes",
+   "dynamic twisting poses known as figura serpentinata",
+   "monumental figures filling the entire canvas",
+   "Raphael's harmonious classical altarpieces",
+   "Michelangelo's muscular figures on the Sistine ceiling",
+   "Titian's luminous warm-toned Venetian portraits",
+   "subtle gradations of light without harsh outlines"
+  ],
+  "1551-1600": [
+   "Elongated, attenuated figures with sinuous poses",
+   "Acidic, non-naturalistic color combinations",
+   "Dramatic chiaroscuro with theatrical lighting",
+   "Crowded, tilted, spatially ambiguous compositions",
+   "Serpentine figura serpentinata twisting bodies",
+   "Smooth, polished enamel-like brushwork",
+   "Exaggerated anatomical proportions and small heads",
+   "Religious and allegorical multi-figure scenes",
+   "Cool silvery and lavender color accents",
+   "Works by El Greco and Tintoretto",
+   "Bronzino's icy, aristocratic court portraits",
+   "Shallow, stage-like pictorial space"
+  ],
+  "1601-1650": [
+   "dramatic single-source candlelit illumination",
+   "deep tenebrism with stark shadows",
+   "strong diagonal dynamic compositions",
+   "theatrical gesture and intense emotion",
+   "richly saturated earthy color palette",
+   "loose confident visible brushstrokes",
+   "muscular foreshortened figures in motion",
+   "religious martyrdom and mythological drama",
+   "velvety dark backgrounds pushing forward figures",
+   "Caravaggio-style chiaroscuro realism",
+   "Rubens' fleshy dynamic figure groupings",
+   "group portraits with dark atmospheric settings"
+  ],
+  "1651-1700": [
+   "Dramatic chiaroscuro with deep shadows",
+   "Rich golden-brown tonal palette",
+   "Loose, visible expressive brushstrokes",
+   "Strong diagonal compositional dynamics",
+   "Intimate domestic interior scenes",
+   "Group portraits with varied poses",
+   "Still-life arrangements with symbolic objects",
+   "Soft atmospheric perspective in landscapes",
+   "Velvety textures rendered through glazing",
+   "Rembrandt's self-portraits and group commissions",
+   "Vermeer's quiet light-filled interiors",
+   "Subtle psychological introspection in sitters"
+  ],
+  "1701-1750": [
+   "Soft pastel palette of pink and blue",
+   "Delicate feathery brushstrokes with light touch",
+   "Asymmetrical swirling S-curve compositions",
+   "Playful garden fêtes galantes scenes",
+   "Fragonard's swinging lovers in lush foliage",
+   "Watteau's melancholic theatrical figures",
+   "Gilded ornate frames and curling foliate motifs",
+   "Shimmering silk and satin fabric textures",
+   "Cupids and flirtatious courtship imagery",
+   "Hazy atmospheric outdoor pastoral settings",
+   "Tiepolo's airy ceiling frescoes with billowing clouds",
+   "Powdered wigs and elegant aristocratic leisure"
+  ],
+  "1751-1800": [
+   "Soft pastel pinks and powdery blues",
+   "Delicate feathery brushstrokes with light glazes",
+   "Elegant aristocrats in gardens and boudoirs",
+   "Playful cupids, swings, and flirtatious glances",
+   "Fragonard's swirling, airy garden scenes",
+   "Crisp linear contours and sculptural drapery folds",
+   "Severe geometric compositions with classical columns",
+   "Muted earth tones against stark lighting contrasts",
+   "Jacques-Louis David's heroic oath scenes",
+   "Idealized marble-like figures in shallow friezes",
+   "Scenes drawn from Roman history and virtue",
+   "Balanced symmetry evoking ancient temple facades"
+  ],
+  "1801-1850": [
+   "turbulent, visible brushstrokes conveying emotion",
+   "dramatic chiaroscuro with glowing highlights",
+   "rich, saturated colors evoking intense mood",
+   "diagonal, dynamic compositions full of movement",
+   "shipwrecks, storms, and sublime nature scenes",
+   "heroic or tragic historical narrative subjects",
+   "exotic settings and orientalist imagery",
+   "loose atmospheric effects suggesting light and weather",
+   "expressive, almost violent depiction of struggle",
+   "Eugène Delacroix's 'Liberty Leading the People'",
+   "J.M.W. Turner's swirling luminous seascapes",
+   "Théodore Géricault's 'The Raft of the Medusa'"
+  ],
+  "1851-1900": [
+   "Loose visible brushstrokes capturing fleeting light",
+   "Broken color dabs rendered side by side",
+   "Outdoor scenes painted directly from nature",
+   "Everyday peasant and working-class subjects emphasized",
+   "Soft atmospheric haze over landscapes and water",
+   "Bright unmixed pigments juxtaposed for vibrancy",
+   "Informal snapshot-like compositions with cropped edges",
+   "Claude Monet's haystacks and water lily series",
+   "Édouard Manet's flattened forms and bold contrasts",
+   "Urban leisure scenes of cafés and parks",
+   "Thick impasto surfaces with textured paint",
+   "Shifting natural light studied across seasons"
+  ]
+ },
+ "filtered": {
+  "1301-1350": [
+   "halos rendered as incised gold discs"
+  ],
+  "1351-1400": [
+   "Madonna and Child enthroned motif"
+  ],
+  "1401-1450": [
+   "Masaccio's solid, volumetric figures in space"
+  ],
+  "1451-1500": [
+   "Domenico Ghirlandaio's fresco narrative cycles"
+  ],
+  "1501-1550": [
+   "Michelangelo's muscular figures on the Sistine ceiling"
+  ],
+  "1551-1600": [
+   "Works by El Greco and Tintoretto",
+   "Bronzino's icy, aristocratic court portraits"
+  ],
+  "1601-1650": [
+   "Caravaggio-style chiaroscuro realism"
+  ],
+  "1651-1700": [
+   "Rembrandt's self-portraits and group commissions"
+  ],
+  "1701-1750": [
+   "Watteau's melancholic theatrical figures"
+  ],
+  "1751-1800": [
+   "Fragonard's swirling, airy garden scenes"
+  ],
+  "1801-1850": [
+   "J.M.W. Turner's swirling luminous seascapes"
+  ],
+  "1851-1900": [
+   "Claude Monet's haystacks and water lily series"
+  ]
+ }
+}

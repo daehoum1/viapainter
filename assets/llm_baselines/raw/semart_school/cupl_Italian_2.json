@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "What does an Italian school painting look like?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Rich religious iconography with gold leaf backgrounds, elongated saints, and Byzantine-influenced flat perspective, typical of early Sienese and Florentine altarpieces.\nWarm, harmonious color palettes with soft chiaroscuro, precise linear perspective, and balanced compositions rooted in Renaissance humanism.\nDramatic use of light and shadow, dynamic diagonal compositions, and intense emotional realism characteristic of the Baroque Italian tradition.\nIdealized human anatomy, classical architectural settings, and mythological or biblical subjects rendered with meticulous fresco technique.\nDelicate sfumato blending, atmospheric depth, and enigmatic facial expressions reminiscent of High Renaissance masterworks.\nVivid, luminous colors with theatrical staging and swirling movement, often depicting saints, angels, and celestial visions.\nDetailed architectural backdrops, symmetrical vanishing-point perspective, and serene, contemplative figures in quiet interior scenes.\nOrnate decorative borders, tempera on wood panels, and stylized gold halos surrounding solemn religious figures.\nMuscular, sculptural figures with twisting poses, inspired by ancient Roman statuary and rendered in bold fresco murals.\nSoft pastel hues, graceful drapery folds, and tender, intimate depictions of the Madonna and Child in domestic settings.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 478,
+   "cacheReadInputTokens": 2618,
+   "cacheCreationInputTokens": 1337,
+   "webSearchRequests": 0,
+   "costUSD": 0.010655600000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

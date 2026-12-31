@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "What does a French school painting look like?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Soft, dappled light falls across a garden or riverside scene rendered with loose, feathery brushstrokes in the Impressionist tradition.\n\nA formal academic composition depicts mythological figures with polished realism, rich glazes, and classical balance in the Beaux-Arts style.\n\nPastoral landscapes with gentle color harmonies and atmospheric perspective evoke the Barbizon school's quiet naturalism.\n\nFragmented planes and muted earth tones suggest a Cubist still life influenced by the Paris avant-garde.\n\nSunlit outdoor scenes of leisure, painted en plein air with visible, energetic brushwork, capture fleeting moments of everyday life.\n\nDelicate pastel colors and intimate domestic interiors reflect the tender sensibility of the Rococo era.\n\nBold, arbitrary color patches applied with expressive freedom characterize a Fauvist portrait or landscape.\n\nElegant, idealized nudes and historical narratives painted with smooth finish typify Neoclassical French academic tradition.\n\nDotted, pointillist strokes blend optically to form a shimmering harbor or park scene under bright daylight.\n\nDramatic chiaroscuro and emotional intensity mark a Romantic French canvas depicting struggle, nature's sublime power, or historical upheaval.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 440,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1312,
+   "webSearchRequests": 0,
+   "costUSD": 0.0101802,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

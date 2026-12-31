@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a painting from 1551 to 1600\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A dimly lit oil portrait shows a stiff Elizabethan noblewoman in a ruffed collar and pearl-studded gown, her expression inscrutable.\nA Mannerist religious scene depicts elongated saints twisting toward a radiant heavenly light amid swirling drapery.\nThe canvas captures a Venetian nobleman in black velvet, one hand resting on a sword hilt, background muted brown.\nA crowded mythological composition shows nude figures reclining beside a riverbank, rendered with glowing Venetian color.\nThe painting portrays a solemn crucifixion scene with elongated, anguished bodies typical of late Mannerist religious art.\nA richly dressed merchant family poses formally, their dark clothing offset by delicate lace collars and gold jewelry.\nThe scene depicts a biblical banquet with dozens of finely dressed figures crowded around an elaborately set table.\nA somber allegorical figure holds symbolic objects like a skull and hourglass, evoking themes of mortality and vanity.\nThe artwork shows a young prince in ornate armor, standing rigidly against a dark backdrop with a crest overhead.\nA pastoral scene renders shepherds and nymphs in idealized landscapes, softened by hazy atmospheric perspective and golden light.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 429,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1324,
+   "webSearchRequests": 0,
+   "costUSD": 0.0101182,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

@@ -1,0 +1,2 @@
+third_party/transclip and third_party/stata hold the authors' reference code (AGPL-3.0, LICENSE and COMMIT inside). src/transclip.py, src/stata.py and
+src/tta_grid.py are derived from that code and are distributed under AGPL-3.0; their docstrings list every change.

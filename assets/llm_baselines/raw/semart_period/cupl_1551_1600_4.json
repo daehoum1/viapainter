@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of a painting from 1551 to 1600:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A richly detailed oil portrait showing intricate lace collars and gilded ornamentation typical of late Renaissance court fashion.\n\nA dimly lit religious panel depicting saints amid dramatic chiaroscuro, characteristic of mid-sixteenth-century devotional altarpieces.\n\nA weathered canvas portraying a nobleman in dark velvet attire, his hand resting near an ornate hilted sword.\n\nA mythological scene rendered in warm earthen tones, showing classical figures draped in flowing Mannerist-style fabric.\n\nA formal court portrait of a woman wearing an elaborate ruff collar and jeweled headdress against a muted background.\n\nAn allegorical composition filled with symbolic objects, painted with the elongated forms typical of Mannerist artistic tradition.\n\nA somber depiction of a biblical narrative, with figures arranged in a crowded, theatrical Renaissance-era composition.\n\nA faded oil study of a merchant family, dressed in fine fabrics, standing before a richly patterned tapestry backdrop.\n\nA landscape painting blending pastoral scenery with distant architectural ruins, reflecting sixteenth-century humanist ideals.\n\nA devotional image of the Madonna and Child, rendered with soft modeling and idealized facial features common to the era.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 429,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.0101102,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

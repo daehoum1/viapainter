@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a Spanish school painting\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A group of uniformed schoolchildren sit at wooden desks in a sunlit classroom adorned with a Spanish flag.\nThe oil painting depicts a stern teacher lecturing rows of attentive students in an old Spanish schoolhouse.\nA rustic mural shows children playing in a courtyard outside a whitewashed Andalusian schoolyard.\nThe artwork captures a nun instructing young girls in a dim, candlelit convent classroom in Spain.\nVivid brushstrokes portray barefoot village children reading aloud from tattered books at rustic desks.\nA faded fresco reveals a classroom scene with a crucifix hanging above a blackboard filled with chalk letters.\nThe painting shows a schoolteacher pointing to a map of Spain while pupils watch intently from their seats.\nWarm earthy tones illustrate a crowded one-room school with children of various ages sharing benches.\nAn impressionistic piece captures the soft light filtering through tall windows onto studious young faces.\nThe historic canvas depicts a schoolmaster disciplining a boy while classmates nervously observe the scene.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 369,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0095022,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

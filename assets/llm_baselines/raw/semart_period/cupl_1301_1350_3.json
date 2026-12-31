@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a painting from 1301 to 1350\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A gaunt gold-ground Madonna and Child by Simone Martini stares out with elongated, sorrowful eyes and gilded halo tracery.\n\nA fresco fragment attributed to Giotto shows robed figures with solid, sculptural bodies breaking from Byzantine flatness.\n\nAn altarpiece panel depicts the Crucifixion in vivid egg-tempera, saints clustered stiffly beneath a punched-gold sky.\n\nA tondo of the Annunciation shows the angel Gabriel kneeling before Mary against a pattern of tooled gold leaf.\n\nA Sienese triptych presents the enthroned Virgin flanked by slender saints, their draperies rendered in rhythmic linear folds.\n\nA darkened panel shows Christ Pantocrator, stern-faced, blessing hand raised, framed by a jagged, ornate gothic border.\n\nA predella scene depicts tiny narrative figures in a saint's life, painted with lively gesture against flat architecture.\n\nAn early Trecento panel shows the Last Judgment, tiers of souls rising and falling beneath a haloed, seated Christ.\n\nA polyptych wing portrays a solitary bishop-saint holding a crozier, his robe patterned in faded crimson and gold.\n\nA fragmentary fresco shows mourners around the dead Christ, their grief conveyed through stiff yet emotive gestures.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 460,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1324,
+   "webSearchRequests": 0,
+   "costUSD": 0.0104282,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

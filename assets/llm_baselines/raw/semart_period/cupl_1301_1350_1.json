@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a painting from 1301 to 1350?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for tempera and gold leaf panel techniques typical of early Trecento Italian workshops.\n\nCheck for elongated Gothic figures with stylized drapery and limited spatial depth.\n\nExamine pigments for lapis lazuli blue and verdigris, common before 1350's material shifts.\n\nLook for dendrochronology dates on wood panels placing felling around 1280-1340.\n\nCheck for Sienese or Florentine stylistic markers like Duccio- or Giotto-influenced compositions.\n\nAnalyze craquelure patterns and panel construction consistent with early 14th-century joinery.\n\nLook for inscriptions, guild marks, or patron records referencing dates within that half-century.\n\nCheck iconography for pre-Black Death religious themes, before plague imagery became common.\n\nExamine underdrawing style using infrared reflectography for period-specific sketching methods.\n\nConsult provenance archives, church commission records, or inventories naming a specific artist and date.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 311,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0089222,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

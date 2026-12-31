@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a painting from 1751 to 1800\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A powdered-wig aristocrat poses stiffly beside a marble column, drapery swagged behind him in rich crimson folds.\n\nA young woman in a pale silk gown holds a small lapdog, her hair piled high with ribbons and pearls.\n\nThe oil painting depicts a pastoral scene with shepherds lounging beneath trees, sheep grazing under a soft golden sky.\n\nA general on horseback surveys a distant battlefield, smoke curling upward beneath a dramatic, stormy heaven.\n\nCherubic children play among garden statuary, their rosy cheeks glowing against a hazy, idyllic backdrop.\n\nAn elegant still life shows overripe fruit, a cracked pitcher, and wilting flowers on a dark wooden table.\n\nA merchant family stands formally in a wood-paneled parlor, the father's hand resting on a globe.\n\nCandlelight illuminates a solitary philosopher hunched over manuscripts, shadows deepening the room's quiet solemnity.\n\nA noblewoman in blue satin reclines on a chaise, a fan half-open in her delicate, gloved hand.\n\nFishermen haul nets from a wooden boat as gulls wheel above a churning, silver-grey harbor sea.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 409,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1324,
+   "webSearchRequests": 0,
+   "costUSD": 0.0099182,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

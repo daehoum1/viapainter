@@ -1,0 +1,16 @@
+setting,backbone,seed,method,bacc
+semart-period,ViT-L-14_openai,42,Ours,0.49181077424906244
+semart-period,ViT-L-14_openai,42,CGPR,0.37664154717961607
+semart-period,ViT-L-14_openai,42,ZLaP,0.41702373794408815
+semart-period,ViT-L-14_openai,43,Ours,0.47184453624975425
+semart-period,ViT-L-14_openai,43,CGPR,0.3655607453282402
+semart-period,ViT-L-14_openai,43,ZLaP,0.39534237166728187
+semart-period,ViT-L-14_openai,44,Ours,0.4833884273040417
+semart-period,ViT-L-14_openai,44,CGPR,0.386227230771679
+semart-period,ViT-L-14_openai,44,ZLaP,0.41734018737866885
+semart-period,ViT-L-14_openai,45,Ours,0.49308319947080365
+semart-period,ViT-L-14_openai,45,CGPR,0.3864085274577149
+semart-period,ViT-L-14_openai,45,ZLaP,0.4258361800336314
+semart-period,ViT-L-14_openai,46,Ours,0.4822306006457094
+semart-period,ViT-L-14_openai,46,CGPR,0.38022873586161793
+semart-period,ViT-L-14_openai,46,ZLaP,0.4156204296119381

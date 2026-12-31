@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a painting from 1851 to 1900\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A somber Realist canvas from the 1850s depicts weary peasants stooped over a golden field at dusk.\n\nA luminous Impressionist scene from the 1870s shows sunlight dappling a riverside picnic beneath rustling trees.\n\nA grand academic portrait from the 1860s presents an aristocratic woman in a rich velvet gown against a shadowy backdrop.\n\nA dramatic seascape from the 1880s captures crashing waves battering a lone lighthouse under stormy skies.\n\nA tender domestic scene from the 1890s portrays a mother gently cradling her sleeping infant by candlelight.\n\nA vivid orientalist painting from the 1850s illustrates a bustling marketplace filled with vibrant fabrics and spice merchants.\n\nA haunting Pre-Raphaelite work from the 1860s shows a pale maiden floating among reeds in a moonlit stream.\n\nA bold Post-Impressionist landscape from the 1890s renders swirling brushstrokes of cypress trees beneath a turbulent night sky.\n\nA quiet still life from the 1870s arranges ripe fruit, wine, and wilting flowers atop a rustic wooden table.\n\nA heroic history painting from the 1850s depicts soldiers charging across a smoke-filled battlefield under a torn flag.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 432,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1324,
+   "webSearchRequests": 0,
+   "costUSD": 0.0101482,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

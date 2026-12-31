@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a painting from 1301 to 1350 looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A gold-leaf background surrounds elongated, stylized saints painted with flattened perspective and rich egg tempera colors.\nFresco cycles depict biblical scenes with expressive faces, emerging naturalism, and simplified architectural settings.\nPanel paintings show a Madonna and Child enthroned, haloed in gold, with delicate linear drapery folds.\nColors are jewel-toned, applied in tempera on wood panels prepared with gesso and gold leaf.\nFigures appear slightly more three-dimensional than earlier Byzantine icons, hinting at Giotto's spatial innovations.\nReligious narratives unfold across small predella panels beneath a larger central altarpiece image.\nFaces show subtle emotion and modeling, a departure from rigid, flat Byzantine iconography.\nCompositions favor symmetry, with saints arranged hierarchically by size to denote spiritual importance.\nBackgrounds glow with punched gold patterns, while robes display rhythmic, calligraphic drapery lines.\nScenes blend religious symbolism with early attempts at depth, shadow, and lifelike human gesture.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 414,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.009960199999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 33,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

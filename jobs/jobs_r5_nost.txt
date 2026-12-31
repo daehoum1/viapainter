@@ -1,0 +1,150 @@
+scripts/exp_main.py wikiart ViT-B-32_openai --methods 'Ours,Ours (no labels)' --out results/exp_main_r5
+scripts/exp_heldout.py wikiart ViT-B-32_openai --methods 'Ours,Ours (no labels)' --out results/exp_heldout_r5
+scripts/exp_removal_audit.py wikiart ViT-B-32_openai
+scripts/exp_main.py wikiart ViT-B-32_metaclip_fullcc --methods 'Ours,Ours (no labels)' --out results/exp_main_r5
+scripts/exp_heldout.py wikiart ViT-B-32_metaclip_fullcc --methods 'Ours,Ours (no labels)' --out results/exp_heldout_r5
+scripts/exp_removal_audit.py wikiart ViT-B-32_metaclip_fullcc
+scripts/exp_main.py wikiart EVA02-B-16_merged2b_s8b_b131k --methods 'Ours,Ours (no labels)' --out results/exp_main_r5
+scripts/exp_heldout.py wikiart EVA02-B-16_merged2b_s8b_b131k --methods 'Ours,Ours (no labels)' --out results/exp_heldout_r5
+scripts/exp_removal_audit.py wikiart EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_main.py wikiart ViT-B-16-SigLIP_webli --methods 'Ours,Ours (no labels)' --out results/exp_main_r5
+scripts/exp_heldout.py wikiart ViT-B-16-SigLIP_webli --methods 'Ours,Ours (no labels)' --out results/exp_heldout_r5
+scripts/exp_removal_audit.py wikiart ViT-B-16-SigLIP_webli
+scripts/exp_main.py wikiart ViT-L-14_openai --methods 'Ours,Ours (no labels)' --out results/exp_main_r5
+scripts/exp_heldout.py wikiart ViT-L-14_openai --methods 'Ours,Ours (no labels)' --out results/exp_heldout_r5
+scripts/exp_removal_audit.py wikiart ViT-L-14_openai
+scripts/exp_main.py wikiart SO400M-SigLIP-384 --methods 'Ours,Ours (no labels)' --out results/exp_main_r5
+scripts/exp_heldout.py wikiart SO400M-SigLIP-384 --methods 'Ours,Ours (no labels)' --out results/exp_heldout_r5
+scripts/exp_removal_audit.py wikiart SO400M-SigLIP-384
+scripts/exp_main.py wikiart ViT-B-32_openai --protocol image --methods Ours --out results/exp_image_r5
+ENTITY_LEXICAL=1 scripts/exp_confirm.py wikiart ViT-B-32_openai 'Ours,Ours (no labels),Ours (strict KB)' results/exp_confirm_r5
+ENTITY_LEXICAL=1 scripts/exp_heldout.py wikiart ViT-B-32_openai --strict --methods 'Ours,Ours (inductive)' --out results/exp_heldout_lex
+ENTITY_LEXICAL=1 scripts/exp_mechanism.py wikiart ViT-B-32_openai results/exp_mech_lex 'no test painter in KB,no pooled painter in KB (strict)'
+scripts/exp_mechanism.py wikiart ViT-B-32_openai
+scripts/exp_ablation.py wikiart ViT-B-32_openai
+scripts/exp_review.py wikiart ViT-B-32_openai
+scripts/exp_fusion.py wikiart ViT-B-32_openai
+scripts/exp_em.py wikiart ViT-B-32_openai
+scripts/exp_kb_otherllm.py wikiart ViT-B-32_openai
+scripts/exp_shift.py wikiart ViT-B-32_openai
+scripts/exp_beta.py wikiart ViT-B-32_openai
+scripts/exp_main.py wikiart ViT-B-32_metaclip_fullcc --protocol image --methods Ours --out results/exp_image_r5
+ENTITY_LEXICAL=1 scripts/exp_confirm.py wikiart ViT-B-32_metaclip_fullcc 'Ours,Ours (no labels),Ours (strict KB)' results/exp_confirm_r5
+ENTITY_LEXICAL=1 scripts/exp_heldout.py wikiart ViT-B-32_metaclip_fullcc --strict --methods 'Ours,Ours (inductive)' --out results/exp_heldout_lex
+ENTITY_LEXICAL=1 scripts/exp_mechanism.py wikiart ViT-B-32_metaclip_fullcc results/exp_mech_lex 'no test painter in KB,no pooled painter in KB (strict)'
+scripts/exp_mechanism.py wikiart ViT-B-32_metaclip_fullcc
+scripts/exp_ablation.py wikiart ViT-B-32_metaclip_fullcc
+scripts/exp_review.py wikiart ViT-B-32_metaclip_fullcc
+scripts/exp_fusion.py wikiart ViT-B-32_metaclip_fullcc
+scripts/exp_em.py wikiart ViT-B-32_metaclip_fullcc
+scripts/exp_kb_otherllm.py wikiart ViT-B-32_metaclip_fullcc
+scripts/exp_shift.py wikiart ViT-B-32_metaclip_fullcc
+scripts/exp_beta.py wikiart ViT-B-32_metaclip_fullcc
+scripts/exp_main.py wikiart EVA02-B-16_merged2b_s8b_b131k --protocol image --methods Ours --out results/exp_image_r5
+ENTITY_LEXICAL=1 scripts/exp_confirm.py wikiart EVA02-B-16_merged2b_s8b_b131k 'Ours,Ours (no labels),Ours (strict KB)' results/exp_confirm_r5
+ENTITY_LEXICAL=1 scripts/exp_heldout.py wikiart EVA02-B-16_merged2b_s8b_b131k --strict --methods 'Ours,Ours (inductive)' --out results/exp_heldout_lex
+ENTITY_LEXICAL=1 scripts/exp_mechanism.py wikiart EVA02-B-16_merged2b_s8b_b131k results/exp_mech_lex 'no test painter in KB,no pooled painter in KB (strict)'
+scripts/exp_mechanism.py wikiart EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_ablation.py wikiart EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_review.py wikiart EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_fusion.py wikiart EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_em.py wikiart EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_kb_otherllm.py wikiart EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_shift.py wikiart EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_beta.py wikiart EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_main.py wikiart ViT-B-16-SigLIP_webli --protocol image --methods Ours --out results/exp_image_r5
+ENTITY_LEXICAL=1 scripts/exp_confirm.py wikiart ViT-B-16-SigLIP_webli 'Ours,Ours (no labels),Ours (strict KB)' results/exp_confirm_r5
+ENTITY_LEXICAL=1 scripts/exp_heldout.py wikiart ViT-B-16-SigLIP_webli --strict --methods 'Ours,Ours (inductive)' --out results/exp_heldout_lex
+ENTITY_LEXICAL=1 scripts/exp_mechanism.py wikiart ViT-B-16-SigLIP_webli results/exp_mech_lex 'no test painter in KB,no pooled painter in KB (strict)'
+scripts/exp_mechanism.py wikiart ViT-B-16-SigLIP_webli
+scripts/exp_ablation.py wikiart ViT-B-16-SigLIP_webli
+scripts/exp_review.py wikiart ViT-B-16-SigLIP_webli
+scripts/exp_fusion.py wikiart ViT-B-16-SigLIP_webli
+scripts/exp_em.py wikiart ViT-B-16-SigLIP_webli
+scripts/exp_kb_otherllm.py wikiart ViT-B-16-SigLIP_webli
+scripts/exp_shift.py wikiart ViT-B-16-SigLIP_webli
+scripts/exp_beta.py wikiart ViT-B-16-SigLIP_webli
+scripts/exp_main.py mp100k ViT-B-32_openai --methods 'Ours,Ours (no labels)' --out results/exp_main_r5
+scripts/exp_heldout.py mp100k ViT-B-32_openai --methods 'Ours,Ours (no labels)' --out results/exp_heldout_r5
+scripts/exp_removal_audit.py mp100k ViT-B-32_openai
+scripts/exp_main.py mp100k ViT-B-32_metaclip_fullcc --methods 'Ours,Ours (no labels)' --out results/exp_main_r5
+scripts/exp_heldout.py mp100k ViT-B-32_metaclip_fullcc --methods 'Ours,Ours (no labels)' --out results/exp_heldout_r5
+scripts/exp_removal_audit.py mp100k ViT-B-32_metaclip_fullcc
+scripts/exp_main.py mp100k EVA02-B-16_merged2b_s8b_b131k --methods 'Ours,Ours (no labels)' --out results/exp_main_r5
+scripts/exp_heldout.py mp100k EVA02-B-16_merged2b_s8b_b131k --methods 'Ours,Ours (no labels)' --out results/exp_heldout_r5
+scripts/exp_removal_audit.py mp100k EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_main.py mp100k ViT-B-16-SigLIP_webli --methods 'Ours,Ours (no labels)' --out results/exp_main_r5
+scripts/exp_heldout.py mp100k ViT-B-16-SigLIP_webli --methods 'Ours,Ours (no labels)' --out results/exp_heldout_r5
+scripts/exp_removal_audit.py mp100k ViT-B-16-SigLIP_webli
+scripts/exp_main.py mp100k ViT-L-14_openai --methods 'Ours,Ours (no labels)' --out results/exp_main_r5
+scripts/exp_heldout.py mp100k ViT-L-14_openai --methods 'Ours,Ours (no labels)' --out results/exp_heldout_r5
+scripts/exp_removal_audit.py mp100k ViT-L-14_openai
+scripts/exp_main.py mp100k SO400M-SigLIP-384 --methods 'Ours,Ours (no labels)' --out results/exp_main_r5
+scripts/exp_heldout.py mp100k SO400M-SigLIP-384 --methods 'Ours,Ours (no labels)' --out results/exp_heldout_r5
+scripts/exp_removal_audit.py mp100k SO400M-SigLIP-384
+scripts/exp_main.py mp100k ViT-B-32_openai --protocol image --methods Ours --out results/exp_image_r5
+ENTITY_LEXICAL=1 scripts/exp_confirm.py mp100k ViT-B-32_openai 'Ours,Ours (no labels),Ours (strict KB)' results/exp_confirm_r5
+ENTITY_LEXICAL=1 scripts/exp_heldout.py mp100k ViT-B-32_openai --strict --methods 'Ours,Ours (inductive)' --out results/exp_heldout_lex
+ENTITY_LEXICAL=1 scripts/exp_mechanism.py mp100k ViT-B-32_openai results/exp_mech_lex 'no test painter in KB,no pooled painter in KB (strict)'
+scripts/exp_mechanism.py mp100k ViT-B-32_openai
+scripts/exp_ablation.py mp100k ViT-B-32_openai
+scripts/exp_review.py mp100k ViT-B-32_openai
+scripts/exp_fusion.py mp100k ViT-B-32_openai
+scripts/exp_em.py mp100k ViT-B-32_openai
+scripts/exp_kb_otherllm.py mp100k ViT-B-32_openai
+scripts/exp_shift.py mp100k ViT-B-32_openai
+scripts/exp_beta.py mp100k ViT-B-32_openai
+scripts/exp_main.py mp100k ViT-B-32_metaclip_fullcc --protocol image --methods Ours --out results/exp_image_r5
+ENTITY_LEXICAL=1 scripts/exp_confirm.py mp100k ViT-B-32_metaclip_fullcc 'Ours,Ours (no labels),Ours (strict KB)' results/exp_confirm_r5
+ENTITY_LEXICAL=1 scripts/exp_heldout.py mp100k ViT-B-32_metaclip_fullcc --strict --methods 'Ours,Ours (inductive)' --out results/exp_heldout_lex
+ENTITY_LEXICAL=1 scripts/exp_mechanism.py mp100k ViT-B-32_metaclip_fullcc results/exp_mech_lex 'no test painter in KB,no pooled painter in KB (strict)'
+scripts/exp_mechanism.py mp100k ViT-B-32_metaclip_fullcc
+scripts/exp_ablation.py mp100k ViT-B-32_metaclip_fullcc
+scripts/exp_review.py mp100k ViT-B-32_metaclip_fullcc
+scripts/exp_fusion.py mp100k ViT-B-32_metaclip_fullcc
+scripts/exp_em.py mp100k ViT-B-32_metaclip_fullcc
+scripts/exp_kb_otherllm.py mp100k ViT-B-32_metaclip_fullcc
+scripts/exp_shift.py mp100k ViT-B-32_metaclip_fullcc
+scripts/exp_beta.py mp100k ViT-B-32_metaclip_fullcc
+scripts/exp_main.py mp100k EVA02-B-16_merged2b_s8b_b131k --protocol image --methods Ours --out results/exp_image_r5
+ENTITY_LEXICAL=1 scripts/exp_confirm.py mp100k EVA02-B-16_merged2b_s8b_b131k 'Ours,Ours (no labels),Ours (strict KB)' results/exp_confirm_r5
+ENTITY_LEXICAL=1 scripts/exp_heldout.py mp100k EVA02-B-16_merged2b_s8b_b131k --strict --methods 'Ours,Ours (inductive)' --out results/exp_heldout_lex
+ENTITY_LEXICAL=1 scripts/exp_mechanism.py mp100k EVA02-B-16_merged2b_s8b_b131k results/exp_mech_lex 'no test painter in KB,no pooled painter in KB (strict)'
+scripts/exp_mechanism.py mp100k EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_ablation.py mp100k EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_review.py mp100k EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_fusion.py mp100k EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_em.py mp100k EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_kb_otherllm.py mp100k EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_shift.py mp100k EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_beta.py mp100k EVA02-B-16_merged2b_s8b_b131k
+scripts/exp_main.py mp100k ViT-B-16-SigLIP_webli --protocol image --methods Ours --out results/exp_image_r5
+ENTITY_LEXICAL=1 scripts/exp_confirm.py mp100k ViT-B-16-SigLIP_webli 'Ours,Ours (no labels),Ours (strict KB)' results/exp_confirm_r5
+ENTITY_LEXICAL=1 scripts/exp_heldout.py mp100k ViT-B-16-SigLIP_webli --strict --methods 'Ours,Ours (inductive)' --out results/exp_heldout_lex
+ENTITY_LEXICAL=1 scripts/exp_mechanism.py mp100k ViT-B-16-SigLIP_webli results/exp_mech_lex 'no test painter in KB,no pooled painter in KB (strict)'
+scripts/exp_mechanism.py mp100k ViT-B-16-SigLIP_webli
+scripts/exp_ablation.py mp100k ViT-B-16-SigLIP_webli
+scripts/exp_review.py mp100k ViT-B-16-SigLIP_webli
+scripts/exp_fusion.py mp100k ViT-B-16-SigLIP_webli
+scripts/exp_em.py mp100k ViT-B-16-SigLIP_webli
+scripts/exp_kb_otherllm.py mp100k ViT-B-16-SigLIP_webli
+scripts/exp_shift.py mp100k ViT-B-16-SigLIP_webli
+scripts/exp_beta.py mp100k ViT-B-16-SigLIP_webli
+ENTITY_LEXICAL=1 scripts/exp_wdstyle.py ViT-B-32_openai 'Ours;Ours (no labels);Ours (strict KB)' results/exp_wdstyle_r5
+ENTITY_LEXICAL=1 scripts/exp_semart.py school ViT-B-32_openai 'Ours,Ours (no labels),Ours (strict KB)' results/exp_semart_r5
+ENTITY_LEXICAL=1 scripts/exp_semart.py period ViT-B-32_openai 'Ours,Ours (no labels),Ours (strict KB)' results/exp_semart_r5
+ENTITY_LEXICAL=1 scripts/exp_wdstyle.py ViT-B-32_metaclip_fullcc 'Ours;Ours (no labels);Ours (strict KB)' results/exp_wdstyle_r5
+ENTITY_LEXICAL=1 scripts/exp_semart.py school ViT-B-32_metaclip_fullcc 'Ours,Ours (no labels),Ours (strict KB)' results/exp_semart_r5
+ENTITY_LEXICAL=1 scripts/exp_semart.py period ViT-B-32_metaclip_fullcc 'Ours,Ours (no labels),Ours (strict KB)' results/exp_semart_r5
+ENTITY_LEXICAL=1 scripts/exp_wdstyle.py EVA02-B-16_merged2b_s8b_b131k 'Ours;Ours (no labels);Ours (strict KB)' results/exp_wdstyle_r5
+ENTITY_LEXICAL=1 scripts/exp_semart.py school EVA02-B-16_merged2b_s8b_b131k 'Ours,Ours (no labels),Ours (strict KB)' results/exp_semart_r5
+ENTITY_LEXICAL=1 scripts/exp_semart.py period EVA02-B-16_merged2b_s8b_b131k 'Ours,Ours (no labels),Ours (strict KB)' results/exp_semart_r5
+ENTITY_LEXICAL=1 scripts/exp_wdstyle.py ViT-B-16-SigLIP_webli 'Ours;Ours (no labels);Ours (strict KB)' results/exp_wdstyle_r5
+ENTITY_LEXICAL=1 scripts/exp_semart.py school ViT-B-16-SigLIP_webli 'Ours,Ours (no labels),Ours (strict KB)' results/exp_semart_r5
+ENTITY_LEXICAL=1 scripts/exp_semart.py period ViT-B-16-SigLIP_webli 'Ours,Ours (no labels),Ours (strict KB)' results/exp_semart_r5
+ENTITY_LEXICAL=1 scripts/exp_wdstyle.py ViT-L-14_openai 'Ours;Ours (no labels);Ours (strict KB)' results/exp_wdstyle_r5
+ENTITY_LEXICAL=1 scripts/exp_semart.py school ViT-L-14_openai 'Ours,Ours (no labels),Ours (strict KB)' results/exp_semart_r5
+ENTITY_LEXICAL=1 scripts/exp_semart.py period ViT-L-14_openai 'Ours,Ours (no labels),Ours (strict KB)' results/exp_semart_r5
+ENTITY_LEXICAL=1 scripts/exp_wdstyle.py SO400M-SigLIP-384 'Ours;Ours (no labels);Ours (strict KB)' results/exp_wdstyle_r5
+ENTITY_LEXICAL=1 scripts/exp_semart.py school SO400M-SigLIP-384 'Ours,Ours (no labels),Ours (strict KB)' results/exp_semart_r5
+ENTITY_LEXICAL=1 scripts/exp_semart.py period SO400M-SigLIP-384 'Ours,Ours (no labels),Ours (strict KB)' results/exp_semart_r5

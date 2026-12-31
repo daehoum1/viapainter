@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a painting from 1451 to 1500 looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A richly detailed panel painting with egg tempera or early oil glazes, glowing jewel-toned colors, and gold-leaf halos on saintly figures.\nLinear perspective draws the eye through a tiled Renaissance courtyard or classical loggia toward a distant hazy landscape.\nFigures appear more naturalistic and anatomically studied, often modeled with soft chiaroscuro shading beneath flowing drapery.\nA Madonna and Child sit enthroned amid symmetrical architecture, flanked by saints in quiet, contemplative poses.\nNorthern European panels show minute realism\u2014wrinkled skin, glinting jewelry, and mirror reflections rendered in luminous oil paint.\nMythological scenes unfold with idealized nude figures inspired by antique sculpture, set against pastoral, flower-strewn meadows.\nPortraits present sitters in strict profile or three-quarter view, dressed in brocade, against dark or symbolic backgrounds.\nReligious narratives are staged with theatrical gesture, muted earthy pigments, and carefully rendered architectural framing devices.\nFresco cycles depict biblical or civic stories across wide walls, using unified perspective to link multiple episodes seamlessly.\nDelicate egg-tempera underpainting shows through translucent oil glazes, giving skin tones a subtle, almost porcelain luminosity.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 513,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.0109502,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 49,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

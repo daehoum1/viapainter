@@ -1,0 +1,7652 @@
+{
+ "model": "claude-sonnet-5",
+ "system": "You are an art historian. Answer with valid JSON only.",
+ "list_prompt": "List {n} painters who belong to the {c} school of painting. Include both famous and lesser-known painters who produced a substantial body of work. Return a JSON array of full names only, most representative first.",
+ "dist_prompt": "School list: {cls}.\nFor each painter below, estimate the probability that the painter is assigned to each school in the list (by nationality or training). Use the key \"other\" for schools outside the list. Probabilities for a painter must sum to 1; omit zero entries. If you do not know a painter, give {{\"other\": 1}}.\nReturn one JSON object mapping each painter name exactly as written to its probability object.\nPainters:\n{names}",
+ "classes": [
+  "Italian",
+  "Dutch",
+  "French",
+  "Flemish",
+  "German",
+  "Spanish",
+  "English",
+  "Netherlandish",
+  "Austrian",
+  "Hungarian"
+ ],
+ "kb": {
+  "d0": {
+   "Italian": [
+    "Leonardo da Vinci",
+    "Michelangelo Buonarroti",
+    "Raphael",
+    "Titian",
+    "Sandro Botticelli",
+    "Caravaggio",
+    "Giotto di Bondone",
+    "Masaccio",
+    "Fra Angelico",
+    "Piero della Francesca",
+    "Giovanni Bellini",
+    "Domenico Ghirlandaio",
+    "Andrea Mantegna",
+    "Paolo Veronese",
+    "Tintoretto",
+    "Correggio",
+    "Giorgione",
+    "Antonello da Messina",
+    "Filippo Lippi",
+    "Filippino Lippi",
+    "Andrea del Sarto",
+    "Perugino",
+    "Pinturicchio",
+    "Luca Signorelli",
+    "Domenico Veneziano",
+    "Paolo Uccello",
+    "Benozzo Gozzoli",
+    "Cimabue",
+    "Duccio di Buoninsegna",
+    "Simone Martini",
+    "Ambrogio Lorenzetti",
+    "Pietro Lorenzetti",
+    "Gentile da Fabriano",
+    "Pisanello",
+    "Carlo Crivelli",
+    "Vittore Carpaccio",
+    "Cosimo Tura",
+    "Francesco del Cossa",
+    "Ercole de' Roberti",
+    "Lorenzo Lotto",
+    "Sebastiano del Piombo",
+    "Andrea del Verrocchio",
+    "Piero di Cosimo",
+    "Luca della Robbia",
+    "Guido Reni",
+    "Annibale Carracci",
+    "Agostino Carracci",
+    "Ludovico Carracci",
+    "Domenichino",
+    "Guercino",
+    "Artemisia Gentileschi",
+    "Orazio Gentileschi",
+    "Giovanni Battista Tiepolo",
+    "Canaletto",
+    "Francesco Guardi",
+    "Rosalba Carriera",
+    "Giambattista Pittoni",
+    "Sebastiano Ricci",
+    "Pietro Longhi",
+    "Bernardo Bellotto",
+    "Salvator Rosa",
+    "Luca Giordano",
+    "Mattia Preti",
+    "Bernardo Strozzi",
+    "Giovanni Battista Moroni",
+    "Bronzino",
+    "Jacopo Pontormo",
+    "Rosso Fiorentino",
+    "Parmigianino",
+    "Giulio Romano",
+    "Giorgio Vasari",
+    "Federico Barocci",
+    "Lavinia Fontana",
+    "Sofonisba Anguissola",
+    "Palma il Vecchio",
+    "Palma il Giovane",
+    "Jacopo Bassano",
+    "Francesco Bassano",
+    "Vincenzo Catena",
+    "Giovanni Antonio Boltraffio",
+    "Bernardino Luini",
+    "Cesare da Sesto",
+    "Andrea Solario",
+    "Marco Palmezzano",
+    "Melozzo da Forlì",
+    "Francesco Francia",
+    "Timoteo Viti",
+    "Girolamo Genga",
+    "Dosso Dossi",
+    "Battista Dossi",
+    "Giovanni da Udine",
+    "Polidoro da Caravaggio",
+    "Rutilio Manetti",
+    "Orazio Borgianni",
+    "Carlo Saraceni",
+    "Giovanni Lanfranco",
+    "Pietro da Cortona",
+    "Andrea Pozzo",
+    "Carlo Maratta",
+    "Gaspare Traversi",
+    "Giuseppe Maria Crespi",
+    "Giacomo Ceruti",
+    "Alessandro Magnasco",
+    "Francesco Solimena"
+   ],
+   "Dutch": [
+    "Rembrandt van Rijn",
+    "Johannes Vermeer",
+    "Frans Hals",
+    "Jan Steen",
+    "Pieter de Hooch",
+    "Gerard Dou",
+    "Jacob van Ruisdael",
+    "Meindert Hobbema",
+    "Aelbert Cuyp",
+    "Willem Kalf",
+    "Gerrit Dou",
+    "Jan van Goyen",
+    "Salomon van Ruysdael",
+    "Adriaen van Ostade",
+    "Isaac van Ostade",
+    "Gabriel Metsu",
+    "Nicolaes Maes",
+    "Pieter Claesz",
+    "Willem Claesz Heda",
+    "Jan Davidsz de Heem",
+    "Willem van Aelst",
+    "Rachel Ruysch",
+    "Judith Leyster",
+    "Emanuel de Witte",
+    "Pieter Saenredam",
+    "Gerrit Berckheyde",
+    "Job Berckheyde",
+    "Hendrick Avercamp",
+    "Aert van der Neer",
+    "Philips Wouwerman",
+    "Paulus Potter",
+    "Karel Dujardin",
+    "Adriaen van de Velde",
+    "Willem van de Velde the Younger",
+    "Willem van de Velde the Elder",
+    "Jan van de Cappelle",
+    "Simon de Vlieger",
+    "Ludolf Bakhuizen",
+    "Cornelis Springer",
+    "Frans van Mieris the Elder",
+    "Willem van Mieris",
+    "Godfried Schalcken",
+    "Caspar Netscher",
+    "Adriaen Coorte",
+    "Abraham van Beijeren",
+    "Melchior d'Hondecoeter",
+    "Jan Weenix",
+    "Jan Baptist Weenix",
+    "Cornelis de Man",
+    "Jacob Ochtervelt",
+    "Pieter de Bloot",
+    "Cornelis Bega",
+    "Adriaen Brouwer",
+    "Egbert van der Poel",
+    "Aert de Gelder",
+    "Carel Fabritius",
+    "Barent Fabritius",
+    "Ferdinand Bol",
+    "Govert Flinck",
+    "Gerbrand van den Eeckhout",
+    "Jan Lievens",
+    "Pieter Lastman",
+    "Jacob Adriaensz Backer",
+    "Nicolaes Berchem",
+    "Jan Both",
+    "Herman van Swanevelt",
+    "Bartholomeus van der Helst",
+    "Thomas de Keyser",
+    "Cornelis van Poelenburch",
+    "Jan Asselijn",
+    "Jan Baptist Weenix",
+    "Adam Pijnacker",
+    "Roelant Savery",
+    "Hendrick Cornelisz van Vliet",
+    "Dirck van Delen",
+    "Anthonie van Borssum",
+    "Hendrik ten Oever",
+    "Jan van der Heyden",
+    "Cornelis Troost",
+    "Jacob de Wit",
+    "Philips Koninck",
+    "Aelbert van der Schoor",
+    "Cornelis Saftleven",
+    "Herman Saftleven",
+    "Barend Cornelisz van der Kool",
+    "Jan van Kessel",
+    "Hendrick Sorgh",
+    "Jan Miense Molenaer",
+    "Egbert van Heemskerck",
+    "Dirck Hals",
+    "Willem Buytewech",
+    "Hendrick Terbrugghen",
+    "Gerard van Honthorst",
+    "Dirk van Baburen",
+    "Jan Lievens",
+    "Michiel van Musscher",
+    "Eglon van der Neer",
+    "Simon Luttichuys",
+    "Pieter van Roestraten",
+    "Willem Duyster",
+    "Cornelis van Haarlem",
+    "Abraham Storck"
+   ],
+   "French": [
+    "Claude Monet",
+    "Pierre-Auguste Renoir",
+    "Edgar Degas",
+    "Paul Cézanne",
+    "Édouard Manet",
+    "Camille Pissarro",
+    "Henri de Toulouse-Lautrec",
+    "Georges Seurat",
+    "Paul Gauguin",
+    "Eugène Delacroix",
+    "Jean-Auguste-Dominique Ingres",
+    "Jacques-Louis David",
+    "Nicolas Poussin",
+    "Antoine Watteau",
+    "Jean-Honoré Fragonard",
+    "François Boucher",
+    "Gustave Courbet",
+    "Jean-François Millet",
+    "Théodore Géricault",
+    "Camille Corot",
+    "Henri Matisse",
+    "Georges Braque",
+    "Henri Rousseau",
+    "Paul Signac",
+    "Berthe Morisot",
+    "Mary Cassatt",
+    "Gustave Caillebotte",
+    "Alfred Sisley",
+    "Odilon Redon",
+    "Pierre Bonnard",
+    "Édouard Vuillard",
+    "Maurice Utrillo",
+    "Suzanne Valadon",
+    "Fernand Léger",
+    "Robert Delaunay",
+    "Sonia Delaunay",
+    "André Derain",
+    "Maurice de Vlaminck",
+    "Raoul Dufy",
+    "Georges Rouault",
+    "Amedeo Modigliani",
+    "Marc Chagall",
+    "Jean Fouquet",
+    "Georges de La Tour",
+    "Simon Vouet",
+    "Charles Le Brun",
+    "Hyacinthe Rigaud",
+    "Nicolas de Largillière",
+    "Jean-Baptiste-Siméon Chardin",
+    "Élisabeth Vigée Le Brun",
+    "Jacques-Louis David",
+    "Anne-Louis Girodet",
+    "Pierre-Paul Prud'hon",
+    "Antoine-Jean Gros",
+    "Jean-Baptiste Camille Corot",
+    "Théodore Chassériau",
+    "Narcisse Virgile Diaz de la Peña",
+    "Charles-François Daubigny",
+    "Constant Troyon",
+    "Jules Dupré",
+    "Rosa Bonheur",
+    "William-Adolphe Bouguereau",
+    "Alexandre Cabanel",
+    "Jean-Léon Gérôme",
+    "Puvis de Chavannes",
+    "Gustave Moreau",
+    "Odilon Redon",
+    "James Tissot",
+    "Édouard Detaille",
+    "Ernest Meissonier",
+    "Henri Fantin-Latour",
+    "Jean-Baptiste Carpeaux",
+    "Frédéric Bazille",
+    "Armand Guillaumin",
+    "Gustave Loiseau",
+    "Maximilien Luce",
+    "Henri-Edmond Cross",
+    "Albert Marquet",
+    "Kees van Dongen",
+    "Othon Friesz",
+    "Jean Metzinger",
+    "Albert Gleizes",
+    "Francis Picabia",
+    "Marcel Duchamp",
+    "Jean Arp",
+    "Yves Tanguy",
+    "André Masson",
+    "Jean Dubuffet",
+    "Nicolas de Staël",
+    "Balthus",
+    "Yves Klein",
+    "Jean Cocteau",
+    "Le Nain brothers",
+    "Philippe de Champaigne",
+    "Eustache Le Sueur",
+    "Sébastien Bourdon",
+    "Claude Lorrain",
+    "Jean-Marc Nattier",
+    "Jean-Baptiste Greuze",
+    "Hubert Robert",
+    "Théodore Rousseau",
+    "Paul Sérusier"
+   ],
+   "Flemish": [
+    "Jan van Eyck",
+    "Rogier van der Weyden",
+    "Robert Campin",
+    "Hans Memling",
+    "Hugo van der Goes",
+    "Dieric Bouts",
+    "Petrus Christus",
+    "Gerard David",
+    "Quentin Matsys",
+    "Joachim Patinir",
+    "Pieter Bruegel the Elder",
+    "Peter Paul Rubens",
+    "Anthony van Dyck",
+    "Jacob Jordaens",
+    "Jan Brueghel the Elder",
+    "Jan Brueghel the Younger",
+    "Pieter Brueghel the Younger",
+    "David Teniers the Younger",
+    "David Teniers the Elder",
+    "Frans Snyders",
+    "Cornelis de Vos",
+    "Frans Hals",
+    "Adriaen Brouwer",
+    "Jacob van Oost",
+    "Gaspar de Crayer",
+    "Theodoor van Thulden",
+    "Erasmus Quellinus II",
+    "Justus van Egmont",
+    "Abraham Janssens",
+    "Cornelis Schut",
+    "Pieter Neefs the Elder",
+    "Frans Francken the Younger",
+    "Frans Francken the Elder",
+    "Hieronymus Francken I",
+    "Ambrosius Francken I",
+    "Marinus van Reymerswale",
+    "Jan Sanders van Hemessen",
+    "Pieter Aertsen",
+    "Frans Floris",
+    "Michiel Coxcie",
+    "Jan Massys",
+    "Cornelis Massys",
+    "Pieter Coecke van Aelst",
+    "Bernard van Orley",
+    "Jan Gossaert",
+    "Joos van Cleve",
+    "Ambrosius Benson",
+    "Adriaen Isenbrant",
+    "Simon Bening",
+    "Gerard Horenbout",
+    "Lucas Horenbout",
+    "Jan Provoost",
+    "Jan van Scorel",
+    "Herri met de Bles",
+    "Pieter Bruegel III",
+    "Jan Brueghel III",
+    "Willem Key",
+    "Anthonis Mor",
+    "Frans Pourbus the Elder",
+    "Frans Pourbus the Younger",
+    "Peeter van Lint",
+    "Gonzales Coques",
+    "Jan Cossiers",
+    "Thomas Willeboirts Bosschaert",
+    "Jan Fyt",
+    "Paul de Vos",
+    "Adriaen van Utrecht",
+    "Jan Davidsz de Heem",
+    "Jan van Kessel the Elder",
+    "Osias Beert",
+    "Clara Peeters",
+    "Joris van Son",
+    "Jan van den Hoecke",
+    "Nicolaas van der Horst",
+    "Simon de Vos",
+    "Victor Wolfvoet",
+    "Pieter van Avont",
+    "Cornelis van Poelenburch",
+    "Lucas van Uden",
+    "Denis van Alsloot",
+    "Jan Wildens",
+    "Alexander Keirincx",
+    "Joos de Momper",
+    "Roelant Savery",
+    "Jacques d'Arthois",
+    "Jacob van Es",
+    "Pieter Snayers",
+    "Sebastiaen Vrancx",
+    "Adam van Noort",
+    "Otto van Veen",
+    "Frans Floris de Vriendt",
+    "Willem van Herp",
+    "Peeter Neeffs the Younger",
+    "Karel van Mander",
+    "Hieronymus Bosch",
+    "Jan Provost",
+    "Colijn de Coter",
+    "Lancelot Blondeel",
+    "Pieter Pourbus",
+    "Jan Baptist van der Meiren",
+    "Norbert van Bloemen",
+    "Gillis Mostaert",
+    "Gillis van Coninxloo"
+   ],
+   "German": [
+    "Albrecht Dürer",
+    "Hans Holbein the Younger",
+    "Lucas Cranach the Elder",
+    "Matthias Grünewald",
+    "Caspar David Friedrich",
+    "Albrecht Altdorfer",
+    "Hans Memling",
+    "Martin Schongauer",
+    "Max Ernst",
+    "Otto Dix",
+    "George Grosz",
+    "Max Beckmann",
+    "Ernst Ludwig Kirchner",
+    "Emil Nolde",
+    "Franz Marc",
+    "Wassily Kandinsky",
+    "Paul Klee",
+    "August Macke",
+    "Adolph Menzel",
+    "Caspar Netscher",
+    "Anselm Kiefer",
+    "Gerhard Richter",
+    "Sigmar Polke",
+    "Georg Baselitz",
+    "A.R. Penck",
+    "Käthe Kollwitz",
+    "Lovis Corinth",
+    "Max Liebermann",
+    "Hans Baldung",
+    "Albrecht Altdorfer",
+    "Lucas Cranach the Younger",
+    "Hans Holbein the Elder",
+    "Bartholomeus Bruyn the Elder",
+    "Conrad Faber von Kreuznach",
+    "Michael Pacher",
+    "Stefan Lochner",
+    "Konrad Witz",
+    "Martin Schaffner",
+    "Hans Suess von Kulmbach",
+    "Georg Pencz",
+    "Barthel Beham",
+    "Hans Sebald Beham",
+    "Wolf Huber",
+    "Jörg Breu the Elder",
+    "Bernhard Strigel",
+    "Hans von Aachen",
+    "Adam Elsheimer",
+    "Johann Liss",
+    "Joachim von Sandrart",
+    "Anton Graff",
+    "Angelica Kauffman",
+    "Johann Heinrich Wilhelm Tischbein",
+    "Philipp Otto Runge",
+    "Carl Gustav Carus",
+    "Carl Spitzweg",
+    "Wilhelm Leibl",
+    "Hans Thoma",
+    "Arnold Böcklin",
+    "Franz von Lenbach",
+    "Franz von Stuck",
+    "Anselm Feuerbach",
+    "Hans von Marées",
+    "Adolf Schreyer",
+    "Carl Blechen",
+    "Johan Christian Dahl",
+    "Eduard Gaertner",
+    "Wilhelm von Kobell",
+    "Moritz von Schwind",
+    "Bonaventura Genelli",
+    "Peter von Cornelius",
+    "Wilhelm von Kaulbach",
+    "Julius Schnorr von Carolsfeld",
+    "Friedrich Overbeck",
+    "Franz Pforr",
+    "Johann Friedrich Overbeck",
+    "Christian Rohlfs",
+    "Erich Heckel",
+    "Karl Schmidt-Rottluff",
+    "Otto Mueller",
+    "Heinrich Campendonk",
+    "Gabriele Münter",
+    "Lyonel Feininger",
+    "Christian Schad",
+    "Rudolf Schlichter",
+    "Conrad Felixmüller",
+    "Heinrich Zille",
+    "Paula Modersohn-Becker",
+    "Fritz von Uhde",
+    "Wilhelm Trübner",
+    "Max Slevogt",
+    "Corinth Lovis",
+    "Heinrich Vogeler",
+    "Franz Radziwill",
+    "Werner Tübke",
+    "Neo Rauch",
+    "Jörg Immendorff",
+    "Markus Lüpertz",
+    "Blinky Palermo",
+    "Sigmar Polke",
+    "Horst Antes",
+    "Konrad Klapheck",
+    "Rainer Fetting"
+   ],
+   "Spanish": [
+    "Diego Velázquez",
+    "Francisco Goya",
+    "El Greco",
+    "Pablo Picasso",
+    "Salvador Dalí",
+    "Joan Miró",
+    "Bartolomé Esteban Murillo",
+    "Francisco de Zurbarán",
+    "José de Ribera",
+    "Juan Sánchez Cotán",
+    "Juan de Valdés Leal",
+    "Alonso Cano",
+    "Claudio Coello",
+    "Luis de Morales",
+    "Juan de Juanes",
+    "Vicente López Portaña",
+    "Mariano Fortuny",
+    "Joaquín Sorolla",
+    "Ignacio Zuloaga",
+    "Santiago Rusiñol",
+    "Ramon Casas",
+    "Antonio López García",
+    "Antonio Gisbert",
+    "Eduardo Rosales",
+    "Francisco Pradilla",
+    "José Casado del Alisal",
+    "Mariano Salvador Maella",
+    "Francisco Bayeu",
+    "Ramón Bayeu",
+    "Luis Paret y Alcázar",
+    "Vicente López",
+    "Juan Carreño de Miranda",
+    "Francisco Rizi",
+    "Antonio de Pereda",
+    "Juan Bautista Maíno",
+    "Jusepe Leonardo",
+    "Mateo Cerezo",
+    "Francisco Herrera the Elder",
+    "Francisco Herrera the Younger",
+    "Juan de Roelas",
+    "Juan de Pareja",
+    "Vicente Carducho",
+    "Eugenio Cajés",
+    "Bartolomé González",
+    "Pedro Orrente",
+    "Juan Ribalta",
+    "Francisco Ribalta",
+    "Jerónimo Jacinto de Espinosa",
+    "Antonio del Castillo",
+    "Cristóbal de Villalpando",
+    "Pedro de Moya",
+    "Sebastián de Llanos y Valdés",
+    "Juan Simón Gutiérrez",
+    "Juan Martín Cabezalero",
+    "Matías de Arteaga",
+    "Domingo Martínez",
+    "Juan de Espinal",
+    "Francisco Camilo",
+    "Francisco Collantes",
+    "Alonso Miguel de Tovar",
+    "Miguel Jacinto Meléndez",
+    "Andrés de la Calleja",
+    "Luis Meléndez",
+    "Antonio Carnicero",
+    "Ramón Bayéu y Subías",
+    "José Camarón Boronat",
+    "Zacarías González Velázquez",
+    "José Aparicio",
+    "José de Madrazo",
+    "Federico de Madrazo",
+    "Raimundo de Madrazo",
+    "Luis de Madrazo",
+    "Carlos de Haes",
+    "Aureliano de Beruete",
+    "Darío de Regoyos",
+    "Isidre Nonell",
+    "Hermen Anglada Camarasa",
+    "Ricardo Canals",
+    "Julio Romero de Torres",
+    "José Villegas Cordero",
+    "Raimundo Madrazo Garreta",
+    "Eliseo Meifrén",
+    "Marià Fortuny",
+    "Rogelio de Egusquiza",
+    "Emilio Sala Francés",
+    "Antonio Muñoz Degrain",
+    "Aureliano de Beruete y Moret",
+    "Casto Plasencia",
+    "Dionisio Fierros",
+    "Modesto Urgell",
+    "José García Ramos",
+    "Gonzalo Bilbao",
+    "Francisco Iturrino",
+    "José Gutiérrez Solana",
+    "Daniel Vázquez Díaz",
+    "Benjamín Palencia",
+    "Juan Gris",
+    "Fernando Zóbel",
+    "Antoni Tàpies",
+    "Manolo Millares",
+    "José Guerrero",
+    "Eduardo Chillida",
+    "Rafael Zabaleta",
+    "Álvaro Delgado",
+    "Godofredo Ortega Muñoz",
+    "Ángeles Santos",
+    "Maruja Mallo",
+    "Remedios Varo",
+    "José Moreno Carbonero",
+    "Cecilio Pla",
+    "Francisco Domingo Marqués",
+    "Agustín Riancho"
+   ],
+   "English": [
+    "William Hogarth",
+    "Joshua Reynolds",
+    "Thomas Gainsborough",
+    "J.M.W. Turner",
+    "John Constable",
+    "George Stubbs",
+    "Thomas Lawrence",
+    "John Everett Millais",
+    "Dante Gabriel Rossetti",
+    "William Holman Hunt",
+    "Edward Burne-Jones",
+    "William Blake",
+    "Samuel Palmer",
+    "Richard Wilson",
+    "George Romney",
+    "Henry Raeburn",
+    "John Hoppner",
+    "Allan Ramsay",
+    "Angelica Kauffman",
+    "Johann Zoffany",
+    "Joseph Wright of Derby",
+    "John Singleton Copley",
+    "Benjamin West",
+    "Francis Cotes",
+    "Arthur Devis",
+    "William Etty",
+    "David Wilkie",
+    "Edwin Landseer",
+    "Ford Madox Brown",
+    "William Powell Frith",
+    "Augustus Egg",
+    "John William Waterhouse",
+    "Frederic Leighton",
+    "Lawrence Alma-Tadema",
+    "George Frederic Watts",
+    "Edward Coley Burne-Jones",
+    "John William Inchbold",
+    "Arthur Hughes",
+    "Walter Deverell",
+    "Thomas Woolner",
+    "William Dyce",
+    "Daniel Maclise",
+    "Charles Robert Leslie",
+    "William Mulready",
+    "Richard Redgrave",
+    "Frank Holl",
+    "Luke Fildes",
+    "Hubert von Herkomer",
+    "James Tissot",
+    "Walter Sickert",
+    "Philip Wilson Steer",
+    "Augustus John",
+    "Gwen John",
+    "Stanley Spencer",
+    "Paul Nash",
+    "John Nash",
+    "Wyndham Lewis",
+    "David Bomberg",
+    "Mark Gertler",
+    "Duncan Grant",
+    "Vanessa Bell",
+    "Roger Fry",
+    "Henry Lamb",
+    "William Nicholson",
+    "Ben Nicholson",
+    "Christopher Wood",
+    "Graham Sutherland",
+    "Ivon Hitchens",
+    "Eric Ravilious",
+    "John Piper",
+    "L.S. Lowry",
+    "William Orpen",
+    "John Lavery",
+    "James Abbott McNeill Whistler",
+    "Aubrey Beardsley",
+    "Walter Crane",
+    "Frederick Sandys",
+    "Simeon Solomon",
+    "Marie Spartali Stillman",
+    "Evelyn De Morgan",
+    "John Brett",
+    "Ford Madox Ford",
+    "Henry Wallis",
+    "William Frederick Yeames",
+    "Briton Rivière",
+    "George Elgar Hicks",
+    "John Callcott Horsley",
+    "Thomas Creswick",
+    "Benjamin Robert Haydon",
+    "William Etty",
+    "Francis Danby",
+    "John Martin",
+    "Samuel Prout",
+    "Peter De Wint",
+    "David Cox",
+    "John Sell Cotman",
+    "Thomas Girtin",
+    "Paul Sandby",
+    "Alexander Cozens",
+    "John Robert Cozens",
+    "Francis Wheatley",
+    "John Opie",
+    "James Northcote",
+    "Thomas Phillips",
+    "William Beechey",
+    "Martin Archer Shee",
+    "John Constable",
+    "Richard Parkes Bonington",
+    "Edward Lear"
+   ],
+   "Netherlandish": [
+    "Jan van Eyck",
+    "Rogier van der Weyden",
+    "Hieronymus Bosch",
+    "Pieter Bruegel the Elder",
+    "Hans Memling",
+    "Robert Campin",
+    "Dirk Bouts",
+    "Gerard David",
+    "Petrus Christus",
+    "Hugo van der Goes",
+    "Quentin Matsys",
+    "Joachim Patinir",
+    "Jan Gossaert",
+    "Lucas van Leyden",
+    "Geertgen tot Sint Jans",
+    "Albert van Ouwater",
+    "Simon Marmion",
+    "Jean Fouquet (workshop)",
+    "Jan van Scorel",
+    "Maarten van Heemskerck",
+    "Pieter Aertsen",
+    "Joachim Beuckelaer",
+    "Pieter Coecke van Aelst",
+    "Frans Floris",
+    "Anthonis Mor",
+    "Bernard van Orley",
+    "Jan Provoost",
+    "Adriaen Isenbrant",
+    "Jan Mostaert",
+    "Cornelis Engebrechtsz",
+    "Lucas Cornelisz de Kock",
+    "Jacob Cornelisz van Oostsanen",
+    "Cornelis van Cleve",
+    "Herri met de Bles",
+    "Pieter Bruegel the Younger",
+    "Jan Brueghel the Elder",
+    "Jan Brueghel the Younger",
+    "Ambrosius Bosschaert the Elder",
+    "Roelant Savery",
+    "Hendrick Avercamp",
+    "Hendrick van Balen",
+    "Frans Snyders",
+    "Peter Paul Rubens",
+    "Anthony van Dyck",
+    "Jacob Jordaens",
+    "Cornelis de Vos",
+    "Theodoor van Thulden",
+    "Gaspar de Crayer",
+    "Jan Fyt",
+    "Paul de Vos",
+    "David Teniers the Elder",
+    "David Teniers the Younger",
+    "Adriaen Brouwer",
+    "Joos de Momper",
+    "Lucas van Uden",
+    "Jan Wildens",
+    "Abraham Janssens",
+    "Otto van Veen",
+    "Adam van Noort",
+    "Gonzales Coques",
+    "Jacob van Es",
+    "Simon de Vos",
+    "Thomas Willeboirts Bosschaert",
+    "Erasmus Quellinus II",
+    "Jan van Kessel the Elder",
+    "Jan Baptist Weenix",
+    "Pieter van Avont",
+    "Michael Sweerts",
+    "Rembrandt van Rijn",
+    "Frans Hals",
+    "Johannes Vermeer",
+    "Jan Steen",
+    "Pieter de Hooch",
+    "Gerard Dou",
+    "Gabriel Metsu",
+    "Nicolaes Maes",
+    "Carel Fabritius",
+    "Aert de Gelder",
+    "Ferdinand Bol",
+    "Govert Flinck",
+    "Jacob Backer",
+    "Salomon Koninck",
+    "Willem Drost",
+    "Jan Lievens",
+    "Pieter Lastman",
+    "Jacob van Ruisdael",
+    "Meindert Hobbema",
+    "Jan van Goyen",
+    "Salomon van Ruysdael",
+    "Aelbert Cuyp",
+    "Paulus Potter",
+    "Adriaen van de Velde",
+    "Willem van de Velde the Younger",
+    "Jan van de Cappelle",
+    "Simon de Vlieger",
+    "Hendrick Avercamp",
+    "Emanuel de Witte",
+    "Gerrit Berckheyde",
+    "Jan van der Heyden",
+    "Pieter Saenredam",
+    "Willem Kalf",
+    "Pieter Claesz",
+    "Willem Claesz Heda",
+    "Abraham van Beyeren",
+    "Jan Davidsz de Heem",
+    "Rachel Ruysch",
+    "Melchior d'Hondecoeter",
+    "Adriaen van Ostade",
+    "Isack van Ostade",
+    "Cornelis Bega",
+    "Judith Leyster",
+    "Gerrit van Honthorst",
+    "Hendrick ter Brugghen",
+    "Dirck van Baburen",
+    "Caesar van Everdingen",
+    "Bartholomeus van der Helst",
+    "Thomas de Keyser",
+    "Cornelis Anthonisz",
+    "Dirck Hals",
+    "Willem Buytewech",
+    "Esaias van de Velde",
+    "Pieter de Molijn",
+    "Roelof van Vries"
+   ],
+   "Austrian": [
+    "Gustav Klimt",
+    "Egon Schiele",
+    "Oskar Kokoschka",
+    "Friedensreich Hundertwasser",
+    "Ferdinand Georg Waldmüller",
+    "Hans Makart",
+    "Franz Anton Maulbertsch",
+    "Martin Johann Schmidt",
+    "Johann Michael Rottmayr",
+    "Paul Troger",
+    "Daniel Gran",
+    "Rudolf von Alt",
+    "Friedrich von Amerling",
+    "Moritz von Schwind",
+    "Anton Romako",
+    "Carl Moll",
+    "Koloman Moser",
+    "Richard Gerstl",
+    "Alfred Kubin",
+    "Albin Egger-Lienz",
+    "Anton Kolig",
+    "Herbert Boeckl",
+    "Josef Danhauser",
+    "Peter Fendi",
+    "Leopold Kupelwieser",
+    "Josef von Führich",
+    "Friedrich Heinrich Füger",
+    "Josef Abel",
+    "Johann Baptist Lampi",
+    "Joseph Anton Koch",
+    "Emil Jakob Schindler",
+    "Tina Blau",
+    "Olga Wisinger-Florian",
+    "Broncia Koller-Pinell",
+    "Isidor Kaufmann",
+    "Carl Schuch",
+    "Franz von Defregger",
+    "Hans Canon",
+    "Leopold Carl Müller",
+    "Jakob Alt",
+    "Thomas Ender",
+    "Josef Rebell",
+    "Franz Steinfeld",
+    "Marie Egner",
+    "Josef Engelhart",
+    "Wilhelm List",
+    "Max Kurzweil",
+    "Ferdinand Andri",
+    "Rudolf Bacher",
+    "Adolf Böhm",
+    "Leopold Blauensteiner",
+    "Anton Faistauer",
+    "Max Weiler",
+    "Wolfgang Hutter",
+    "Ernst Fuchs",
+    "Rudolf Hausner",
+    "Arik Brauer",
+    "Anton Lehmden",
+    "Wolfgang Paalen",
+    "Georg Merkel",
+    "Franz Sedlacek",
+    "Rudolf Wacker",
+    "Alfons Walde",
+    "Sergius Pauser",
+    "Josef Floch",
+    "Franz von Zülow",
+    "Oskar Laske",
+    "Carry Hauser",
+    "Gerhart Frankl",
+    "Marie-Louise von Motesiczky",
+    "Christian Ludwig Attersee",
+    "Erika Giovanna Klien",
+    "Robin Christian Andersen",
+    "Anton Hanak",
+    "Georg Eisler",
+    "Kurt Moldovan",
+    "Franz Probst",
+    "Hilde Goldschmidt",
+    "Wilhelm Bernatzik",
+    "Fritz Schwarz-Waldegg",
+    "Herbert von Reyl-Hanisch",
+    "Ludwig Michalek",
+    "Franz Rumpler",
+    "Jakob Emanuel Handmann",
+    "Johann Nepomuk Schödlberger",
+    "Franz Wolf",
+    "Ludwig Ferdinand Graf",
+    "Eduard von Steinle",
+    "Franz Alt",
+    "Rudolf Ribarz",
+    "Emil Orlik",
+    "Josef Mikl",
+    "Wolfgang Hollegha",
+    "Markus Prachensky",
+    "Arnulf Rainer",
+    "Maria Lassnig",
+    "Hermann Nitsch",
+    "Franz West",
+    "Erwin Bohatsch",
+    "Elke Krystufek"
+   ],
+   "Hungarian": [
+    "Mihály Munkácsy",
+    "Károly Ferenczy",
+    "József Rippl-Rónai",
+    "Tivadar Csontváry Kosztka",
+    "Simon Hollósy",
+    "László Paál",
+    "Pál Szinyei Merse",
+    "Victor Vasarely",
+    "Amrita Sher-Gil",
+    "Bertalan Székely",
+    "Gyula Benczúr",
+    "János Vaszary",
+    "Adolf Fényes",
+    "István Csók",
+    "József Egry",
+    "Gyula Rudnay",
+    "Vilmos Aba-Novák",
+    "Béla Iványi-Grünwald",
+    "Oszkár Glatz",
+    "Károly Lotz",
+    "Sándor Bihari",
+    "Lajos Deák-Ébner",
+    "István Réti",
+    "János Thorma",
+    "Béla Czóbel",
+    "Róbert Berény",
+    "Bertalan Pór",
+    "Dezső Czigány",
+    "Ödön Márffy",
+    "Károly Kernstok",
+    "Tibor Boromisza",
+    "Ede Balló",
+    "Adolf Fényes",
+    "Jenő Gyárfás",
+    "Fülöp László",
+    "Philip de László",
+    "Gyula Rudnay",
+    "Aladár Körösfői-Kriesch",
+    "Sándor Nagy",
+    "József Koszta",
+    "Béla Uitz",
+    "Lajos Gulácsy",
+    "Gyula Derkovits",
+    "Aurél Bernáth",
+    "István Szőnyi",
+    "Vilmos Perlrott Csaba",
+    "Noémi Ferenczy",
+    "Valéria Dénes",
+    "Anna Lesznai",
+    "Margit Anna",
+    "Jenő Barcsay",
+    "Imre Ámos",
+    "Endre Bálint",
+    "Lajos Tihanyi",
+    "Sándor Ziffer",
+    "Armand Schönberger",
+    "Géza Bornemisza",
+    "Béla Kádár",
+    "Hugó Scheiber",
+    "Miklós Barabás",
+    "Viktor Madarász",
+    "Sándor Liezen-Mayer",
+    "Gyula Aggházy",
+    "Antal Ligeti",
+    "József Borsos",
+    "Ágost Canzi",
+    "János Vaszary",
+    "Géza Mészöly",
+    "Sándor Bihari",
+    "Pál Böhm",
+    "Károly Telepy",
+    "Károly Markó the Elder",
+    "Károly Markó the Younger",
+    "Ferenc Szoldatics",
+    "Gyula Zádor",
+    "Vilmos Ábrahám",
+    "Adolf Kézdi Kovács",
+    "Vilma Parlaghy",
+    "Kimon Loghi",
+    "Elek Lohwag",
+    "Ferenc Eisenhut",
+    "Sándor Wagner",
+    "Gyula Basch",
+    "Géza Vastagh",
+    "Géza Peske",
+    "Gusztáv Keleti",
+    "István Zádor",
+    "Aladár Edvi Illés",
+    "Ede Telcs",
+    "Dezső Orbán",
+    "Berta Fischer",
+    "Mihály Zichy",
+    "Sándor Nagy",
+    "Tivadar Zemplényi",
+    "Imre Révész",
+    "Vilmos Fémes Beck",
+    "Elemér Halmi",
+    "Andor Basch",
+    "Adorján Bortnyik",
+    "Lajos Vajda",
+    "Zsigmond Kisfaludi Strobl",
+    "Ferenc Márffy",
+    "Jenő Medveczky"
+   ]
+  },
+  "d1": {
+   "Italian": [
+    "Leonardo da Vinci",
+    "Michelangelo Buonarroti",
+    "Raphael",
+    "Titian",
+    "Sandro Botticelli",
+    "Caravaggio",
+    "Giotto di Bondone",
+    "Tintoretto",
+    "Paolo Veronese",
+    "Masaccio",
+    "Piero della Francesca",
+    "Fra Angelico",
+    "Domenico Ghirlandaio",
+    "Andrea Mantegna",
+    "Giovanni Bellini",
+    "Antonello da Messina",
+    "Correggio",
+    "Andrea del Sarto",
+    "Filippo Lippi",
+    "Filippino Lippi",
+    "Perugino",
+    "Pinturicchio",
+    "Luca Signorelli",
+    "Paolo Uccello",
+    "Benozzo Gozzoli",
+    "Carlo Crivelli",
+    "Vittore Carpaccio",
+    "Lorenzo Lotto",
+    "Giorgione",
+    "Palma Vecchio",
+    "Jacopo Bassano",
+    "Sebastiano del Piombo",
+    "Rosso Fiorentino",
+    "Jacopo Pontormo",
+    "Agnolo Bronzino",
+    "Parmigianino",
+    "Giulio Romano",
+    "Annibale Carracci",
+    "Agostino Carracci",
+    "Ludovico Carracci",
+    "Guido Reni",
+    "Domenichino",
+    "Guercino",
+    "Artemisia Gentileschi",
+    "Orazio Gentileschi",
+    "Salvator Rosa",
+    "Luca Giordano",
+    "Giovanni Battista Tiepolo",
+    "Canaletto",
+    "Francesco Guardi",
+    "Rosalba Carriera",
+    "Giambattista Pittoni",
+    "Sebastiano Ricci",
+    "Pietro Longhi",
+    "Bernardo Bellotto",
+    "Cimabue",
+    "Duccio di Buoninsegna",
+    "Simone Martini",
+    "Pietro Lorenzetti",
+    "Ambrogio Lorenzetti",
+    "Gentile da Fabriano",
+    "Taddeo Gaddi",
+    "Agnolo Gaddi",
+    "Andrea Orcagna",
+    "Andrea del Castagno",
+    "Domenico Veneziano",
+    "Cosimo Tura",
+    "Francesco del Cossa",
+    "Ercole de' Roberti",
+    "Vincenzo Foppa",
+    "Bernardino Luini",
+    "Giovanni Antonio Boltraffio",
+    "Cesare da Sesto",
+    "Bramantino",
+    "Il Sodoma",
+    "Dosso Dossi",
+    "Battista Dossi",
+    "Girolamo Savoldo",
+    "Moretto da Brescia",
+    "Giovanni Battista Moroni",
+    "Lavinia Fontana",
+    "Federico Barocci",
+    "Federico Zuccari",
+    "Taddeo Zuccari",
+    "Giorgio Vasari",
+    "Bronzino's contemporary Francesco Salviati",
+    "Bartolomeo Manfredi",
+    "Carlo Saraceni",
+    "Orazio Borgianni",
+    "Mattia Preti",
+    "Bernardo Strozzi",
+    "Giovanni Battista Piazzetta",
+    "Alessandro Magnasco",
+    "Pompeo Batoni",
+    "Giovanni Paolo Pannini",
+    "Francesco Solimena",
+    "Andrea Pozzo",
+    "Il Guercino's teacher Ludovico Carracci",
+    "Michelangelo Merisi",
+    "Cristofano Allori",
+    "Giovanni Lanfranco",
+    "Pier Francesco Mola"
+   ],
+   "Dutch": [
+    "Rembrandt van Rijn",
+    "Johannes Vermeer",
+    "Frans Hals",
+    "Jan van Eyck",
+    "Hieronymus Bosch",
+    "Pieter Bruegel the Elder",
+    "Jan Steen",
+    "Pieter de Hooch",
+    "Gerard ter Borch",
+    "Jacob van Ruisdael",
+    "Meindert Hobbema",
+    "Willem Kalf",
+    "Carel Fabritius",
+    "Gerrit Dou",
+    "Nicolaes Maes",
+    "Aelbert Cuyp",
+    "Paulus Potter",
+    "Jan van Goyen",
+    "Salomon van Ruysdael",
+    "Hendrick Avercamp",
+    "Rogier van der Weyden",
+    "Petrus Christus",
+    "Dieric Bouts",
+    "Hans Memling",
+    "Gerard David",
+    "Quentin Matsys",
+    "Joachim Patinir",
+    "Jan Gossaert",
+    "Lucas van Leyden",
+    "Maarten van Heemskerck",
+    "Frans Snyders",
+    "Willem van de Velde the Younger",
+    "Willem van de Velde the Elder",
+    "Jan Both",
+    "Jan Asselijn",
+    "Adam Elsheimer",
+    "Hendrick ter Brugghen",
+    "Gerrit van Honthorst",
+    "Dirck van Baburen",
+    "Judith Leyster",
+    "Jan Miense Molenaer",
+    "Adriaen van Ostade",
+    "Isack van Ostade",
+    "David Teniers the Younger",
+    "Adriaen Brouwer",
+    "Cornelis Bega",
+    "Cornelis Dusart",
+    "Emanuel de Witte",
+    "Pieter Saenredam",
+    "Hendrick Cornelisz van Vliet",
+    "Gerard Houckgeest",
+    "Jan Davidsz de Heem",
+    "Willem Claesz Heda",
+    "Pieter Claesz",
+    "Abraham van Beyeren",
+    "Rachel Ruysch",
+    "Maria van Oosterwijck",
+    "Jan van Huysum",
+    "Ambrosius Bosschaert the Elder",
+    "Balthasar van der Ast",
+    "Roelant Savery",
+    "Melchior d'Hondecoeter",
+    "Aert van der Neer",
+    "Philips Wouwerman",
+    "Jan Wijnants",
+    "Karel du Jardin",
+    "Nicolaes Berchem",
+    "Adam Pynacker",
+    "Jan Baptist Weenix",
+    "Jan Weenix",
+    "Gabriel Metsu",
+    "Caspar Netscher",
+    "Godfried Schalcken",
+    "Frans van Mieris the Elder",
+    "Willem van Mieris",
+    "Gerard de Lairesse",
+    "Jan Vermeer van Delft",
+    "Cornelis de Vos",
+    "Jacob Jordaens",
+    "Anthony van Dyck",
+    "Peter Paul Rubens",
+    "Cornelis Troost",
+    "Jacob van Loo",
+    "Ferdinand Bol",
+    "Govert Flinck",
+    "Gerbrand van den Eeckhout",
+    "Aert de Gelder",
+    "Nicolaes Eliaszoon Pickenoy",
+    "Thomas de Keyser",
+    "Bartholomeus van der Helst",
+    "Cornelis van Poelenburch",
+    "Jan van Bijlert",
+    "Abraham Bloemaert",
+    "Joachim Wtewael",
+    "Hendrick Goltzius",
+    "Cornelis van Haarlem",
+    "Dirck van Delen",
+    "Anthonie Palamedesz",
+    "Jan Steen the Younger",
+    "Jan van der Heyden",
+    "Meindert Verheyden",
+    "Herman Saftleven"
+   ],
+   "French": [
+    "Claude Monet",
+    "Edgar Degas",
+    "Pierre-Auguste Renoir",
+    "Paul Cézanne",
+    "Édouard Manet",
+    "Camille Pissarro",
+    "Georges Seurat",
+    "Henri de Toulouse-Lautrec",
+    "Eugène Delacroix",
+    "Jean-Auguste-Dominique Ingres",
+    "Nicolas Poussin",
+    "Jean-Antoine Watteau",
+    "Jacques-Louis David",
+    "Théodore Géricault",
+    "Gustave Courbet",
+    "Jean-Baptiste-Camille Corot",
+    "Jean-François Millet",
+    "Henri Matisse",
+    "Paul Gauguin",
+    "Vincent van Gogh",
+    "Georges Braque",
+    "Fernand Léger",
+    "Henri Rousseau",
+    "Odilon Redon",
+    "Paul Signac",
+    "Alfred Sisley",
+    "Berthe Morisot",
+    "Mary Cassatt",
+    "Gustave Caillebotte",
+    "Jean Fouquet",
+    "François Boucher",
+    "Jean-Honoré Fragonard",
+    "Nicolas de Largillière",
+    "Hyacinthe Rigaud",
+    "Claude Lorrain",
+    "Georges de La Tour",
+    "Louis Le Nain",
+    "Antoine Le Nain",
+    "Mathieu Le Nain",
+    "Simon Vouet",
+    "Charles Le Brun",
+    "Eustache Le Sueur",
+    "Jean-Baptiste Chardin",
+    "Jean-Marc Nattier",
+    "Élisabeth Vigée Le Brun",
+    "Maurice Quentin de La Tour",
+    "Jean-Étienne Liotard",
+    "Jean-Baptiste Greuze",
+    "Hubert Robert",
+    "Pierre Puvis de Chavannes",
+    "Gustave Moreau",
+    "William-Adolphe Bouguereau",
+    "Jean-Léon Gérôme",
+    "Ernest Meissonier",
+    "Alexandre Cabanel",
+    "Thomas Couture",
+    "Rosa Bonheur",
+    "Camille Corot",
+    "Charles-François Daubigny",
+    "Théodore Rousseau",
+    "Jules Breton",
+    "Constant Troyon",
+    "Narcisse Diaz de la Peña",
+    "Eugène Boudin",
+    "Johan Barthold Jongkind",
+    "Armand Guillaumin",
+    "Gustave Loiseau",
+    "Maximilien Luce",
+    "Henri-Edmond Cross",
+    "Albert Marquet",
+    "André Derain",
+    "Maurice de Vlaminck",
+    "Raoul Dufy",
+    "Kees van Dongen",
+    "Robert Delaunay",
+    "Sonia Delaunay",
+    "Jean Metzinger",
+    "Albert Gleizes",
+    "Marcel Duchamp",
+    "Francis Picabia",
+    "Jean Arp",
+    "Yves Klein",
+    "Jean Dubuffet",
+    "Nicolas de Staël",
+    "Pierre Bonnard",
+    "Édouard Vuillard",
+    "Félix Vallotton",
+    "Maurice Denis",
+    "Paul Sérusier",
+    "Émile Bernard",
+    "Suzanne Valadon",
+    "Amedeo Modigliani",
+    "Chaim Soutine",
+    "Marc Chagall",
+    "André Masson",
+    "Jean Cocteau",
+    "Balthus",
+    "Jean Hélion",
+    "Jean Fautrier",
+    "Simon Hantaï",
+    "Jean Lurçat",
+    "Pierre-Paul Prud'hon"
+   ],
+   "Flemish": [
+    "Jan van Eyck",
+    "Peter Paul Rubens",
+    "Anthony van Dyck",
+    "Pieter Bruegel the Elder",
+    "Jacob Jordaens",
+    "Hans Memling",
+    "Rogier van der Weyden",
+    "Hugo van der Goes",
+    "Dieric Bouts",
+    "Gerard David",
+    "Petrus Christus",
+    "Robert Campin",
+    "Quentin Matsys",
+    "Joachim Patinir",
+    "Jan Gossaert",
+    "Bernard van Orley",
+    "Frans Floris",
+    "Michiel Coxcie",
+    "Pieter Coecke van Aelst",
+    "Joos van Cleve",
+    "Ambrosius Benson",
+    "Adriaen Isenbrant",
+    "Herri met de Bles",
+    "Jan van Hemessen",
+    "Pieter Aertsen",
+    "Joachim Beuckelaer",
+    "Lambert Lombard",
+    "Marten de Vos",
+    "Gillis van Coninxloo",
+    "Lucas van Valckenborch",
+    "Frederik van Valckenborch",
+    "Jan Brueghel the Elder",
+    "Jan Brueghel the Younger",
+    "Pieter Brueghel the Younger",
+    "Frans Snyders",
+    "Adriaen Brouwer",
+    "David Teniers the Elder",
+    "David Teniers the Younger",
+    "Jan Fyt",
+    "Paul de Vos",
+    "Cornelis de Vos",
+    "Gaspar de Crayer",
+    "Theodoor van Thulden",
+    "Erasmus Quellinus II",
+    "Gonzales Coques",
+    "Jan Cossiers",
+    "Justus van Egmont",
+    "Abraham Janssens",
+    "Jacob van Oost the Elder",
+    "Jan van den Hoecke",
+    "Simon de Vos",
+    "Lucas van Uden",
+    "Jan Wildens",
+    "Joos de Momper the Younger",
+    "Alexander Keirincx",
+    "Frans Francken the Younger",
+    "Frans Francken the Elder",
+    "Hieronymus Francken",
+    "Ambrosius Francken",
+    "Pieter Neeffs the Elder",
+    "Pieter Neeffs the Younger",
+    "Sebastiaen Vrancx",
+    "Denijs van Alsloot",
+    "Hendrick van Balen",
+    "Otto van Veen",
+    "Simon Bening",
+    "Gerard Horenbout",
+    "Colijn de Coter",
+    "Adriaen van Utrecht",
+    "Osias Beert",
+    "Clara Peeters",
+    "Jacob van Es",
+    "Frans Ykens",
+    "Jan van Kessel the Elder",
+    "Alexander Adriaenssen",
+    "Jan Roos",
+    "David de Coninck",
+    "Pieter Boel",
+    "Nicasius Bernaerts",
+    "Jacques d'Arthois",
+    "Lodewijk de Vadder",
+    "Abraham Govaerts",
+    "Gijsbrecht Leytens",
+    "Willem van Herp",
+    "David Ryckaert III",
+    "Gillis van Tilborgh",
+    "Joos van Craesbeeck",
+    "Egidius Mostaert",
+    "Pieter Snayers",
+    "Adam Frans van der Meulen",
+    "Thomas Willeboirts Bosschaert",
+    "Cornelis Schut",
+    "Peeter van Lint",
+    "Victor Wolfvoet",
+    "Jan Boeckhorst",
+    "Frans Wouters",
+    "Abraham van Diepenbeeck",
+    "Anthonis Mor",
+    "Frans Pourbus the Younger",
+    "Pieter Pourbus"
+   ],
+   "German": [
+    "Albrecht Dürer",
+    "Lucas Cranach the Elder",
+    "Hans Holbein the Younger",
+    "Matthias Grünewald",
+    "Caspar David Friedrich",
+    "Albrecht Altdorfer",
+    "Hans Baldung",
+    "Martin Schongauer",
+    "Adam Elsheimer",
+    "Anthony van Dyck",
+    "Hans Memling",
+    "Lucas Cranach the Younger",
+    "Hans Holbein the Elder",
+    "Max Ernst",
+    "Max Beckmann",
+    "Otto Dix",
+    "George Grosz",
+    "Franz Marc",
+    "Wassily Kandinsky",
+    "Paul Klee",
+    "Ernst Ludwig Kirchner",
+    "Emil Nolde",
+    "Erich Heckel",
+    "Karl Schmidt-Rottluff",
+    "August Macke",
+    "Max Liebermann",
+    "Lovis Corinth",
+    "Anselm Kiefer",
+    "Gerhard Richter",
+    "Sigmar Polke",
+    "Georg Baselitz",
+    "A. R. Penck",
+    "Neo Rauch",
+    "Käthe Kollwitz",
+    "Adolph Menzel",
+    "Arnold Böcklin",
+    "Hans von Marées",
+    "Anselm Feuerbach",
+    "Franz von Stuck",
+    "Wilhelm Leibl",
+    "Carl Spitzweg",
+    "Philipp Otto Runge",
+    "Johann Heinrich Wilhelm Tischbein",
+    "Anton Raphael Mengs",
+    "Angelica Kauffman",
+    "Johann Zoffany",
+    "Cornelius Engebrechtsen",
+    "Bartholomeus Bruyn the Elder",
+    "Georg Pencz",
+    "Barthel Beham",
+    "Hans Sebald Beham",
+    "Hans Süss von Kulmbach",
+    "Wolf Huber",
+    "Michael Pacher",
+    "Veit Stoss",
+    "Tilman Riemenschneider",
+    "Conrad Witz",
+    "Stefan Lochner",
+    "Master of Flémalle",
+    "Bernhard Strigel",
+    "Bartholomäus Zeitblom",
+    "Hans Pleydenwurff",
+    "Michael Wolgemut",
+    "Hans Multscher",
+    "Lucas Moser",
+    "Konrad Witz",
+    "Johann Liss",
+    "Joachim von Sandrart",
+    "Johann Michael Rottmayr",
+    "Cosmas Damian Asam",
+    "Egid Quirin Asam",
+    "Anton Graff",
+    "Johann Friedrich Overbeck",
+    "Peter von Cornelius",
+    "Wilhelm von Schadow",
+    "Julius Schnorr von Carolsfeld",
+    "Moritz von Schwind",
+    "Carl Blechen",
+    "Johan Christian Dahl",
+    "Wilhelm Trübner",
+    "Franz von Lenbach",
+    "Fritz von Uhde",
+    "Hans Thoma",
+    "Christian Rohlfs",
+    "Heinrich Campendonk",
+    "Alexej von Jawlensky",
+    "Gabriele Münter",
+    "Marianne von Werefkin",
+    "Otto Mueller",
+    "Conrad Felixmüller",
+    "Christian Schad",
+    "Rudolf Schlichter",
+    "Heinrich Zille",
+    "Oskar Schlemmer",
+    "Josef Albers",
+    "Johannes Itten",
+    "Lyonel Feininger",
+    "Werner Tübke",
+    "Bernhard Heisig",
+    "Wolfgang Mattheuer",
+    "Jörg Immendorff",
+    "Markus Lüpertz",
+    "Rainer Fetting",
+    "Blinky Palermo"
+   ],
+   "Spanish": [
+    "Diego Velázquez",
+    "Francisco Goya",
+    "El Greco",
+    "Bartolomé Esteban Murillo",
+    "Francisco de Zurbarán",
+    "Joaquín Sorolla",
+    "Pablo Picasso",
+    "Salvador Dalí",
+    "Juan Gris",
+    "José de Ribera",
+    "Ignacio Zuloaga",
+    "Antonio López García",
+    "Antoni Tàpies",
+    "Joan Miró",
+    "Luis de Morales",
+    "Alonso Cano",
+    "Juan de Valdés Leal",
+    "Claudio Coello",
+    "Vicente López Portaña",
+    "Mariano Fortuny",
+    "Ramón Casas",
+    "Santiago Rusiñol",
+    "Darío de Regoyos",
+    "Aureliano de Beruete",
+    "Eduardo Rosales",
+    "Federico de Madrazo",
+    "José de Madrazo",
+    "Raimundo de Madrazo",
+    "Zacarías González Velázquez",
+    "Vicente Carducho",
+    "Eugenio Cajés",
+    "Juan Bautista Maíno",
+    "Antonio de Pereda",
+    "Francisco Ribalta",
+    "Juan de Juanes",
+    "Pedro Berruguete",
+    "Fernando Gallego",
+    "Bartolomé Bermejo",
+    "Jaume Huguet",
+    "Luis Dalmau",
+    "Sánchez Coello",
+    "Alonso Sánchez Coello",
+    "Juan Pantoja de la Cruz",
+    "Bartolomé González",
+    "Francisco Pacheco",
+    "Francisco Camilo",
+    "Juan Carreño de Miranda",
+    "Francisco Rizi",
+    "Mateo Cerezo",
+    "José Antolínez",
+    "Juan Sánchez Cotán",
+    "Antonio del Castillo",
+    "José García Hidalgo",
+    "Luca Giordano",
+    "Vicente López y Portaña",
+    "Francisco Bayeu",
+    "Ramón Bayeu",
+    "Mariano Salvador Maella",
+    "Anton Raphael Mengs",
+    "Luis Paret y Alcázar",
+    "Agustín Esteve",
+    "Leonardo Alenza",
+    "Eugenio Lucas Velázquez",
+    "Genaro Pérez Villaamil",
+    "Carlos de Haes",
+    "José Villegas Cordero",
+    "Eduardo Zamacois",
+    "Martín Rico",
+    "Raimundo de Madrazo y Garreta",
+    "Emilio Sala Francés",
+    "José Benlliure",
+    "Julio Romero de Torres",
+    "Anglada Camarasa",
+    "Hermenegildo Anglada Camarasa",
+    "Isidre Nonell",
+    "Ramon Pichot",
+    "Joaquim Mir",
+    "Nicolau Raurich",
+    "Francisco Iturrino",
+    "Daniel Vázquez Díaz",
+    "José Gutiérrez Solana",
+    "Ignacio Pinazo Camarlench",
+    "Sorolla y Bastida",
+    "Aurelio Arteta",
+    "Fernando Álvarez de Sotomayor",
+    "Manuel Benedito",
+    "Cecilio Pla",
+    "José Moreno Carbonero",
+    "Enrique Serra Auqué",
+    "Antonio Muñoz Degrain",
+    "Eduardo Chicharro",
+    "Gustavo de Maeztu",
+    "Alfredo Palmero",
+    "Óscar Domínguez",
+    "Benjamín Palencia",
+    "Maruja Mallo",
+    "Rafael Zabaleta",
+    "Godofredo Ortega Muñoz",
+    "Manolo Millares",
+    "Manuel Rivera",
+    "José Guerrero",
+    "Fernando Zóbel",
+    "Eusebio Sempere"
+   ],
+   "English": [
+    "William Hogarth",
+    "Joshua Reynolds",
+    "Thomas Gainsborough",
+    "J.M.W. Turner",
+    "John Constable",
+    "George Stubbs",
+    "Thomas Lawrence",
+    "John Everett Millais",
+    "Dante Gabriel Rossetti",
+    "William Holman Hunt",
+    "Edward Burne-Jones",
+    "William Blake",
+    "Samuel Palmer",
+    "Richard Wilson",
+    "George Romney",
+    "Henry Raeburn",
+    "John Hoppner",
+    "Thomas Gainsborough",
+    "Allan Ramsay",
+    "William Etty",
+    "Ford Madox Brown",
+    "John Martin",
+    "Samuel Cooper",
+    "Nicholas Hilliard",
+    "Isaac Oliver",
+    "Anthony van Dyck",
+    "Peter Lely",
+    "Godfrey Kneller",
+    "William Dobson",
+    "Thomas Girtin",
+    "Richard Parkes Bonington",
+    "David Wilkie",
+    "William Powell Frith",
+    "Augustus Egg",
+    "Frank Holl",
+    "Luke Fildes",
+    "Hubert von Herkomer",
+    "James Tissot",
+    "John Singer Sargent",
+    "Walter Sickert",
+    "Philip Wilson Steer",
+    "George Frederic Watts",
+    "Frederic Leighton",
+    "Lawrence Alma-Tadema",
+    "Edward Poynter",
+    "John William Waterhouse",
+    "Arthur Hughes",
+    "Marcus Stone",
+    "William Powell Frith",
+    "James McNeill Whistler",
+    "John Atkinson Grimshaw",
+    "Samuel Scott",
+    "Francis Wheatley",
+    "Johann Zoffany",
+    "Arthur Devis",
+    "Joseph Wright of Derby",
+    "Benjamin West",
+    "John Singleton Copley",
+    "Angelica Kauffman",
+    "Thomas Rowlandson",
+    "James Gillray",
+    "Paul Sandby",
+    "Alexander Cozens",
+    "John Robert Cozens",
+    "John Sell Cotman",
+    "Peter De Wint",
+    "David Cox",
+    "John Varley",
+    "William Callow",
+    "Myles Birket Foster",
+    "Frederick Walker",
+    "George Mason",
+    "John Linnell",
+    "Edward Calvert",
+    "William Mulready",
+    "Charles Robert Leslie",
+    "Daniel Maclise",
+    "William Etty",
+    "John Phillip",
+    "Thomas Faed",
+    "Erskine Nicol",
+    "William Frederick Yeames",
+    "Briton Riviere",
+    "Edwin Landseer",
+    "Rosa Bonheur",
+    "Sophie Anderson",
+    "Emma Sandys",
+    "Evelyn De Morgan",
+    "Marie Spartali Stillman",
+    "Kate Greenaway",
+    "Walter Crane",
+    "Randolph Caldecott",
+    "Aubrey Beardsley",
+    "Charles Conder",
+    "William Nicholson",
+    "James Pryde",
+    "Wilson Steer",
+    "Henry Scott Tuke",
+    "John Brett",
+    "William Dyce",
+    "Thomas Seddon",
+    "Charles Allston Collins",
+    "Simeon Solomon",
+    "Frederick Sandys"
+   ],
+   "Netherlandish": [
+    "Jan van Eyck",
+    "Rogier van der Weyden",
+    "Hieronymus Bosch",
+    "Pieter Bruegel the Elder",
+    "Robert Campin",
+    "Hans Memling",
+    "Dieric Bouts",
+    "Gerard David",
+    "Hugo van der Goes",
+    "Petrus Christus",
+    "Quentin Matsys",
+    "Joachim Patinir",
+    "Jan Gossaert",
+    "Jan van Scorel",
+    "Maarten van Heemskerck",
+    "Pieter Aertsen",
+    "Joachim Beuckelaer",
+    "Frans Floris",
+    "Lucas van Leyden",
+    "Pieter Coecke van Aelst",
+    "Bernard van Orley",
+    "Adriaen Isenbrant",
+    "Ambrosius Benson",
+    "Jan Provoost",
+    "Simon Marmion",
+    "Aelbert van Ouwater",
+    "Ouwater Master (Geertgen tot Sint Jans)",
+    "Geertgen tot Sint Jans",
+    "Colijn de Coter",
+    "Jan Mostaert",
+    "Cornelis Engebrechtsz",
+    "Jacob Cornelisz van Oostsanen",
+    "Jan de Beer",
+    "Jan van Hemessen",
+    "Marinus van Reymerswale",
+    "Herri met de Bles",
+    "Pieter Bruegel the Younger",
+    "Jan Brueghel the Elder",
+    "Jan Brueghel the Younger",
+    "Abel Grimmer",
+    "Jacob Grimmer",
+    "Lucas Gassel",
+    "Gillis Mostaert",
+    "Frans Pourbus the Elder",
+    "Frans Pourbus the Younger",
+    "Anthonis Mor",
+    "Michiel Coxcie",
+    "Adriaen Thomasz Key",
+    "Willem Key",
+    "Jan Massys",
+    "Cornelis Massys",
+    "Pieter Pourbus",
+    "Otto van Veen",
+    "Peter Paul Rubens",
+    "Anthony van Dyck",
+    "Jacob Jordaens",
+    "Cornelis de Vos",
+    "Frans Snyders",
+    "Jan Fyt",
+    "Paul de Vos",
+    "Jan Davidsz de Heem",
+    "David Teniers the Younger",
+    "David Teniers the Elder",
+    "Adriaen Brouwer",
+    "Joos de Momper",
+    "Jan Wildens",
+    "Lucas van Uden",
+    "Gaspar de Crayer",
+    "Theodoor van Thulden",
+    "Erasmus Quellinus II",
+    "Cornelis Schut",
+    "Gonzales Coques",
+    "Adriaen van Utrecht",
+    "Frans Hals",
+    "Rembrandt van Rijn",
+    "Johannes Vermeer",
+    "Jan Steen",
+    "Gerard ter Borch",
+    "Pieter de Hooch",
+    "Gabriel Metsu",
+    "Gerrit Dou",
+    "Frans van Mieris the Elder",
+    "Nicolaes Maes",
+    "Carel Fabritius",
+    "Aelbert Cuyp",
+    "Meindert Hobbema",
+    "Jacob van Ruisdael",
+    "Salomon van Ruysdael",
+    "Jan van Goyen",
+    "Philips Wouwerman",
+    "Paulus Potter",
+    "Willem van de Velde the Elder",
+    "Willem van de Velde the Younger",
+    "Jan van de Cappelle",
+    "Hendrick Avercamp",
+    "Adriaen van Ostade",
+    "Isack van Ostade",
+    "Pieter Claesz",
+    "Willem Claesz Heda",
+    "Rachel Ruysch",
+    "Judith Leyster",
+    "Caesar van Everdingen"
+   ],
+   "Austrian": [
+    "Gustav Klimt",
+    "Egon Schiele",
+    "Oskar Kokoschka",
+    "Hans Makart",
+    "Ferdinand Georg Waldmüller",
+    "Anton Romako",
+    "Rudolf von Alt",
+    "Friedrich von Amerling",
+    "Franz Anton Maulbertsch",
+    "Johann Michael Rottmayr",
+    "Paul Troger",
+    "Daniel Gran",
+    "Anton Faistauer",
+    "Herbert Boeckl",
+    "Richard Gerstl",
+    "Carl Moll",
+    "Max Kurzweil",
+    "Koloman Moser",
+    "Alfred Kubin",
+    "Rudolf Wacker",
+    "Anton Kolig",
+    "Albin Egger-Lienz",
+    "Josef Danhauser",
+    "Friedrich Gauermann",
+    "Josef Rebell",
+    "Jakob Alt",
+    "Franz Alt",
+    "Franz Xaver Messerschmidt",
+    "Johann Georg Platzer",
+    "Johann Baptist Lampi",
+    "Martin Johann Schmidt (Kremser Schmidt)",
+    "Anton Faistauer",
+    "Anton von Maron",
+    "Josef Mánes",
+    "Emil Jakob Schindler",
+    "Tina Blau",
+    "Marie Egner",
+    "Olga Wisinger-Florian",
+    "Broncia Koller-Pinell",
+    "Elena Luksch-Makowsky",
+    "Carl Schuch",
+    "Johann Viktor Krämer",
+    "Theodor von Hörmann",
+    "Eduard Charlemont",
+    "Hugo Charlemont",
+    "Carl Rahl",
+    "Anselm Feuerbach",
+    "Moritz von Schwind",
+    "Franz Eybl",
+    "Peter Fendi",
+    "Josef Danhauser",
+    "August von Pettenkofen",
+    "Rudolf von Ottenfeld",
+    "Franz von Defregger",
+    "Hans Canon",
+    "Leopold Carl Müller",
+    "Alois Hänisch",
+    "Adalbert Franz Seligmann",
+    "Rudolf Bacher",
+    "Wilhelm Bernatzik",
+    "Robert Russ",
+    "Robert Fuchs",
+    "Josef Engelhart",
+    "Ernst Stöhr",
+    "Leopold Stolba",
+    "Ludwig Heinrich Jungnickel",
+    "Anton Hanak",
+    "Anton Peschka",
+    "Franz von Zülow",
+    "Felix Albrecht Harta",
+    "Anton Faistauer",
+    "Georg Ehrlich",
+    "Heinrich Lefler",
+    "Alfred Roller",
+    "Maximilian Lenz",
+    "Wilhelm List",
+    "Adolf Böhm",
+    "Emil Orlik",
+    "Leopold Blauensteiner",
+    "Josef Maria Auchentaller",
+    "Karl Wiener",
+    "Ernst Huber",
+    "Robin Christian Andersen",
+    "Franz Sedlacek",
+    "Sergius Pauser",
+    "Rudolf Kalvach",
+    "Erwin Osen",
+    "Max Oppenheimer",
+    "Anton Kolig",
+    "Franz Wiegele",
+    "Anton Faistauer",
+    "Josef Floch",
+    "Fritz Wotruba",
+    "Wolfgang Hutter",
+    "Ernst Fuchs",
+    "Arik Brauer",
+    "Rudolf Hausner",
+    "Friedensreich Hundertwasser",
+    "Anton Lehmden",
+    "Christian Ludwig Attersee",
+    "Maria Lassnig",
+    "Kurt Regschek",
+    "Hans Fronius",
+    "Georg Merkel",
+    "Isidor Kaufmann"
+   ],
+   "Hungarian": [
+    "Mihály Munkácsy",
+    "Pál Szinyei Merse",
+    "László Paál",
+    "Károly Ferenczy",
+    "József Rippl-Rónai",
+    "Tivadar Csontváry Kosztka",
+    "Victor Vasarely",
+    "László Moholy-Nagy",
+    "Simon Hollósy",
+    "Béla Iványi-Grünwald",
+    "István Csók",
+    "János Vaszary",
+    "Gyula Benczúr",
+    "Bertalan Székely",
+    "Viktor Madarász",
+    "Mihály Zichy",
+    "Miklós Barabás",
+    "Károly Markó the Elder",
+    "Károly Lotz",
+    "Adolf Fényes",
+    "Béla Kádár",
+    "Vilmos Aba-Novák",
+    "István Szőnyi",
+    "Aurél Bernáth",
+    "Gyula Rudnay",
+    "Ödön Márffy",
+    "Sándor Nagy",
+    "Lajos Gulácsy",
+    "Tibor Csernus",
+    "Gyula Derkovits",
+    "Lajos Tihanyi",
+    "Robert Berény",
+    "Béla Czóbel",
+    "Dezső Czigány",
+    "Ödön Márffy",
+    "Károly Kernstok",
+    "Sándor Ziffer",
+    "Béla Uitz",
+    "Rezső Berény",
+    "Ferenc Martyn",
+    "János Máttis-Teutsch",
+    "Jenő Barcsay",
+    "Endre Bálint",
+    "Dezső Korniss",
+    "Sándor Bortnyik",
+    "Lajos Vajda",
+    "Tivadar Kosztka Csontváry",
+    "Adolf Fényes",
+    "Elek Falus",
+    "János Thorma",
+    "Oszkár Glatz",
+    "István Réti",
+    "Béla Ferenczy",
+    "Noémi Ferenczy",
+    "Valéria Dénes",
+    "Margit Anna",
+    "Margit Gráber",
+    "Ilka Gedő",
+    "Anna Lesznai",
+    "Jenő Gulácsy",
+    "Géza Vastagh",
+    "György Vastagh",
+    "Antal Ligeti",
+    "Sándor Bihari",
+    "Pál Böhm",
+    "Gyula Rudnay",
+    "László Mednyánszky",
+    "Géza Mészöly",
+    "Gyula Zádor",
+    "Ferenc Eisenhut",
+    "László Hegedűs",
+    "Vilmos Perlmutter",
+    "Izsák Perlmutter",
+    "Gyula Konfár",
+    "Lajos Deák Ébner",
+    "László Paál",
+    "Béla Spányi",
+    "Géza Peske",
+    "Ödön Tull",
+    "Gyula Éder",
+    "János Pentelei Molnár",
+    "Adolf Feld",
+    "Gyula Zilzer",
+    "Kálmán Tichy",
+    "Farkas Molnár",
+    "Alfréd Réth",
+    "Marcel Vertés",
+    "Norbert Berkes",
+    "Gyula Batthyány",
+    "Fülöp László",
+    "Elek Petrovics",
+    "Jenő Medveczky",
+    "Gyula Hincz",
+    "Endre Domanovszky",
+    "Aladár Székely",
+    "Adolf Kohner",
+    "Ferenc Szablya",
+    "János Nagy Balogh",
+    "Izsó Perlrott Csaba",
+    "Fülöp Ö. Beck",
+    "Andor Basch",
+    "Vilmos Fémes Beck",
+    "Zsigmond Kisfaludi Strobl",
+    "Ede Balló"
+   ]
+  },
+  "d2": {
+   "Italian": [
+    "Leonardo da Vinci",
+    "Michelangelo Buonarroti",
+    "Raphael",
+    "Titian",
+    "Sandro Botticelli",
+    "Caravaggio",
+    "Giotto di Bondone",
+    "Masaccio",
+    "Fra Angelico",
+    "Piero della Francesca",
+    "Giovanni Bellini",
+    "Tintoretto",
+    "Paolo Veronese",
+    "Andrea Mantegna",
+    "Domenico Ghirlandaio",
+    "Filippo Lippi",
+    "Antonello da Messina",
+    "Correggio",
+    "Parmigianino",
+    "Andrea del Sarto",
+    "Luca Signorelli",
+    "Perugino",
+    "Pinturicchio",
+    "Carlo Crivelli",
+    "Vittore Carpaccio",
+    "Cimabue",
+    "Duccio di Buoninsegna",
+    "Simone Martini",
+    "Ambrogio Lorenzetti",
+    "Pietro Lorenzetti",
+    "Fra Filippo Lippi",
+    "Filippino Lippi",
+    "Paolo Uccello",
+    "Piero di Cosimo",
+    "Domenico Veneziano",
+    "Andrea del Verrocchio",
+    "Cosimo Tura",
+    "Francesco del Cossa",
+    "Ercole de' Roberti",
+    "Vincenzo Foppa",
+    "Bernardino Luini",
+    "Gaudenzio Ferrari",
+    "Lorenzo Lotto",
+    "Sebastiano del Piombo",
+    "Giulio Romano",
+    "Rosso Fiorentino",
+    "Jacopo Pontormo",
+    "Bronzino",
+    "Federico Barocci",
+    "Guido Reni",
+    "Annibale Carracci",
+    "Agostino Carracci",
+    "Ludovico Carracci",
+    "Domenichino",
+    "Guercino",
+    "Orazio Gentileschi",
+    "Artemisia Gentileschi",
+    "Bartolomeo Manfredi",
+    "Carlo Saraceni",
+    "Mattia Preti",
+    "Luca Giordano",
+    "Francesco Solimena",
+    "Salvator Rosa",
+    "Giovanni Battista Tiepolo",
+    "Giandomenico Tiepolo",
+    "Canaletto",
+    "Francesco Guardi",
+    "Rosalba Carriera",
+    "Pietro Longhi",
+    "Giuseppe Maria Crespi",
+    "Bernardo Bellotto",
+    "Gentile da Fabriano",
+    "Sassetta",
+    "Giovanni di Paolo",
+    "Taddeo Gaddi",
+    "Agnolo Gaddi",
+    "Bernardo Daddi",
+    "Andrea Orcagna",
+    "Spinello Aretino",
+    "Lorenzo Monaco",
+    "Benozzo Gozzoli",
+    "Neri di Bicci",
+    "Cosimo Rosselli",
+    "Bartolomeo della Gatta",
+    "Lorenzo di Credi",
+    "Francesco Francia",
+    "Il Sodoma",
+    "Dosso Dossi",
+    "Moretto da Brescia",
+    "Giovanni Girolamo Savoldo",
+    "Palma Vecchio",
+    "Palma il Giovane",
+    "Jacopo Bassano",
+    "Francesco Bassano",
+    "Paris Bordone",
+    "Girolamo Romanino",
+    "Il Guercino",
+    "Pietro da Cortona",
+    "Carlo Maratta",
+    "Giovanni Lanfranco",
+    "Andrea Pozzo",
+    "Giacomo Balla",
+    "Umberto Boccioni",
+    "Amedeo Modigliani"
+   ],
+   "Dutch": [
+    "Rembrandt van Rijn",
+    "Johannes Vermeer",
+    "Frans Hals",
+    "Jan van Eyck",
+    "Jan Steen",
+    "Pieter de Hooch",
+    "Gerard ter Borch",
+    "Jacob van Ruisdael",
+    "Meindert Hobbema",
+    "Aelbert Cuyp",
+    "Jan van Goyen",
+    "Salomon van Ruysdael",
+    "Willem van de Velde the Younger",
+    "Willem van de Velde the Elder",
+    "Hendrick Avercamp",
+    "Adriaen van Ostade",
+    "Isack van Ostade",
+    "Gerrit Dou",
+    "Nicolaes Maes",
+    "Carel Fabritius",
+    "Pieter Claesz",
+    "Willem Claeszoon Heda",
+    "Willem Kalf",
+    "Jan Davidszoon de Heem",
+    "Abraham van Beyeren",
+    "Rachel Ruysch",
+    "Maria van Oosterwijck",
+    "Judith Leyster",
+    "Hendrick ter Brugghen",
+    "Gerrit van Honthorst",
+    "Dirck van Baburen",
+    "Jan Lievens",
+    "Ferdinand Bol",
+    "Govert Flinck",
+    "Nicolaes Berchem",
+    "Karel Dujardin",
+    "Jan Both",
+    "Adam Pijnacker",
+    "Aert van der Neer",
+    "Philips Wouwerman",
+    "Paulus Potter",
+    "Cornelis Troost",
+    "Gabriel Metsu",
+    "Emanuel de Witte",
+    "Pieter Saenredam",
+    "Gerard Houckgeest",
+    "Hendrick van Vliet",
+    "Bartholomeus van Bassen",
+    "Jacob van Campen",
+    "Jan van der Heyden",
+    "Gerrit Berckheyde",
+    "Job Berckheyde",
+    "Anthonie van Borssum",
+    "Hercules Seghers",
+    "Jan Asselijn",
+    "Willem van Mieris",
+    "Frans van Mieris the Elder",
+    "Godfried Schalcken",
+    "Caspar Netscher",
+    "Adriaen van der Werff",
+    "Cornelis de Man",
+    "Jacob Ochtervelt",
+    "Quiringh van Brekelenkam",
+    "Esaias van de Velde",
+    "Cornelis Vroom",
+    "Roelant Savery",
+    "Hendrick Goltzius",
+    "Cornelis van Haarlem",
+    "Abraham Bloemaert",
+    "Joachim Wtewael",
+    "Adriaen van de Venne",
+    "Cornelis Bisschop",
+    "Michiel Sweerts",
+    "Pieter Lastman",
+    "Jacob Pynas",
+    "Jan Pynas",
+    "Leonaert Bramer",
+    "Dirck Hals",
+    "Willem Buytewech",
+    "Pieter Codde",
+    "Willem Duyster",
+    "Jacob Duck",
+    "Cornelis Saftleven",
+    "Herman Saftleven",
+    "Jan Baptist Weenix",
+    "Jan Weenix",
+    "Melchior de Hondecoeter",
+    "Otto Marseus van Schrieck",
+    "Simon de Vlieger",
+    "Ludolf Bakhuizen",
+    "Reinier Nooms",
+    "Abraham Storck",
+    "Jan van Kessel",
+    "Balthasar van der Ast",
+    "Ambrosius Bosschaert the Elder",
+    "Jan Brueghel the Elder",
+    "Cornelis van Poelenburch",
+    "Bartholomeus Breenbergh",
+    "Jan Miense Molenaer",
+    "Egbert van der Poel",
+    "Barent Fabritius",
+    "Samuel van Hoogstraten",
+    "Nicolaes Pietersz Berchem",
+    "Aert de Gelder"
+   ],
+   "French": [
+    "Claude Monet",
+    "Edgar Degas",
+    "Pierre-Auguste Renoir",
+    "Paul Cézanne",
+    "Nicolas Poussin",
+    "Jean-Antoine Watteau",
+    "Jacques-Louis David",
+    "Eugène Delacroix",
+    "Jean-Auguste-Dominique Ingres",
+    "Camille Pissarro",
+    "Édouard Manet",
+    "Georges Seurat",
+    "Henri de Toulouse-Lautrec",
+    "Paul Gauguin",
+    "Henri Matisse",
+    "Georges Braque",
+    "Jean-Baptiste-Camille Corot",
+    "Gustave Courbet",
+    "Théodore Géricault",
+    "Jean-Baptiste Chardin",
+    "Antoine Watteau",
+    "François Boucher",
+    "Jean-Honoré Fragonard",
+    "Nicolas de Largillière",
+    "Hyacinthe Rigaud",
+    "Charles Le Brun",
+    "Georges de La Tour",
+    "Simon Vouet",
+    "Eustache Le Sueur",
+    "Philippe de Champaigne",
+    "Le Nain Brothers",
+    "Claude Lorrain",
+    "Jean Fouquet",
+    "Jean Clouet",
+    "François Clouet",
+    "Jean-Marc Nattier",
+    "Jean-Baptiste Greuze",
+    "Hubert Robert",
+    "Jean-Baptiste Pater",
+    "Nicolas Lancret",
+    "Élisabeth Louise Vigée Le Brun",
+    "Anne-Louis Girodet",
+    "Pierre-Paul Prud'hon",
+    "Antoine-Jean Gros",
+    "Théodore Chassériau",
+    "Camille Corot",
+    "Charles-François Daubigny",
+    "Jean-François Millet",
+    "Théodore Rousseau",
+    "Narcisse Virgilio Diaz",
+    "Gustave Moreau",
+    "Odilon Redon",
+    "Pierre Puvis de Chavannes",
+    "Berthe Morisot",
+    "Mary Cassatt",
+    "Alfred Sisley",
+    "Frédéric Bazille",
+    "Armand Guillaumin",
+    "Gustave Caillebotte",
+    "Paul Signac",
+    "Henri-Edmond Cross",
+    "Maximilien Luce",
+    "Albert Marquet",
+    "André Derain",
+    "Maurice de Vlaminck",
+    "Raoul Dufy",
+    "Kees van Dongen",
+    "Fernand Léger",
+    "Robert Delaunay",
+    "Sonia Delaunay",
+    "Marcel Duchamp",
+    "Francis Picabia",
+    "Jean Metzinger",
+    "Albert Gleizes",
+    "Suzanne Valadon",
+    "Maurice Utrillo",
+    "Henri Rousseau",
+    "Édouard Vuillard",
+    "Pierre Bonnard",
+    "Maurice Denis",
+    "Paul Sérusier",
+    "Félix Vallotton",
+    "Odette Pauvert",
+    "Rosa Bonheur",
+    "Alexandre Cabanel",
+    "William-Adolphe Bouguereau",
+    "Jean-Léon Gérôme",
+    "Ernest Meissonier",
+    "Thomas Couture",
+    "Paul Delaroche",
+    "Horace Vernet",
+    "Léon Bonnat",
+    "Carolus-Duran",
+    "James Tissot",
+    "Jules Bastien-Lepage",
+    "Charles Angrand",
+    "Georges Lemmen",
+    "Jean Béraud",
+    "Puvis de Chavannes",
+    "Eugène Boudin",
+    "Johan Barthold Jongkind",
+    "Constantin Guys"
+   ],
+   "Flemish": [
+    "Peter Paul Rubens",
+    "Jan van Eyck",
+    "Anthony van Dyck",
+    "Rogier van der Weyden",
+    "Hieronymus Bosch",
+    "Pieter Bruegel the Elder",
+    "Hans Memling",
+    "Jacob Jordaens",
+    "Robert Campin",
+    "Dieric Bouts",
+    "Gerard David",
+    "Petrus Christus",
+    "Hugo van der Goes",
+    "Quentin Matsys",
+    "Joachim Patinir",
+    "Frans Snyders",
+    "David Teniers the Younger",
+    "Jan Brueghel the Elder",
+    "Jan Brueghel the Younger",
+    "Pieter Bruegel the Younger",
+    "Jan van Eyck's workshop",
+    "Cornelis de Vos",
+    "Jacob van Oost",
+    "Adriaen Brouwer",
+    "Gonzales Coques",
+    "Theodoor van Thulden",
+    "Erasmus Quellinus II",
+    "Gaspar de Crayer",
+    "Abraham Janssens",
+    "Jan Fyt",
+    "Paul de Vos",
+    "Justus van Egmont",
+    "Lucas Faydherbe",
+    "Jan Cossiers",
+    "Cornelis Schut",
+    "Pieter Neefs the Elder",
+    "Peeter Neeffs the Younger",
+    "Frans Francken the Younger",
+    "Frans Francken the Elder",
+    "Hieronymus Francken I",
+    "Ambrosius Francken I",
+    "Denis van Alsloot",
+    "Joos de Momper",
+    "Lucas van Valckenborch",
+    "Marten van Valckenborch",
+    "Roelant Savery",
+    "Adriaen van Utrecht",
+    "Osias Beert",
+    "Clara Peeters",
+    "Jacques d'Arthois",
+    "Lucas van Uden",
+    "Alexander Adriaenssen",
+    "Jan van Kessel the Elder",
+    "Daniel Seghers",
+    "Theodoor Rombouts",
+    "Simon de Vos",
+    "Michael Sweerts",
+    "Pieter van Mol",
+    "Jan Boeckhorst",
+    "Victor Wolfvoet II",
+    "Willem van Herp",
+    "Peter van Lint",
+    "Cornelis de Baellieur",
+    "Sebastian Vrancx",
+    "Hendrick de Clerck",
+    "Bartholomeus Spranger",
+    "Adam van Noort",
+    "Otto van Veen",
+    "Frans Floris",
+    "Pieter Aertsen",
+    "Joachim Beuckelaer",
+    "Pieter Coecke van Aelst",
+    "Michiel Coxie",
+    "Frans Pourbus the Elder",
+    "Frans Pourbus the Younger",
+    "Antonis Mor",
+    "Jan Gossaert",
+    "Bernard van Orley",
+    "Ambrosius Benson",
+    "Adriaen Isenbrant",
+    "Jan Provoost",
+    "Jan Massys",
+    "Cornelis Massys",
+    "Pieter Pourbus",
+    "Joos van Cleve",
+    "Marinus van Reymerswale",
+    "Simon Bening",
+    "Gerard Horenbout",
+    "Pieter Coecke van Aelst II",
+    "Lambert Lombard",
+    "Colijn de Coter",
+    "Vrancke van der Stockt",
+    "Aelbrecht Bouts",
+    "Jacob Cornelisz van Oostsanen",
+    "Lieven van Coppenolle",
+    "Jan de Beer",
+    "Jan Wellens de Cock",
+    "Herri met de Bles",
+    "Jan van Amstel",
+    "Gillis Mostaert",
+    "Jacob Grimmer",
+    "Anton Mirou",
+    "Kerstiaen de Keuninck",
+    "Abraham Govaerts",
+    "Tobias Verhaecht"
+   ],
+   "German": [
+    "Albrecht Dürer",
+    "Lucas Cranach the Elder",
+    "Hans Holbein the Younger",
+    "Matthias Grünewald",
+    "Caspar David Friedrich",
+    "Albrecht Altdorfer",
+    "Hans Memling",
+    "Hans Baldung Grien",
+    "Martin Schongauer",
+    "Franz Marc",
+    "Wassily Kandinsky",
+    "Max Ernst",
+    "Otto Dix",
+    "George Grosz",
+    "Max Beckmann",
+    "Ernst Ludwig Kirchner",
+    "Emil Nolde",
+    "Paul Klee",
+    "Anselm Kiefer",
+    "Gerhard Richter",
+    "Sigmar Polke",
+    "Georg Baselitz",
+    "A. R. Penck",
+    "Max Liebermann",
+    "Lovis Corinth",
+    "Adolph von Menzel",
+    "Caspar David Friedrich",
+    "Philipp Otto Runge",
+    "Anselm Feuerbach",
+    "Arnold Böcklin",
+    "Hans von Marées",
+    "Wilhelm Leibl",
+    "Franz von Lenbach",
+    "Karl Friedrich Schinkel",
+    "Johann Heinrich Wilhelm Tischbein",
+    "Anton Raphael Mengs",
+    "Cornelius Engelbrecht (Lucas Cranach the Younger)",
+    "Lucas Cranach the Younger",
+    "Hans Suess von Kulmbach",
+    "Bartholomäus Bruyn the Elder",
+    "Wolf Huber",
+    "Albrecht Altdorfer",
+    "Michael Pacher",
+    "Hans Multscher",
+    "Konrad Witz",
+    "Stefan Lochner",
+    "Master of the Life of the Virgin",
+    "Barthel Bruyn",
+    "Georg Pencz",
+    "Barthel Beham",
+    "Hans Sebald Beham",
+    "Hans Burgkmair",
+    "Bernhard Strigel",
+    "Jörg Breu the Elder",
+    "Nikolaus Manuel",
+    "Tobias Stimmer",
+    "Adam Elsheimer",
+    "Johann Liss",
+    "Joachim von Sandrart",
+    "Anton Graff",
+    "Johann Heinrich Tischbein the Elder",
+    "Angelica Kauffman",
+    "Christian Wilhelm Ernst Dietrich",
+    "Daniel Chodowiecki",
+    "Asmus Jacob Carstens",
+    "Johann Friedrich Overbeck",
+    "Peter von Cornelius",
+    "Wilhelm von Schadow",
+    "Julius Schnorr von Carolsfeld",
+    "Franz Pforr",
+    "Moritz von Schwind",
+    "Carl Spitzweg",
+    "Ludwig Richter",
+    "Carl Blechen",
+    "Johan Christian Dahl",
+    "Georg Friedrich Kersting",
+    "Wilhelm von Kaulbach",
+    "Karl Friedrich Lessing",
+    "Hans Thoma",
+    "Fritz von Uhde",
+    "Franz Skarbina",
+    "Heinrich Zille",
+    "Käthe Kollwitz",
+    "Erich Heckel",
+    "Karl Schmidt-Rottluff",
+    "Otto Mueller",
+    "August Macke",
+    "Heinrich Campendonk",
+    "Christian Rohlfs",
+    "Alexej von Jawlensky",
+    "Gabriele Münter",
+    "Marianne von Werefkin",
+    "Conrad Felixmüller",
+    "Rudolf Schlichter",
+    "Christian Schad",
+    "Willi Baumeister",
+    "Ernst Wilhelm Nay",
+    "Werner Tübke",
+    "Bernhard Heisig",
+    "Neo Rauch",
+    "Jörg Immendorff",
+    "Markus Lüpertz"
+   ],
+   "Spanish": [
+    "Diego Velázquez",
+    "Francisco de Goya",
+    "El Greco",
+    "Francisco de Zurbarán",
+    "Bartolomé Esteban Murillo",
+    "José de Ribera",
+    "Joaquín Sorolla",
+    "Pablo Picasso",
+    "Salvador Dalí",
+    "Juan Gris",
+    "Francisco de Herrera el Viejo",
+    "Juan de Valdés Leal",
+    "Alonso Cano",
+    "Claudio Coello",
+    "Juan Carreño de Miranda",
+    "Antonio de Pereda",
+    "Juan Sánchez Cotán",
+    "Luis de Morales",
+    "Juan de Juanes",
+    "Vicente López Portaña",
+    "Ignacio Zuloaga",
+    "Darío de Regoyos",
+    "Santiago Rusiñol",
+    "Ramon Casas",
+    "Isidre Nonell",
+    "Aureliano de Beruete",
+    "Eduardo Rosales",
+    "Federico de Madrazo",
+    "José de Madrazo",
+    "Mariano Fortuny",
+    "Antonio María Esquivel",
+    "Vicente López y Portaña",
+    "Ricardo Balaca",
+    "Carlos de Haes",
+    "Martín Rico y Ortega",
+    "Raimundo de Madrazo",
+    "Luis Egidio Meléndez",
+    "Vicente Carducho",
+    "Juan Bautista Maíno",
+    "Eugenio Caxés",
+    "Francisco Ribalta",
+    "Pedro de Moya",
+    "Pedro Orrente",
+    "Juan Rizi",
+    "Francisco Rizi",
+    "Mateo Cerezo",
+    "José Antolínez",
+    "Jusepe Leonardo",
+    "Antonio del Castillo",
+    "Cristóbal García Salmerón",
+    "Juan de Roelas",
+    "Francisco Pacheco",
+    "Alonso Vázquez",
+    "Luis Tristán",
+    "Jorge Manuel Theotocópuli",
+    "Pedro Berruguete",
+    "Fernando Gallego",
+    "Bartolomé Bermejo",
+    "Jaume Huguet",
+    "Lluís Dalmau",
+    "Pedro Fernández de Murcia",
+    "Alejo Fernández",
+    "Vasco Fernández",
+    "Juan de Flandes",
+    "Yáñez de la Almedina",
+    "Fernando Yáñez de Almedina",
+    "Diego Polo",
+    "Vicente Masip",
+    "Vicente Juan Macip",
+    "Nicolás Borrás",
+    "Juan Sariñena",
+    "Sofonisba Anguissola",
+    "Francisco Bayeu",
+    "Ramón Bayeu",
+    "Luis Paret y Alcázar",
+    "Antonio González Velázquez",
+    "Corrado Giaquinto",
+    "José del Castillo",
+    "Mariano Salvador Maella",
+    "Zacarías González Velázquez",
+    "Leonardo Alenza",
+    "Eugenio Lucas Velázquez",
+    "Genaro Pérez Villaamil",
+    "Valeriano Domínguez Bécquer",
+    "José Casado del Alisal",
+    "Francisco Pradilla Ortiz",
+    "Antonio Muñoz Degrain",
+    "Emilio Sala Francés",
+    "Aureliano de Beruete y Moret",
+    "Julio Romero de Torres",
+    "Anglada Camarasa",
+    "Hermenegildo Anglada Camarasa",
+    "José Gutiérrez Solana",
+    "Daniel Vázquez Díaz",
+    "María Blanchard",
+    "Benjamín Palencia",
+    "Joan Miró",
+    "Juan Gris",
+    "Fernando Zóbel",
+    "Antoni Tàpies",
+    "Rafael Zabaleta"
+   ],
+   "English": [
+    "William Turner",
+    "John Constable",
+    "Thomas Gainsborough",
+    "Joshua Reynolds",
+    "William Hogarth",
+    "Thomas Lawrence",
+    "George Stubbs",
+    "Richard Wilson",
+    "John Everett Millais",
+    "Dante Gabriel Rossetti",
+    "William Holman Hunt",
+    "Edward Burne-Jones",
+    "William Blake",
+    "Samuel Palmer",
+    "John Constable",
+    "George Romney",
+    "Henry Raeburn",
+    "Allan Ramsay",
+    "Angelica Kauffman",
+    "Benjamin West",
+    "John Singleton Copley",
+    "Thomas Rowlandson",
+    "James Gillray",
+    "John Flaxman",
+    "John Opie",
+    "Joseph Wright of Derby",
+    "Francis Wheatley",
+    "John Hoppner",
+    "Thomas Girtin",
+    "John Sell Cotman",
+    "Peter De Wint",
+    "David Cox",
+    "Samuel Prout",
+    "Richard Parkes Bonington",
+    "William Etty",
+    "Edwin Landseer",
+    "William Powell Frith",
+    "Ford Madox Brown",
+    "John William Waterhouse",
+    "Frederic Leighton",
+    "Lawrence Alma-Tadema",
+    "Edward Poynter",
+    "George Frederic Watts",
+    "William Frederick Yeames",
+    "Luke Fildes",
+    "Hubert von Herkomer",
+    "Frank Holl",
+    "Walter Sickert",
+    "Philip Wilson Steer",
+    "Augustus John",
+    "Gwen John",
+    "Stanley Spencer",
+    "Paul Nash",
+    "John Nash",
+    "David Bomberg",
+    "Duncan Grant",
+    "Vanessa Bell",
+    "Roger Fry",
+    "Mark Gertler",
+    "Christopher Wood",
+    "Ben Nicholson",
+    "Winifred Nicholson",
+    "Graham Sutherland",
+    "John Piper",
+    "Edward Wadsworth",
+    "Wyndham Lewis",
+    "C.R.W. Nevinson",
+    "William Nicholson",
+    "Walter Crane",
+    "Simeon Solomon",
+    "Arthur Hughes",
+    "Frederick Sandys",
+    "John Brett",
+    "William Dyce",
+    "Thomas Creswick",
+    "Henry Wallis",
+    "William Mulready",
+    "David Wilkie",
+    "Charles Robert Leslie",
+    "Augustus Egg",
+    "Richard Redgrave",
+    "Daniel Maclise",
+    "William Clarkson Stanfield",
+    "James Ward",
+    "John Martin",
+    "Francis Danby",
+    "Samuel Scott",
+    "Peter Lely",
+    "Godfrey Kneller",
+    "William Dobson",
+    "Nathaniel Hone",
+    "James Barry",
+    "John Zoffany",
+    "Arthur Devis",
+    "Francis Hayman",
+    "William Hilton",
+    "Thomas Phillips",
+    "Martin Archer Shee",
+    "John Linnell",
+    "Edward Calvert",
+    "George Richmond",
+    "Charles Napier Hemy",
+    "Henry Scott Tuke",
+    "Frank Brangwyn",
+    "William Rothenstein",
+    "Walter Greaves"
+   ],
+   "Netherlandish": [
+    "Jan van Eyck",
+    "Rogier van der Weyden",
+    "Hieronymus Bosch",
+    "Pieter Bruegel the Elder",
+    "Hans Memling",
+    "Petrus Christus",
+    "Dieric Bouts",
+    "Gerard David",
+    "Robert Campin",
+    "Hugo van der Goes",
+    "Quentin Matsys",
+    "Joachim Patinir",
+    "Jan Gossaert",
+    "Lucas van Leyden",
+    "Jan van Scorel",
+    "Maarten van Heemskerck",
+    "Pieter Aertsen",
+    "Frans Floris",
+    "Anthonis Mor",
+    "Pieter Coecke van Aelst",
+    "Pieter Bruegel the Younger",
+    "Jan Brueghel the Elder",
+    "Jan Brueghel the Younger",
+    "Joachim Beuckelaer",
+    "Maarten de Vos",
+    "Bernard van Orley",
+    "Joos van Cleve",
+    "Jan Provoost",
+    "Adriaen Isenbrant",
+    "Ambrosius Benson",
+    "Simon Bening",
+    "Gerard Horenbout",
+    "Albert Bouts",
+    "Aelbert van Ouwater",
+    "Simon Marmion",
+    "Colijn de Coter",
+    "Jean Bellegambe",
+    "Jan Mostaert",
+    "Cornelis Engebrechtsz",
+    "Lucas van Gassel",
+    "Herri met de Bles",
+    "Pieter Pourbus",
+    "Frans Pourbus the Elder",
+    "Frans Pourbus the Younger",
+    "Michiel Coxie",
+    "Willem Key",
+    "Adriaen Thomasz Key",
+    "Otto van Veen",
+    "Abraham Bloemaert",
+    "Hendrick Goltzius",
+    "Cornelis van Haarlem",
+    "Karel van Mander",
+    "Joachim Wtewael",
+    "Roelant Savery",
+    "Gillis van Coninxloo",
+    "Paul Bril",
+    "Jan Brueghel III",
+    "Peter Paul Rubens",
+    "Anthony van Dyck",
+    "Jacob Jordaens",
+    "Frans Snyders",
+    "Cornelis de Vos",
+    "Theodoor van Thulden",
+    "Jan Fyt",
+    "Gaspar de Crayer",
+    "Erasmus Quellinus II",
+    "Justus van Egmont",
+    "Abraham Janssens",
+    "Gerard Seghers",
+    "Jan Boeckhorst",
+    "Peter Snayers",
+    "David Teniers the Elder",
+    "David Teniers the Younger",
+    "Adriaen Brouwer",
+    "Adriaen van Ostade",
+    "Isaac van Ostade",
+    "Cornelis Saftleven",
+    "Jan Steen",
+    "Gerard ter Borch",
+    "Gabriel Metsu",
+    "Frans Hals",
+    "Rembrandt van Rijn",
+    "Johannes Vermeer",
+    "Pieter de Hooch",
+    "Nicolaes Maes",
+    "Carel Fabritius",
+    "Gerrit Dou",
+    "Frans van Mieris the Elder",
+    "Willem van Mieris",
+    "Godfried Schalcken",
+    "Jan van der Meer",
+    "Aert de Gelder",
+    "Ferdinand Bol",
+    "Govert Flinck",
+    "Jacob Backer",
+    "Jan Lievens",
+    "Salomon van Ruysdael",
+    "Jacob van Ruisdael",
+    "Meindert Hobbema",
+    "Aelbert Cuyp",
+    "Paulus Potter",
+    "Jan van Goyen",
+    "Hercules Segers",
+    "Philips Wouwerman",
+    "Adriaen van de Velde",
+    "Willem van de Velde the Younger"
+   ],
+   "Austrian": [
+    "Gustav Klimt",
+    "Egon Schiele",
+    "Oskar Kokoschka",
+    "Hans Makart",
+    "Ferdinand Georg Waldmüller",
+    "Anton Romako",
+    "Rudolf von Alt",
+    "Friedrich von Amerling",
+    "Carl Moll",
+    "Koloman Moser",
+    "Richard Gerstl",
+    "Anton Kolig",
+    "Herbert Boeckl",
+    "Anton Faistauer",
+    "Albin Egger-Lienz",
+    "Franz Xaver Messerschmidt",
+    "Josef Danhauser",
+    "Moritz von Schwind",
+    "Emil Jakob Schindler",
+    "Tina Blau",
+    "Marie Egner",
+    "Olga Wisinger-Florian",
+    "Broncia Koller-Pinell",
+    "Carl Schuch",
+    "Anton Hanak",
+    "Alfred Kubin",
+    "Max Oppenheimer",
+    "Anton Kolig",
+    "Anton Peschka",
+    "Sergius Pauser",
+    "Rudolf Wacker",
+    "Franz von Defregger",
+    "Hans Canon",
+    "Anselm Feuerbach",
+    "Karl von Blaas",
+    "Leopold Kupelwieser",
+    "Johann Peter Krafft",
+    "Friedrich Loos",
+    "Josef Rebell",
+    "Johann Christian Brand",
+    "Martin Johann Schmidt (Kremser Schmidt)",
+    "Franz Anton Maulbertsch",
+    "Paul Troger",
+    "Daniel Gran",
+    "Johann Michael Rottmayr",
+    "Martino Altomonte",
+    "Franz Xaver Wagenschön",
+    "Carl Spitzweg (Austrian-adjacent Biedermeier)",
+    "Josef Danhauser",
+    "Peter Fendi",
+    "Josef Kriehuber",
+    "Rudolf von Ottenfeld",
+    "Alois Delug",
+    "Franz Rumpler",
+    "August von Pettenkofen",
+    "Anton Romako",
+    "Isidor Kaufmann",
+    "Eduard Charlemont",
+    "Hugo Charlemont",
+    "Adolf Hirémy-Hirschl",
+    "Theodor von Hörmann",
+    "Robert Russ",
+    "Eduard Zetsche",
+    "Ludwig Halauska",
+    "Josef Engelhart",
+    "Wilhelm Bernatzik",
+    "Carl Fahringer",
+    "Alfons Walde",
+    "Wilhelm Thöny",
+    "Josef Floch",
+    "Fritz Wotruba (also sculptor-painter)",
+    "Georg Ehrlich",
+    "Rudolf Kalvach",
+    "Franz Sedlacek",
+    "Herbert von Reyl-Hanisch",
+    "Robin Christian Andersen",
+    "Hilde Goldschmidt",
+    "Elena Luksch-Makowsky",
+    "Marianne von Werefkin",
+    "Erika Giovanna Klien",
+    "Carry Hauser",
+    "Anton Lehmden",
+    "Wolfgang Hutter",
+    "Ernst Fuchs",
+    "Arik Brauer",
+    "Rudolf Hausner",
+    "Fritz Janschka",
+    "Georg Eisler",
+    "Maria Lassnig",
+    "Kiki Kogelnik",
+    "Christian Ludwig Attersee",
+    "Martha Jungwirth",
+    "Elke Krystufek",
+    "Franz West (mixed media, painter roots)",
+    "Josef Mikl",
+    "Wolfgang Hollegha",
+    "Markus Prachensky",
+    "Arnulf Rainer",
+    "Hubert Scheibl",
+    "Franz Grabmayr",
+    "Johann Fischbach",
+    "Josef Abel",
+    "Leopold Blauensteiner"
+   ],
+   "Hungarian": [
+    "Mihály Munkácsy",
+    "Pál Szinyei Merse",
+    "László Paál",
+    "Károly Ferenczy",
+    "József Rippl-Rónai",
+    "Tivadar Csontváry Kosztka",
+    "Gyula Benczúr",
+    "Bertalan Székely",
+    "Viktor Madarász",
+    "Miklós Barabás",
+    "Simon Hollósy",
+    "János Thorma",
+    "Béla Iványi-Grünwald",
+    "István Csók",
+    "Vilmos Aba-Novák",
+    "Adolf Fényes",
+    "Béla Uitz",
+    "Lajos Gulácsy",
+    "Sándor Bihari",
+    "Fülöp László (Philip de László)",
+    "László Mednyánszky",
+    "Károly Lotz",
+    "Gyula Aggházy",
+    "Kálmán Tihanyi",
+    "Géza Vastagh",
+    "Sándor Nagy",
+    "Oszkár Glatz",
+    "Vilmos Perlmutter",
+    "Jenő Gyárfás",
+    "Adolf Ulrich Wertmüller",
+    "Miklós Rózsa",
+    "Antal Ligeti",
+    "Gyula Rudnay",
+    "Aurél Bernáth",
+    "István Szőnyi",
+    "Károly Kernstok",
+    "Robert Berény",
+    "Béla Czóbel",
+    "Ödön Márffy",
+    "Dezső Czigány",
+    "Bertalan Pór",
+    "Sándor Ziffer",
+    "Ernő Vydareny",
+    "Elek Falus",
+    "János Vaszary",
+    "Jenő Barcsay",
+    "Victor Vasarely",
+    "Amrita Sher-Gil",
+    "Endre Bálint",
+    "Lajos Vajda",
+    "Imre Ámos",
+    "Margit Anna",
+    "Dezső Korniss",
+    "Gyula Derkovits",
+    "Béla Kádár",
+    "Noémi Ferenczy",
+    "Valéria Dénes",
+    "Kata Kálmán",
+    "Anna Lesznai",
+    "Gizella Lakatos",
+    "Tibor Boromisza",
+    "János Nagy Balogh",
+    "Géza Mészöly",
+    "Antal Molnár",
+    "Ede Balló",
+    "Sándor Bortnyik",
+    "Lajos Tihanyi",
+    "Géza Bornemisza",
+    "János Vaszary Kolozsvári",
+    "Aladár Körösfői-Kriesch",
+    "Ödön Martyn",
+    "Vilmos Fényes",
+    "Andor Basch",
+    "Marianne Csáky",
+    "Adolf Fényes-Fenyves",
+    "Aurél Naményi",
+    "Béla Ecsy",
+    "József Egry",
+    "Ervin Bozó",
+    "Gyula Batthyány",
+    "Aurél Ferenczy",
+    "Valéria Petrovits",
+    "Elemér Halmy",
+    "Zsigmond Kolos-Vary",
+    "Ilka Gedő",
+    "János Kmetty",
+    "Aladár Edvi Illés",
+    "Elemér Kacziány",
+    "Miklós Vadász",
+    "Béla Onódi",
+    "Vilmos Csaba",
+    "Géza Udvary",
+    "Gyula Konfár",
+    "László Fényes",
+    "Ferenc Eisenhut",
+    "Sándor Vaszary",
+    "Zoltán Fényes",
+    "Dénes Oravecz",
+    "Jenő Kontuly",
+    "Kálmán Kandó",
+    "Aurél Pátzay",
+    "Sándor Nagy Balogh",
+    "Géza Fónyi"
+   ]
+  }
+ },
+ "dist": {
+  "A. R. Penck": {
+   "German": 1
+  },
+  "A.R. Penck": {
+   "German": 1
+  },
+  "Abel Grimmer": {
+   "Flemish": 1
+  },
+  "Abraham Bloemaert": {
+   "Dutch": 1
+  },
+  "Abraham Govaerts": {
+   "Flemish": 1
+  },
+  "Abraham Janssens": {
+   "Flemish": 1
+  },
+  "Abraham Storck": {
+   "Dutch": 1
+  },
+  "Abraham van Beijeren": {
+   "Dutch": 1
+  },
+  "Abraham van Beyeren": {
+   "Dutch": 1
+  },
+  "Abraham van Diepenbeeck": {
+   "Flemish": 1
+  },
+  "Adalbert Franz Seligmann": {
+   "Austrian": 1
+  },
+  "Adam Elsheimer": {
+   "German": 1
+  },
+  "Adam Frans van der Meulen": {
+   "Flemish": 1
+  },
+  "Adam Pijnacker": {
+   "Dutch": 1
+  },
+  "Adam Pynacker": {
+   "Dutch": 1
+  },
+  "Adam van Noort": {
+   "Flemish": 1
+  },
+  "Adolf Böhm": {
+   "Austrian": 1
+  },
+  "Adolf Feld": {
+   "Austrian": 0.6,
+   "other": 0.4
+  },
+  "Adolf Fényes": {
+   "Hungarian": 1
+  },
+  "Adolf Fényes-Fenyves": {
+   "Hungarian": 1
+  },
+  "Adolf Hirémy-Hirschl": {
+   "Hungarian": 0.5,
+   "Austrian": 0.5
+  },
+  "Adolf Kohner": {
+   "Hungarian": 1
+  },
+  "Adolf Kézdi Kovács": {
+   "Hungarian": 1
+  },
+  "Adolf Schreyer": {
+   "German": 1
+  },
+  "Adolf Ulrich Wertmüller": {
+   "other": 0.8,
+   "French": 0.2
+  },
+  "Adolph Menzel": {
+   "German": 1
+  },
+  "Adolph von Menzel": {
+   "German": 1
+  },
+  "Adorján Bortnyik": {
+   "Hungarian": 1
+  },
+  "Adriaen Brouwer": {
+   "Flemish": 1
+  },
+  "Adriaen Coorte": {
+   "Dutch": 1
+  },
+  "Adriaen Isenbrant": {
+   "Flemish": 1
+  },
+  "Adriaen Thomasz Key": {
+   "Flemish": 1
+  },
+  "Adriaen van Ostade": {
+   "Dutch": 1
+  },
+  "Adriaen van Utrecht": {
+   "Flemish": 1
+  },
+  "Adriaen van de Velde": {
+   "Dutch": 1
+  },
+  "Adriaen van de Venne": {
+   "Dutch": 1
+  },
+  "Adriaen van der Werff": {
+   "Dutch": 1
+  },
+  "Aelbert Cuyp": {
+   "Dutch": 1
+  },
+  "Aelbert van Ouwater": {
+   "Netherlandish": 0.6,
+   "Dutch": 0.4
+  },
+  "Aelbert van der Schoor": {
+   "Dutch": 1
+  },
+  "Aelbrecht Bouts": {
+   "Flemish": 0.5,
+   "Netherlandish": 0.5
+  },
+  "Aert de Gelder": {
+   "Dutch": 1
+  },
+  "Aert van der Neer": {
+   "Dutch": 1
+  },
+  "Agnolo Bronzino": {
+   "Italian": 1
+  },
+  "Agnolo Gaddi": {
+   "Italian": 1
+  },
+  "Agostino Carracci": {
+   "Italian": 1
+  },
+  "Agustín Esteve": {
+   "Spanish": 1
+  },
+  "Agustín Riancho": {
+   "Spanish": 1
+  },
+  "Aladár Edvi Illés": {
+   "Hungarian": 1
+  },
+  "Aladár Körösfői-Kriesch": {
+   "Hungarian": 1
+  },
+  "Aladár Székely": {
+   "Hungarian": 1
+  },
+  "Albert Bouts": {
+   "Flemish": 0.5,
+   "Netherlandish": 0.5
+  },
+  "Albert Gleizes": {
+   "French": 1
+  },
+  "Albert Marquet": {
+   "French": 1
+  },
+  "Albert van Ouwater": {
+   "Netherlandish": 1
+  },
+  "Albin Egger-Lienz": {
+   "Austrian": 1
+  },
+  "Albrecht Altdorfer": {
+   "German": 1
+  },
+  "Albrecht Dürer": {
+   "German": 1
+  },
+  "Alejo Fernández": {
+   "Spanish": 1
+  },
+  "Alessandro Magnasco": {
+   "Italian": 1
+  },
+  "Alexander Adriaenssen": {
+   "Flemish": 1
+  },
+  "Alexander Cozens": {
+   "English": 1
+  },
+  "Alexander Keirincx": {
+   "Flemish": 1
+  },
+  "Alexandre Cabanel": {
+   "French": 1
+  },
+  "Alexej von Jawlensky": {
+   "German": 0.6,
+   "other": 0.4
+  },
+  "Alfons Walde": {
+   "Austrian": 1
+  },
+  "Alfred Kubin": {
+   "Austrian": 1
+  },
+  "Alfred Roller": {
+   "Austrian": 1
+  },
+  "Alfred Sisley": {
+   "French": 0.6,
+   "English": 0.4
+  },
+  "Alfredo Palmero": {
+   "Spanish": 1
+  },
+  "Alfréd Réth": {
+   "Hungarian": 0.6,
+   "French": 0.4
+  },
+  "Allan Ramsay": {
+   "English": 1
+  },
+  "Alois Delug": {
+   "Austrian": 1
+  },
+  "Alois Hänisch": {
+   "Austrian": 1
+  },
+  "Alonso Cano": {
+   "Spanish": 1
+  },
+  "Alonso Miguel de Tovar": {
+   "Spanish": 1
+  },
+  "Alonso Sánchez Coello": {
+   "Spanish": 1
+  },
+  "Alonso Vázquez": {
+   "Spanish": 1
+  },
+  "Ambrogio Lorenzetti": {
+   "Italian": 1
+  },
+  "Ambrosius Benson": {
+   "Flemish": 0.7,
+   "Netherlandish": 0.3
+  },
+  "Ambrosius Bosschaert the Elder": {
+   "Dutch": 0.6,
+   "Flemish": 0.4
+  },
+  "Ambrosius Francken": {
+   "Flemish": 1.0
+  },
+  "Ambrosius Francken I": {
+   "Flemish": 1.0
+  },
+  "Amedeo Modigliani": {
+   "Italian": 0.85,
+   "other": 0.15
+  },
+  "Amrita Sher-Gil": {
+   "other": 1.0
+  },
+  "Andor Basch": {
+   "Hungarian": 1.0
+  },
+  "Andrea Mantegna": {
+   "Italian": 1.0
+  },
+  "Andrea Orcagna": {
+   "Italian": 1.0
+  },
+  "Andrea Pozzo": {
+   "Italian": 1.0
+  },
+  "Andrea Solario": {
+   "Italian": 1.0
+  },
+  "Andrea del Castagno": {
+   "Italian": 1.0
+  },
+  "Andrea del Sarto": {
+   "Italian": 1.0
+  },
+  "Andrea del Verrocchio": {
+   "Italian": 1.0
+  },
+  "André Derain": {
+   "French": 1.0
+  },
+  "André Masson": {
+   "French": 1.0
+  },
+  "Andrés de la Calleja": {
+   "Spanish": 1.0
+  },
+  "Angelica Kauffman": {
+   "Austrian": 0.4,
+   "English": 0.2,
+   "other": 0.4
+  },
+  "Anglada Camarasa": {
+   "Spanish": 1.0
+  },
+  "Anna Lesznai": {
+   "Hungarian": 1.0
+  },
+  "Anne-Louis Girodet": {
+   "French": 1.0
+  },
+  "Annibale Carracci": {
+   "Italian": 1.0
+  },
+  "Anselm Feuerbach": {
+   "German": 1.0
+  },
+  "Anselm Kiefer": {
+   "German": 1.0
+  },
+  "Antal Ligeti": {
+   "Hungarian": 1.0
+  },
+  "Antal Molnár": {
+   "Hungarian": 1.0
+  },
+  "Anthonie Palamedesz": {
+   "Dutch": 1.0
+  },
+  "Anthonie van Borssum": {
+   "Dutch": 1.0
+  },
+  "Anthonis Mor": {
+   "Netherlandish": 0.5,
+   "Flemish": 0.3,
+   "Dutch": 0.2
+  },
+  "Anthony van Dyck": {
+   "Flemish": 1.0
+  },
+  "Antoine Le Nain": {
+   "French": 1.0
+  },
+  "Antoine Watteau": {
+   "French": 1.0
+  },
+  "Antoine-Jean Gros": {
+   "French": 1.0
+  },
+  "Anton Faistauer": {
+   "Austrian": 1.0
+  },
+  "Anton Graff": {
+   "German": 0.6,
+   "other": 0.4
+  },
+  "Anton Hanak": {
+   "Austrian": 1.0
+  },
+  "Anton Kolig": {
+   "Austrian": 1.0
+  },
+  "Anton Lehmden": {
+   "Austrian": 1.0
+  },
+  "Anton Mirou": {
+   "Flemish": 1.0
+  },
+  "Anton Peschka": {
+   "Austrian": 1.0
+  },
+  "Anton Raphael Mengs": {
+   "German": 0.85,
+   "Spanish": 0.05,
+   "other": 0.1
+  },
+  "Anton Romako": {
+   "Austrian": 1
+  },
+  "Anton von Maron": {
+   "Austrian": 1
+  },
+  "Antonello da Messina": {
+   "Italian": 1
+  },
+  "Antoni Tàpies": {
+   "Spanish": 1
+  },
+  "Antonio Carnicero": {
+   "Spanish": 1
+  },
+  "Antonio Gisbert": {
+   "Spanish": 1
+  },
+  "Antonio González Velázquez": {
+   "Spanish": 1
+  },
+  "Antonio López García": {
+   "Spanish": 1
+  },
+  "Antonio María Esquivel": {
+   "Spanish": 1
+  },
+  "Antonio Muñoz Degrain": {
+   "Spanish": 1
+  },
+  "Antonio de Pereda": {
+   "Spanish": 1
+  },
+  "Antonio del Castillo": {
+   "Spanish": 1
+  },
+  "Antonis Mor": {
+   "Dutch": 0.4,
+   "Netherlandish": 0.4,
+   "Flemish": 0.2
+  },
+  "Arik Brauer": {
+   "Austrian": 1
+  },
+  "Armand Guillaumin": {
+   "French": 1
+  },
+  "Armand Schönberger": {
+   "Hungarian": 1
+  },
+  "Arnold Böcklin": {
+   "other": 1
+  },
+  "Arnulf Rainer": {
+   "Austrian": 1
+  },
+  "Artemisia Gentileschi": {
+   "Italian": 1
+  },
+  "Arthur Devis": {
+   "English": 1
+  },
+  "Arthur Hughes": {
+   "English": 1
+  },
+  "Asmus Jacob Carstens": {
+   "German": 0.9,
+   "other": 0.1
+  },
+  "Aubrey Beardsley": {
+   "English": 1
+  },
+  "August Macke": {
+   "German": 1
+  },
+  "August von Pettenkofen": {
+   "Austrian": 1
+  },
+  "Augustus Egg": {
+   "English": 1
+  },
+  "Augustus John": {
+   "English": 1
+  },
+  "Aureliano de Beruete": {
+   "Spanish": 1
+  },
+  "Aureliano de Beruete y Moret": {
+   "Spanish": 1
+  },
+  "Aurelio Arteta": {
+   "Spanish": 1
+  },
+  "Aurél Bernáth": {
+   "Hungarian": 1
+  },
+  "Aurél Ferenczy": {
+   "Hungarian": 1
+  },
+  "Aurél Naményi": {
+   "Hungarian": 0.7,
+   "other": 0.3
+  },
+  "Aurél Pátzay": {
+   "Hungarian": 1
+  },
+  "Balthasar van der Ast": {
+   "Dutch": 1
+  },
+  "Balthus": {
+   "French": 1
+  },
+  "Barend Cornelisz van der Kool": {
+   "Dutch": 0.8,
+   "other": 0.2
+  },
+  "Barent Fabritius": {
+   "Dutch": 1
+  },
+  "Barthel Beham": {
+   "German": 1
+  },
+  "Barthel Bruyn": {
+   "German": 1
+  },
+  "Bartholomeus Breenbergh": {
+   "Dutch": 1
+  },
+  "Bartholomeus Bruyn the Elder": {
+   "German": 1
+  },
+  "Bartholomeus Spranger": {
+   "Flemish": 1
+  },
+  "Bartholomeus van Bassen": {
+   "Dutch": 1
+  },
+  "Bartholomeus van der Helst": {
+   "Dutch": 1
+  },
+  "Bartholomäus Bruyn the Elder": {
+   "German": 1
+  },
+  "Bartholomäus Zeitblom": {
+   "German": 1
+  },
+  "Bartolomeo Manfredi": {
+   "Italian": 1
+  },
+  "Bartolomeo della Gatta": {
+   "Italian": 1
+  },
+  "Bartolomé Bermejo": {
+   "Spanish": 1
+  },
+  "Bartolomé Esteban Murillo": {
+   "Spanish": 1
+  },
+  "Bartolomé González": {
+   "Spanish": 1
+  },
+  "Battista Dossi": {
+   "Italian": 1
+  },
+  "Ben Nicholson": {
+   "English": 1
+  },
+  "Benjamin Robert Haydon": {
+   "English": 1
+  },
+  "Benjamin West": {
+   "English": 0.55,
+   "other": 0.45
+  },
+  "Benjamín Palencia": {
+   "Spanish": 1
+  },
+  "Benozzo Gozzoli": {
+   "Italian": 1
+  },
+  "Bernard van Orley": {
+   "Flemish": 1
+  },
+  "Bernardino Luini": {
+   "Italian": 1
+  },
+  "Bernardo Bellotto": {
+   "Italian": 1
+  },
+  "Bernardo Daddi": {
+   "Italian": 1
+  },
+  "Bernardo Strozzi": {
+   "Italian": 1
+  },
+  "Bernhard Heisig": {
+   "German": 1
+  },
+  "Bernhard Strigel": {
+   "German": 1
+  },
+  "Berta Fischer": {
+   "German": 1
+  },
+  "Bertalan Pór": {
+   "Hungarian": 1
+  },
+  "Bertalan Székely": {
+   "Hungarian": 1
+  },
+  "Berthe Morisot": {
+   "French": 1
+  },
+  "Blinky Palermo": {
+   "German": 1
+  },
+  "Bonaventura Genelli": {
+   "German": 1
+  },
+  "Bramantino": {
+   "Italian": 1
+  },
+  "Briton Rivière": {
+   "English": 1
+  },
+  "Broncia Koller-Pinell": {
+   "Austrian": 1
+  },
+  "Bronzino": {
+   "Italian": 1
+  },
+  "Bronzino's contemporary Francesco Salviati": {
+   "Italian": 1
+  },
+  "Béla Czóbel": {
+   "Hungarian": 1
+  },
+  "Béla Ecsy": {
+   "Hungarian": 1
+  },
+  "Béla Ferenczy": {
+   "Hungarian": 1
+  },
+  "Béla Iványi-Grünwald": {
+   "Hungarian": 1
+  },
+  "Béla Kádár": {
+   "Hungarian": 1
+  },
+  "Béla Onódi": {
+   "Hungarian": 1
+  },
+  "Béla Spányi": {
+   "Hungarian": 1
+  },
+  "Béla Uitz": {
+   "Hungarian": 1
+  },
+  "C.R.W. Nevinson": {
+   "English": 1
+  },
+  "Caesar van Everdingen": {
+   "Dutch": 1
+  },
+  "Camille Corot": {
+   "French": 1
+  },
+  "Camille Pissarro": {
+   "French": 1
+  },
+  "Canaletto": {
+   "Italian": 1
+  },
+  "Caravaggio": {
+   "Italian": 1
+  },
+  "Carel Fabritius": {
+   "Dutch": 1
+  },
+  "Carl Blechen": {
+   "German": 1
+  },
+  "Carl Fahringer": {
+   "Austrian": 1
+  },
+  "Carl Gustav Carus": {
+   "German": 1
+  },
+  "Carl Moll": {
+   "Austrian": 1
+  },
+  "Carl Rahl": {
+   "Austrian": 1
+  },
+  "Carl Schuch": {
+   "Austrian": 1
+  },
+  "Carl Spitzweg": {
+   "German": 1
+  },
+  "Carl Spitzweg (Austrian-adjacent Biedermeier)": {
+   "German": 0.6,
+   "Austrian": 0.4
+  },
+  "Carlo Crivelli": {
+   "Italian": 1
+  },
+  "Carlo Maratta": {
+   "Italian": 1
+  },
+  "Carlo Saraceni": {
+   "Italian": 1
+  },
+  "Carlos de Haes": {
+   "Spanish": 1
+  },
+  "Carolus-Duran": {
+   "French": 1
+  },
+  "Carry Hauser": {
+   "Austrian": 1
+  },
+  "Caspar David Friedrich": {
+   "German": 1
+  },
+  "Caspar Netscher": {
+   "Dutch": 1
+  },
+  "Casto Plasencia": {
+   "Spanish": 1
+  },
+  "Cecilio Pla": {
+   "Spanish": 1
+  },
+  "Cesare da Sesto": {
+   "Italian": 1
+  },
+  "Chaim Soutine": {
+   "French": 0.9,
+   "other": 0.1
+  },
+  "Charles Allston Collins": {
+   "English": 1
+  },
+  "Charles Angrand": {
+   "French": 1
+  },
+  "Charles Conder": {
+   "English": 0.7,
+   "other": 0.3
+  },
+  "Charles Le Brun": {
+   "French": 1
+  },
+  "Charles Napier Hemy": {
+   "English": 1
+  },
+  "Charles Robert Leslie": {
+   "English": 1
+  },
+  "Charles-François Daubigny": {
+   "French": 1
+  },
+  "Christian Ludwig Attersee": {
+   "Austrian": 1
+  },
+  "Christian Rohlfs": {
+   "German": 1
+  },
+  "Christian Schad": {
+   "German": 1
+  },
+  "Christian Wilhelm Ernst Dietrich": {
+   "German": 1
+  },
+  "Christopher Wood": {
+   "English": 1
+  },
+  "Cimabue": {
+   "Italian": 1
+  },
+  "Clara Peeters": {
+   "Flemish": 1
+  },
+  "Claude Lorrain": {
+   "French": 1
+  },
+  "Claude Monet": {
+   "French": 1
+  },
+  "Claudio Coello": {
+   "Spanish": 1
+  },
+  "Colijn de Coter": {
+   "Flemish": 0.9,
+   "Netherlandish": 0.1
+  },
+  "Conrad Faber von Kreuznach": {
+   "German": 1
+  },
+  "Conrad Felixmüller": {
+   "German": 1
+  },
+  "Conrad Witz": {
+   "German": 0.9,
+   "other": 0.1
+  },
+  "Constant Troyon": {
+   "French": 1
+  },
+  "Constantin Guys": {
+   "French": 1
+  },
+  "Corinth Lovis": {
+   "German": 1
+  },
+  "Cornelis Anthonisz": {
+   "Dutch": 1
+  },
+  "Cornelis Bega": {
+   "Dutch": 1
+  },
+  "Cornelis Bisschop": {
+   "Dutch": 1
+  },
+  "Cornelis Dusart": {
+   "Dutch": 1
+  },
+  "Cornelis Engebrechtsz": {
+   "Dutch": 0.6,
+   "Netherlandish": 0.4
+  },
+  "Cornelis Massys": {
+   "Flemish": 1
+  },
+  "Cornelis Saftleven": {
+   "Dutch": 1
+  },
+  "Cornelis Schut": {
+   "Flemish": 1
+  },
+  "Cornelis Springer": {
+   "Dutch": 1
+  },
+  "Cornelis Troost": {
+   "Dutch": 1
+  },
+  "Cornelis Vroom": {
+   "Dutch": 1
+  },
+  "Cornelis de Baellieur": {
+   "Flemish": 1
+  },
+  "Cornelis de Man": {
+   "Dutch": 1
+  },
+  "Cornelis de Vos": {
+   "Flemish": 1
+  },
+  "Cornelis van Cleve": {
+   "Flemish": 1
+  },
+  "Cornelis van Haarlem": {
+   "Dutch": 1
+  },
+  "Cornelis van Poelenburch": {
+   "Dutch": 1
+  },
+  "Cornelius Engebrechtsen": {
+   "Dutch": 0.6,
+   "Netherlandish": 0.4
+  },
+  "Cornelius Engelbrecht (Lucas Cranach the Younger)": {
+   "German": 1
+  },
+  "Corrado Giaquinto": {
+   "Italian": 1
+  },
+  "Correggio": {
+   "Italian": 1
+  },
+  "Cosimo Rosselli": {
+   "Italian": 1
+  },
+  "Cosimo Tura": {
+   "Italian": 1
+  },
+  "Cosmas Damian Asam": {
+   "German": 1
+  },
+  "Cristofano Allori": {
+   "Italian": 1
+  },
+  "Cristóbal García Salmerón": {
+   "Spanish": 1.0
+  },
+  "Cristóbal de Villalpando": {
+   "Spanish": 0.5,
+   "other": 0.5
+  },
+  "Daniel Chodowiecki": {
+   "German": 0.9,
+   "other": 0.1
+  },
+  "Daniel Gran": {
+   "Austrian": 1.0
+  },
+  "Daniel Maclise": {
+   "English": 0.8,
+   "other": 0.2
+  },
+  "Daniel Seghers": {
+   "Flemish": 1.0
+  },
+  "Daniel Vázquez Díaz": {
+   "Spanish": 1.0
+  },
+  "Dante Gabriel Rossetti": {
+   "English": 1.0
+  },
+  "Darío de Regoyos": {
+   "Spanish": 1.0
+  },
+  "David Bomberg": {
+   "English": 1.0
+  },
+  "David Cox": {
+   "English": 1.0
+  },
+  "David Ryckaert III": {
+   "Flemish": 1.0
+  },
+  "David Teniers the Elder": {
+   "Flemish": 1.0
+  },
+  "David Teniers the Younger": {
+   "Flemish": 1.0
+  },
+  "David Wilkie": {
+   "English": 0.9,
+   "other": 0.1
+  },
+  "David de Coninck": {
+   "Flemish": 1.0
+  },
+  "Denijs van Alsloot": {
+   "Flemish": 1.0
+  },
+  "Denis van Alsloot": {
+   "Flemish": 1.0
+  },
+  "Dezső Czigány": {
+   "Hungarian": 1.0
+  },
+  "Dezső Korniss": {
+   "Hungarian": 1.0
+  },
+  "Dezső Orbán": {
+   "Hungarian": 1.0
+  },
+  "Diego Polo": {
+   "Spanish": 1.0
+  },
+  "Diego Velázquez": {
+   "Spanish": 1.0
+  },
+  "Dieric Bouts": {
+   "Netherlandish": 0.8,
+   "Dutch": 0.2
+  },
+  "Dionisio Fierros": {
+   "Spanish": 1.0
+  },
+  "Dirck Hals": {
+   "Dutch": 1.0
+  },
+  "Dirck van Baburen": {
+   "Dutch": 1.0
+  },
+  "Dirck van Delen": {
+   "Dutch": 1.0
+  },
+  "Dirk Bouts": {
+   "Netherlandish": 0.8,
+   "Dutch": 0.2
+  },
+  "Dirk van Baburen": {
+   "Dutch": 1.0
+  },
+  "Domenichino": {
+   "Italian": 1.0
+  },
+  "Domenico Ghirlandaio": {
+   "Italian": 1.0
+  },
+  "Domenico Veneziano": {
+   "Italian": 1.0
+  },
+  "Domingo Martínez": {
+   "Spanish": 1.0
+  },
+  "Dosso Dossi": {
+   "Italian": 1.0
+  },
+  "Duccio di Buoninsegna": {
+   "Italian": 1.0
+  },
+  "Duncan Grant": {
+   "English": 0.9,
+   "other": 0.1
+  },
+  "Dénes Oravecz": {
+   "Hungarian": 1.0
+  },
+  "Ede Balló": {
+   "Hungarian": 1.0
+  },
+  "Ede Telcs": {
+   "Hungarian": 1.0
+  },
+  "Edgar Degas": {
+   "French": 1
+  },
+  "Eduard Charlemont": {
+   "Austrian": 1
+  },
+  "Eduard Gaertner": {
+   "German": 1
+  },
+  "Eduard Zetsche": {
+   "German": 1
+  },
+  "Eduard von Steinle": {
+   "Austrian": 0.6,
+   "German": 0.4
+  },
+  "Eduardo Chicharro": {
+   "Spanish": 1
+  },
+  "Eduardo Chillida": {
+   "Spanish": 1
+  },
+  "Eduardo Rosales": {
+   "Spanish": 1
+  },
+  "Eduardo Zamacois": {
+   "Spanish": 1
+  },
+  "Edward Burne-Jones": {
+   "English": 1
+  },
+  "Edward Calvert": {
+   "English": 1
+  },
+  "Edward Coley Burne-Jones": {
+   "English": 1
+  },
+  "Edward Lear": {
+   "English": 1
+  },
+  "Edward Poynter": {
+   "English": 1
+  },
+  "Edward Wadsworth": {
+   "English": 1
+  },
+  "Edwin Landseer": {
+   "English": 1
+  },
+  "Egbert van Heemskerck": {
+   "Dutch": 1
+  },
+  "Egbert van der Poel": {
+   "Dutch": 1
+  },
+  "Egid Quirin Asam": {
+   "German": 1
+  },
+  "Egidius Mostaert": {
+   "Flemish": 1
+  },
+  "Eglon van der Neer": {
+   "Dutch": 1
+  },
+  "Egon Schiele": {
+   "Austrian": 1
+  },
+  "El Greco": {
+   "Spanish": 0.6,
+   "Italian": 0.1,
+   "other": 0.3
+  },
+  "Elek Falus": {
+   "Hungarian": 1
+  },
+  "Elek Lohwag": {
+   "Hungarian": 0.8,
+   "Austrian": 0.2
+  },
+  "Elek Petrovics": {
+   "Hungarian": 1
+  },
+  "Elemér Halmi": {
+   "Hungarian": 1
+  },
+  "Elemér Halmy": {
+   "Hungarian": 1
+  },
+  "Elemér Kacziány": {
+   "Hungarian": 1
+  },
+  "Elena Luksch-Makowsky": {
+   "Austrian": 0.6,
+   "other": 0.4
+  },
+  "Eliseo Meifrén": {
+   "Spanish": 1
+  },
+  "Elke Krystufek": {
+   "Austrian": 1
+  },
+  "Emanuel de Witte": {
+   "Dutch": 1
+  },
+  "Emil Jakob Schindler": {
+   "Austrian": 1
+  },
+  "Emil Nolde": {
+   "German": 1
+  },
+  "Emil Orlik": {
+   "Austrian": 0.5,
+   "German": 0.3,
+   "other": 0.2
+  },
+  "Emilio Sala Francés": {
+   "Spanish": 1
+  },
+  "Emma Sandys": {
+   "English": 1
+  },
+  "Endre Bálint": {
+   "Hungarian": 1
+  },
+  "Endre Domanovszky": {
+   "Hungarian": 1
+  },
+  "Enrique Serra Auqué": {
+   "Spanish": 1
+  },
+  "Erasmus Quellinus II": {
+   "Flemish": 1
+  },
+  "Ercole de' Roberti": {
+   "Italian": 1
+  },
+  "Eric Ravilious": {
+   "English": 1
+  },
+  "Erich Heckel": {
+   "German": 1
+  },
+  "Erika Giovanna Klien": {
+   "Austrian": 1
+  },
+  "Ernest Meissonier": {
+   "French": 1
+  },
+  "Ernst Fuchs": {
+   "Austrian": 1
+  },
+  "Ernst Huber": {
+   "Austrian": 1
+  },
+  "Ernst Ludwig Kirchner": {
+   "German": 1
+  },
+  "Ernst Stöhr": {
+   "Austrian": 1
+  },
+  "Ernst Wilhelm Nay": {
+   "German": 1
+  },
+  "Ernő Vydareny": {
+   "Hungarian": 1
+  },
+  "Erskine Nicol": {
+   "English": 0.7,
+   "other": 0.3
+  },
+  "Ervin Bozó": {
+   "Hungarian": 1
+  },
+  "Erwin Bohatsch": {
+   "Austrian": 1
+  },
+  "Erwin Osen": {
+   "Austrian": 1
+  },
+  "Esaias van de Velde": {
+   "Dutch": 1
+  },
+  "Eugenio Cajés": {
+   "Spanish": 1
+  },
+  "Eugenio Caxés": {
+   "Spanish": 1
+  },
+  "Eugenio Lucas Velázquez": {
+   "Spanish": 1
+  },
+  "Eugène Boudin": {
+   "French": 1
+  },
+  "Eugène Delacroix": {
+   "French": 1
+  },
+  "Eusebio Sempere": {
+   "Spanish": 1
+  },
+  "Eustache Le Sueur": {
+   "French": 1
+  },
+  "Evelyn De Morgan": {
+   "English": 1
+  },
+  "Farkas Molnár": {
+   "Hungarian": 1
+  },
+  "Federico Barocci": {
+   "Italian": 1
+  },
+  "Federico Zuccari": {
+   "Italian": 1
+  },
+  "Federico de Madrazo": {
+   "Spanish": 1
+  },
+  "Felix Albrecht Harta": {
+   "Austrian": 1
+  },
+  "Ferdinand Andri": {
+   "Austrian": 1
+  },
+  "Ferdinand Bol": {
+   "Dutch": 1
+  },
+  "Ferdinand Georg Waldmüller": {
+   "Austrian": 1
+  },
+  "Ferenc Eisenhut": {
+   "Hungarian": 1
+  },
+  "Ferenc Martyn": {
+   "Hungarian": 1
+  },
+  "Ferenc Márffy": {
+   "Hungarian": 1
+  },
+  "Ferenc Szablya": {
+   "Hungarian": 1
+  },
+  "Ferenc Szoldatics": {
+   "Hungarian": 1
+  },
+  "Fernand Léger": {
+   "French": 1
+  },
+  "Fernando Gallego": {
+   "Spanish": 1
+  },
+  "Fernando Yáñez de Almedina": {
+   "Spanish": 1
+  },
+  "Fernando Zóbel": {
+   "Spanish": 1
+  },
+  "Fernando Álvarez de Sotomayor": {
+   "Spanish": 1
+  },
+  "Filippino Lippi": {
+   "Italian": 1
+  },
+  "Filippo Lippi": {
+   "Italian": 1
+  },
+  "Ford Madox Brown": {
+   "English": 1
+  },
+  "Ford Madox Ford": {
+   "other": 1
+  },
+  "Fra Angelico": {
+   "Italian": 1
+  },
+  "Fra Filippo Lippi": {
+   "Italian": 1
+  },
+  "Francesco Bassano": {
+   "Italian": 1
+  },
+  "Francesco Francia": {
+   "Italian": 1
+  },
+  "Francesco Guardi": {
+   "Italian": 1
+  },
+  "Francesco Solimena": {
+   "Italian": 1
+  },
+  "Francesco del Cossa": {
+   "Italian": 1
+  },
+  "Francis Cotes": {
+   "English": 1
+  },
+  "Francis Danby": {
+   "English": 1
+  },
+  "Francis Hayman": {
+   "English": 1
+  },
+  "Francis Picabia": {
+   "French": 1
+  },
+  "Francis Wheatley": {
+   "English": 1
+  },
+  "Francisco Bayeu": {
+   "Spanish": 1
+  },
+  "Francisco Camilo": {
+   "Spanish": 1
+  },
+  "Francisco Collantes": {
+   "Spanish": 1
+  },
+  "Francisco Domingo Marqués": {
+   "Spanish": 1
+  },
+  "Francisco Goya": {
+   "Spanish": 1
+  },
+  "Francisco Herrera the Elder": {
+   "Spanish": 1
+  },
+  "Francisco Herrera the Younger": {
+   "Spanish": 1
+  },
+  "Francisco Iturrino": {
+   "Spanish": 1
+  },
+  "Francisco Pacheco": {
+   "Spanish": 1
+  },
+  "Francisco Pradilla": {
+   "Spanish": 1
+  },
+  "Francisco Pradilla Ortiz": {
+   "Spanish": 1
+  },
+  "Francisco Ribalta": {
+   "Spanish": 1
+  },
+  "Francisco Rizi": {
+   "Spanish": 1
+  },
+  "Francisco de Goya": {
+   "Spanish": 1
+  },
+  "Francisco de Herrera el Viejo": {
+   "Spanish": 1
+  },
+  "Francisco de Zurbarán": {
+   "Spanish": 1
+  },
+  "Frank Brangwyn": {
+   "English": 1
+  },
+  "Frank Holl": {
+   "English": 1
+  },
+  "Frans Floris": {
+   "Flemish": 1
+  },
+  "Frans Floris de Vriendt": {
+   "Flemish": 1
+  },
+  "Frans Francken the Elder": {
+   "Flemish": 1
+  },
+  "Frans Francken the Younger": {
+   "Flemish": 1
+  },
+  "Frans Hals": {
+   "Dutch": 1
+  },
+  "Frans Pourbus the Elder": {
+   "Flemish": 1
+  },
+  "Frans Pourbus the Younger": {
+   "Flemish": 0.7,
+   "French": 0.3
+  },
+  "Frans Snyders": {
+   "Flemish": 1
+  },
+  "Frans Wouters": {
+   "Flemish": 1
+  },
+  "Frans Ykens": {
+   "Flemish": 1
+  },
+  "Frans van Mieris the Elder": {
+   "Dutch": 1
+  },
+  "Franz Alt": {
+   "Austrian": 1
+  },
+  "Franz Anton Maulbertsch": {
+   "Austrian": 1
+  },
+  "Franz Eybl": {
+   "Austrian": 1
+  },
+  "Franz Grabmayr": {
+   "Austrian": 1
+  },
+  "Franz Marc": {
+   "German": 1
+  },
+  "Franz Pforr": {
+   "German": 1
+  },
+  "Franz Probst": {
+   "Austrian": 1
+  },
+  "Franz Radziwill": {
+   "German": 1
+  },
+  "Franz Rumpler": {
+   "Austrian": 1
+  },
+  "Franz Sedlacek": {
+   "Austrian": 1
+  },
+  "Franz Skarbina": {
+   "German": 1
+  },
+  "Franz Steinfeld": {
+   "Austrian": 1
+  },
+  "Franz West": {
+   "Austrian": 1
+  },
+  "Franz West (mixed media, painter roots)": {
+   "Austrian": 1
+  },
+  "Franz Wiegele": {
+   "Austrian": 1
+  },
+  "Franz Wolf": {
+   "Austrian": 1
+  },
+  "Franz Xaver Messerschmidt": {
+   "Austrian": 0.8,
+   "German": 0.2
+  },
+  "Franz Xaver Wagenschön": {
+   "Austrian": 1
+  },
+  "Franz von Defregger": {
+   "Austrian": 1
+  },
+  "Franz von Lenbach": {
+   "German": 1
+  },
+  "Franz von Stuck": {
+   "German": 1
+  },
+  "Franz von Zülow": {
+   "Austrian": 1
+  },
+  "François Boucher": {
+   "French": 1
+  },
+  "François Clouet": {
+   "French": 1
+  },
+  "Frederic Leighton": {
+   "English": 1
+  },
+  "Frederick Sandys": {
+   "English": 1
+  },
+  "Frederick Walker": {
+   "English": 1
+  },
+  "Frederik van Valckenborch": {
+   "Flemish": 0.6,
+   "German": 0.4
+  },
+  "Friedensreich Hundertwasser": {
+   "Austrian": 1
+  },
+  "Friedrich Gauermann": {
+   "Austrian": 1
+  },
+  "Friedrich Heinrich Füger": {
+   "German": 0.4,
+   "Austrian": 0.6
+  },
+  "Friedrich Loos": {
+   "Austrian": 1
+  },
+  "Friedrich Overbeck": {
+   "German": 1
+  },
+  "Friedrich von Amerling": {
+   "Austrian": 1
+  },
+  "Fritz Janschka": {
+   "Austrian": 1
+  },
+  "Fritz Schwarz-Waldegg": {
+   "German": 1
+  },
+  "Fritz Wotruba": {
+   "Austrian": 1
+  },
+  "Fritz Wotruba (also sculptor-painter)": {
+   "Austrian": 1
+  },
+  "Fritz von Uhde": {
+   "German": 1
+  },
+  "Frédéric Bazille": {
+   "French": 1
+  },
+  "Félix Vallotton": {
+   "French": 0.6,
+   "other": 0.4
+  },
+  "Fülöp László": {
+   "Hungarian": 1
+  },
+  "Fülöp László (Philip de László)": {
+   "Hungarian": 1
+  },
+  "Fülöp Ö. Beck": {
+   "Hungarian": 1
+  },
+  "Gabriel Metsu": {
+   "Dutch": 1
+  },
+  "Gabriele Münter": {
+   "German": 1
+  },
+  "Gaspar de Crayer": {
+   "Flemish": 1
+  },
+  "Gaspare Traversi": {
+   "Italian": 1
+  },
+  "Gaudenzio Ferrari": {
+   "Italian": 1
+  },
+  "Geertgen tot Sint Jans": {
+   "Netherlandish": 1
+  },
+  "Genaro Pérez Villaamil": {
+   "Spanish": 1
+  },
+  "Gentile da Fabriano": {
+   "Italian": 1
+  },
+  "Georg Baselitz": {
+   "German": 1
+  },
+  "Georg Ehrlich": {
+   "Austrian": 1
+  },
+  "Georg Eisler": {
+   "Austrian": 1
+  },
+  "Georg Friedrich Kersting": {
+   "German": 1
+  },
+  "Georg Merkel": {
+   "Austrian": 0.6,
+   "other": 0.4
+  },
+  "Georg Pencz": {
+   "German": 1
+  },
+  "George Elgar Hicks": {
+   "English": 1
+  },
+  "George Frederic Watts": {
+   "English": 1
+  },
+  "George Grosz": {
+   "German": 1
+  },
+  "George Mason": {
+   "English": 1
+  },
+  "George Richmond": {
+   "English": 1
+  },
+  "George Romney": {
+   "English": 1
+  },
+  "George Stubbs": {
+   "English": 1
+  },
+  "Georges Braque": {
+   "French": 1
+  },
+  "Georges Lemmen": {
+   "Flemish": 1
+  },
+  "Georges Rouault": {
+   "French": 1
+  },
+  "Georges Seurat": {
+   "French": 1
+  },
+  "Georges de La Tour": {
+   "French": 1
+  },
+  "Gerard David": {
+   "Netherlandish": 0.6,
+   "Flemish": 0.4
+  },
+  "Gerard Dou": {
+   "Dutch": 1
+  },
+  "Gerard Horenbout": {
+   "Flemish": 1
+  },
+  "Gerard Houckgeest": {
+   "Dutch": 1
+  },
+  "Gerard Seghers": {
+   "Flemish": 1
+  },
+  "Gerard de Lairesse": {
+   "Dutch": 1
+  },
+  "Gerard ter Borch": {
+   "Dutch": 1
+  },
+  "Gerard van Honthorst": {
+   "Dutch": 1
+  },
+  "Gerbrand van den Eeckhout": {
+   "Dutch": 1
+  },
+  "Gerhard Richter": {
+   "German": 1
+  },
+  "Gerhart Frankl": {
+   "Austrian": 1
+  },
+  "Gerrit Berckheyde": {
+   "Dutch": 1
+  },
+  "Gerrit Dou": {
+   "Dutch": 1
+  },
+  "Gerrit van Honthorst": {
+   "Dutch": 1
+  },
+  "Giacomo Balla": {
+   "Italian": 1
+  },
+  "Giacomo Ceruti": {
+   "Italian": 1
+  },
+  "Giambattista Pittoni": {
+   "Italian": 1
+  },
+  "Giandomenico Tiepolo": {
+   "Italian": 1
+  },
+  "Gijsbrecht Leytens": {
+   "Flemish": 1
+  },
+  "Gillis Mostaert": {
+   "Flemish": 1
+  },
+  "Gillis van Coninxloo": {
+   "Flemish": 1
+  },
+  "Gillis van Tilborgh": {
+   "Flemish": 1
+  },
+  "Giorgio Vasari": {
+   "Italian": 1
+  },
+  "Giorgione": {
+   "Italian": 1
+  },
+  "Giotto di Bondone": {
+   "Italian": 1
+  },
+  "Giovanni Antonio Boltraffio": {
+   "Italian": 1
+  },
+  "Giovanni Battista Moroni": {
+   "Italian": 1
+  },
+  "Giovanni Battista Piazzetta": {
+   "Italian": 1
+  },
+  "Giovanni Battista Tiepolo": {
+   "Italian": 1
+  },
+  "Giovanni Bellini": {
+   "Italian": 1
+  },
+  "Giovanni Girolamo Savoldo": {
+   "Italian": 1
+  },
+  "Giovanni Lanfranco": {
+   "Italian": 1
+  },
+  "Giovanni Paolo Pannini": {
+   "Italian": 1
+  },
+  "Giovanni da Udine": {
+   "Italian": 1
+  },
+  "Giovanni di Paolo": {
+   "Italian": 1
+  },
+  "Girolamo Genga": {
+   "Italian": 1
+  },
+  "Girolamo Romanino": {
+   "Italian": 1
+  },
+  "Girolamo Savoldo": {
+   "Italian": 1
+  },
+  "Giulio Romano": {
+   "Italian": 1
+  },
+  "Giuseppe Maria Crespi": {
+   "Italian": 1
+  },
+  "Gizella Lakatos": {
+   "Hungarian": 1
+  },
+  "Godfrey Kneller": {
+   "English": 0.6,
+   "German": 0.4
+  },
+  "Godfried Schalcken": {
+   "Dutch": 1
+  },
+  "Godofredo Ortega Muñoz": {
+   "Spanish": 1
+  },
+  "Gonzales Coques": {
+   "Flemish": 1
+  },
+  "Gonzalo Bilbao": {
+   "Spanish": 1
+  },
+  "Govert Flinck": {
+   "Dutch": 1
+  },
+  "Graham Sutherland": {
+   "English": 1
+  },
+  "Guercino": {
+   "Italian": 1
+  },
+  "Guido Reni": {
+   "Italian": 1
+  },
+  "Gustav Klimt": {
+   "Austrian": 1
+  },
+  "Gustave Caillebotte": {
+   "French": 1
+  },
+  "Gustave Courbet": {
+   "French": 1
+  },
+  "Gustave Loiseau": {
+   "French": 1
+  },
+  "Gustave Moreau": {
+   "French": 1
+  },
+  "Gustavo de Maeztu": {
+   "Spanish": 1
+  },
+  "Gusztáv Keleti": {
+   "Hungarian": 1
+  },
+  "Gwen John": {
+   "English": 1
+  },
+  "Gyula Aggházy": {
+   "Hungarian": 1
+  },
+  "Gyula Basch": {
+   "Hungarian": 1
+  },
+  "Gyula Batthyány": {
+   "Hungarian": 1
+  },
+  "Gyula Benczúr": {
+   "Hungarian": 1
+  },
+  "Gyula Derkovits": {
+   "Hungarian": 1
+  },
+  "Gyula Hincz": {
+   "Hungarian": 1
+  },
+  "Gyula Konfár": {
+   "Hungarian": 1
+  },
+  "Gyula Rudnay": {
+   "Hungarian": 1
+  },
+  "Gyula Zilzer": {
+   "Hungarian": 1
+  },
+  "Gyula Zádor": {
+   "Hungarian": 1
+  },
+  "Gyula Éder": {
+   "Hungarian": 1
+  },
+  "György Vastagh": {
+   "Hungarian": 1
+  },
+  "Géza Bornemisza": {
+   "Hungarian": 1
+  },
+  "Géza Fónyi": {
+   "Hungarian": 1
+  },
+  "Géza Mészöly": {
+   "Hungarian": 1
+  },
+  "Géza Peske": {
+   "Hungarian": 1
+  },
+  "Géza Udvary": {
+   "Hungarian": 1
+  },
+  "Géza Vastagh": {
+   "Hungarian": 1
+  },
+  "Hans Baldung": {
+   "German": 1
+  },
+  "Hans Baldung Grien": {
+   "German": 1
+  },
+  "Hans Burgkmair": {
+   "German": 1
+  },
+  "Hans Canon": {
+   "Austrian": 1
+  },
+  "Hans Fronius": {
+   "Austrian": 1
+  },
+  "Hans Holbein the Elder": {
+   "German": 1
+  },
+  "Hans Holbein the Younger": {
+   "German": 1
+  },
+  "Hans Makart": {
+   "Austrian": 1
+  },
+  "Hans Memling": {
+   "Flemish": 0.6,
+   "German": 0.2,
+   "Netherlandish": 0.2
+  },
+  "Hans Multscher": {
+   "German": 1
+  },
+  "Hans Pleydenwurff": {
+   "German": 1
+  },
+  "Hans Sebald Beham": {
+   "German": 1
+  },
+  "Hans Suess von Kulmbach": {
+   "German": 1
+  },
+  "Hans Süss von Kulmbach": {
+   "German": 1
+  },
+  "Hans Thoma": {
+   "German": 1
+  },
+  "Hans von Aachen": {
+   "German": 1
+  },
+  "Hans von Marées": {
+   "German": 1
+  },
+  "Heinrich Campendonk": {
+   "German": 1
+  },
+  "Heinrich Lefler": {
+   "Austrian": 1
+  },
+  "Heinrich Vogeler": {
+   "German": 1
+  },
+  "Heinrich Zille": {
+   "German": 1
+  },
+  "Hendrick Avercamp": {
+   "Dutch": 1
+  },
+  "Hendrick Cornelisz van Vliet": {
+   "Dutch": 1
+  },
+  "Hendrick Goltzius": {
+   "Dutch": 1
+  },
+  "Hendrick Sorgh": {
+   "Dutch": 1
+  },
+  "Hendrick Terbrugghen": {
+   "Dutch": 1
+  },
+  "Hendrick de Clerck": {
+   "Flemish": 1
+  },
+  "Hendrick ter Brugghen": {
+   "Dutch": 1
+  },
+  "Hendrick van Balen": {
+   "Flemish": 1
+  },
+  "Hendrick van Vliet": {
+   "Dutch": 1
+  },
+  "Hendrik ten Oever": {
+   "Dutch": 1
+  },
+  "Henri Fantin-Latour": {
+   "French": 1
+  },
+  "Henri Matisse": {
+   "French": 1
+  },
+  "Henri Rousseau": {
+   "French": 1
+  },
+  "Henri de Toulouse-Lautrec": {
+   "French": 1
+  },
+  "Henri-Edmond Cross": {
+   "French": 1
+  },
+  "Henry Lamb": {
+   "English": 1
+  },
+  "Henry Raeburn": {
+   "English": 0.9,
+   "other": 0.1
+  },
+  "Henry Scott Tuke": {
+   "English": 1
+  },
+  "Henry Wallis": {
+   "English": 1
+  },
+  "Herbert Boeckl": {
+   "Austrian": 1
+  },
+  "Herbert von Reyl-Hanisch": {
+   "Austrian": 1
+  },
+  "Hercules Segers": {
+   "Dutch": 1
+  },
+  "Hercules Seghers": {
+   "Dutch": 1
+  },
+  "Herman Saftleven": {
+   "Dutch": 1
+  },
+  "Herman van Swanevelt": {
+   "Dutch": 1
+  },
+  "Hermann Nitsch": {
+   "Austrian": 1
+  },
+  "Hermen Anglada Camarasa": {
+   "Spanish": 1
+  },
+  "Hermenegildo Anglada Camarasa": {
+   "Spanish": 1
+  },
+  "Herri met de Bles": {
+   "Flemish": 1
+  },
+  "Hieronymus Bosch": {
+   "Netherlandish": 0.8,
+   "Dutch": 0.2
+  },
+  "Hieronymus Francken": {
+   "Flemish": 1
+  },
+  "Hieronymus Francken I": {
+   "Flemish": 1
+  },
+  "Hilde Goldschmidt": {
+   "German": 1
+  },
+  "Horace Vernet": {
+   "French": 1
+  },
+  "Horst Antes": {
+   "German": 1
+  },
+  "Hubert Robert": {
+   "French": 1
+  },
+  "Hubert Scheibl": {
+   "Austrian": 1
+  },
+  "Hubert von Herkomer": {
+   "German": 0.5,
+   "English": 0.5
+  },
+  "Hugo Charlemont": {
+   "Austrian": 1
+  },
+  "Hugo van der Goes": {
+   "Netherlandish": 0.7,
+   "Flemish": 0.3
+  },
+  "Hugó Scheiber": {
+   "Hungarian": 1
+  },
+  "Hyacinthe Rigaud": {
+   "French": 1
+  },
+  "Ignacio Pinazo Camarlench": {
+   "Spanish": 1
+  },
+  "Ignacio Zuloaga": {
+   "Spanish": 1
+  },
+  "Il Guercino": {
+   "Italian": 1
+  },
+  "Il Guercino's teacher Ludovico Carracci": {
+   "Italian": 1
+  },
+  "Il Sodoma": {
+   "Italian": 1
+  },
+  "Ilka Gedő": {
+   "Hungarian": 1
+  },
+  "Imre Révész": {
+   "Hungarian": 1
+  },
+  "Imre Ámos": {
+   "Hungarian": 1
+  },
+  "Isaac Oliver": {
+   "English": 0.6,
+   "French": 0.4
+  },
+  "Isaac van Ostade": {
+   "Dutch": 1
+  },
+  "Isack van Ostade": {
+   "Dutch": 1
+  },
+  "Isidor Kaufmann": {
+   "Austrian": 1
+  },
+  "Isidre Nonell": {
+   "Spanish": 1
+  },
+  "István Csók": {
+   "Hungarian": 1
+  },
+  "István Réti": {
+   "Hungarian": 1
+  },
+  "István Szőnyi": {
+   "Hungarian": 1
+  },
+  "István Zádor": {
+   "Hungarian": 1
+  },
+  "Ivon Hitchens": {
+   "English": 1
+  },
+  "Izsák Perlmutter": {
+   "Hungarian": 1
+  },
+  "Izsó Perlrott Csaba": {
+   "Hungarian": 1
+  },
+  "J.M.W. Turner": {
+   "English": 1
+  },
+  "Jacob Adriaensz Backer": {
+   "Dutch": 1
+  },
+  "Jacob Backer": {
+   "Dutch": 1
+  },
+  "Jacob Cornelisz van Oostsanen": {
+   "Dutch": 1
+  },
+  "Jacob Duck": {
+   "Dutch": 1
+  },
+  "Jacob Grimmer": {
+   "Flemish": 1
+  },
+  "Jacob Jordaens": {
+   "Flemish": 1
+  },
+  "Jacob Ochtervelt": {
+   "Dutch": 1
+  },
+  "Jacob Pynas": {
+   "Dutch": 1
+  },
+  "Jacob de Wit": {
+   "Dutch": 1
+  },
+  "Jacob van Campen": {
+   "Dutch": 1
+  },
+  "Jacob van Es": {
+   "Flemish": 1
+  },
+  "Jacob van Loo": {
+   "Dutch": 1
+  },
+  "Jacob van Oost": {
+   "Flemish": 1
+  },
+  "Jacob van Oost the Elder": {
+   "Flemish": 1
+  },
+  "Jacob van Ruisdael": {
+   "Dutch": 1
+  },
+  "Jacopo Bassano": {
+   "Italian": 1
+  },
+  "Jacopo Pontormo": {
+   "Italian": 1
+  },
+  "Jacques d'Arthois": {
+   "Flemish": 1
+  },
+  "Jacques-Louis David": {
+   "French": 1
+  },
+  "Jakob Alt": {
+   "Austrian": 1
+  },
+  "Jakob Emanuel Handmann": {
+   "Austrian": 0.4,
+   "German": 0.4,
+   "other": 0.2
+  },
+  "James Abbott McNeill Whistler": {
+   "English": 0.6,
+   "other": 0.4
+  },
+  "James Barry": {
+   "English": 1
+  },
+  "James Gillray": {
+   "English": 1
+  },
+  "James McNeill Whistler": {
+   "English": 0.6,
+   "other": 0.4
+  },
+  "James Northcote": {
+   "English": 1
+  },
+  "James Pryde": {
+   "English": 1
+  },
+  "James Tissot": {
+   "French": 1
+  },
+  "James Ward": {
+   "English": 1
+  },
+  "Jan Asselijn": {
+   "Dutch": 1
+  },
+  "Jan Baptist Weenix": {
+   "Dutch": 1
+  },
+  "Jan Baptist van der Meiren": {
+   "Flemish": 1
+  },
+  "Jan Boeckhorst": {
+   "Flemish": 1
+  },
+  "Jan Both": {
+   "Dutch": 1
+  },
+  "Jan Brueghel III": {
+   "Flemish": 1
+  },
+  "Jan Brueghel the Elder": {
+   "Flemish": 1
+  },
+  "Jan Brueghel the Younger": {
+   "Flemish": 1
+  },
+  "Jan Cossiers": {
+   "Flemish": 1
+  },
+  "Jan Davidsz de Heem": {
+   "Dutch": 0.7,
+   "Flemish": 0.3
+  },
+  "Jan Davidszoon de Heem": {
+   "Dutch": 0.7,
+   "Flemish": 0.3
+  },
+  "Jan Fyt": {
+   "Flemish": 1
+  },
+  "Jan Gossaert": {
+   "Flemish": 0.8,
+   "Netherlandish": 0.2
+  },
+  "Jan Lievens": {
+   "Dutch": 1.0
+  },
+  "Jan Massys": {
+   "Flemish": 1.0
+  },
+  "Jan Miense Molenaer": {
+   "Dutch": 1.0
+  },
+  "Jan Mostaert": {
+   "Netherlandish": 0.6,
+   "Dutch": 0.4
+  },
+  "Jan Provoost": {
+   "Flemish": 0.7,
+   "Netherlandish": 0.3
+  },
+  "Jan Provost": {
+   "Flemish": 0.7,
+   "Netherlandish": 0.3
+  },
+  "Jan Pynas": {
+   "Dutch": 1.0
+  },
+  "Jan Roos": {
+   "Flemish": 0.9,
+   "German": 0.1
+  },
+  "Jan Sanders van Hemessen": {
+   "Flemish": 1.0
+  },
+  "Jan Steen": {
+   "Dutch": 1.0
+  },
+  "Jan Steen the Younger": {
+   "Dutch": 0.7,
+   "other": 0.3
+  },
+  "Jan Vermeer van Delft": {
+   "Dutch": 1.0
+  },
+  "Jan Weenix": {
+   "Dutch": 1.0
+  },
+  "Jan Wellens de Cock": {
+   "Flemish": 1.0
+  },
+  "Jan Wijnants": {
+   "Dutch": 1.0
+  },
+  "Jan Wildens": {
+   "Flemish": 1.0
+  },
+  "Jan de Beer": {
+   "Flemish": 0.8,
+   "Netherlandish": 0.2
+  },
+  "Jan van Amstel": {
+   "Flemish": 0.6,
+   "Netherlandish": 0.4
+  },
+  "Jan van Bijlert": {
+   "Dutch": 1.0
+  },
+  "Jan van Eyck": {
+   "Netherlandish": 0.5,
+   "Flemish": 0.5
+  },
+  "Jan van Eyck's workshop": {
+   "Netherlandish": 0.5,
+   "Flemish": 0.5
+  },
+  "Jan van Goyen": {
+   "Dutch": 1.0
+  },
+  "Jan van Hemessen": {
+   "Flemish": 1.0
+  },
+  "Jan van Huysum": {
+   "Dutch": 1.0
+  },
+  "Jan van Kessel": {
+   "Flemish": 0.6,
+   "Dutch": 0.4
+  },
+  "Jan van Kessel the Elder": {
+   "Flemish": 1.0
+  },
+  "Jan van Scorel": {
+   "Dutch": 0.6,
+   "Netherlandish": 0.4
+  },
+  "Jan van de Cappelle": {
+   "Dutch": 1.0
+  },
+  "Jan van den Hoecke": {
+   "Flemish": 1.0
+  },
+  "Jan van der Heyden": {
+   "Dutch": 1.0
+  },
+  "Jan van der Meer": {
+   "Dutch": 1.0
+  },
+  "Jaume Huguet": {
+   "Spanish": 1.0
+  },
+  "Jean Arp": {
+   "French": 0.5,
+   "German": 0.5
+  },
+  "Jean Bellegambe": {
+   "Flemish": 0.6,
+   "French": 0.4
+  },
+  "Jean Béraud": {
+   "French": 1.0
+  },
+  "Jean Clouet": {
+   "French": 1.0
+  },
+  "Jean Cocteau": {
+   "French": 1.0
+  },
+  "Jean Dubuffet": {
+   "French": 1.0
+  },
+  "Jean Fautrier": {
+   "French": 1.0
+  },
+  "Jean Fouquet": {
+   "French": 1
+  },
+  "Jean Fouquet (workshop)": {
+   "French": 1
+  },
+  "Jean Hélion": {
+   "French": 1
+  },
+  "Jean Lurçat": {
+   "French": 1
+  },
+  "Jean Metzinger": {
+   "French": 1
+  },
+  "Jean-Antoine Watteau": {
+   "French": 1
+  },
+  "Jean-Auguste-Dominique Ingres": {
+   "French": 1
+  },
+  "Jean-Baptiste Camille Corot": {
+   "French": 1
+  },
+  "Jean-Baptiste Carpeaux": {
+   "French": 1
+  },
+  "Jean-Baptiste Chardin": {
+   "French": 1
+  },
+  "Jean-Baptiste Greuze": {
+   "French": 1
+  },
+  "Jean-Baptiste Pater": {
+   "French": 1
+  },
+  "Jean-Baptiste-Siméon Chardin": {
+   "French": 1
+  },
+  "Jean-François Millet": {
+   "French": 1
+  },
+  "Jean-Honoré Fragonard": {
+   "French": 1
+  },
+  "Jean-Léon Gérôme": {
+   "French": 1
+  },
+  "Jean-Marc Nattier": {
+   "French": 1
+  },
+  "Jean-Étienne Liotard": {
+   "other": 0.7,
+   "French": 0.3
+  },
+  "Jenő Barcsay": {
+   "Hungarian": 1
+  },
+  "Jenő Gulácsy": {
+   "Hungarian": 1
+  },
+  "Jenő Gyárfás": {
+   "Hungarian": 1
+  },
+  "Jenő Kontuly": {
+   "Hungarian": 1
+  },
+  "Jenő Medveczky": {
+   "Hungarian": 1
+  },
+  "Jerónimo Jacinto de Espinosa": {
+   "Spanish": 1
+  },
+  "Joachim Beuckelaer": {
+   "Flemish": 1
+  },
+  "Joachim Patinir": {
+   "Flemish": 0.6,
+   "Netherlandish": 0.4
+  },
+  "Joachim Wtewael": {
+   "Dutch": 1
+  },
+  "Joachim von Sandrart": {
+   "German": 1
+  },
+  "Joan Miró": {
+   "Spanish": 1
+  },
+  "Joaquim Mir": {
+   "Spanish": 1
+  },
+  "Joaquín Sorolla": {
+   "Spanish": 1
+  },
+  "Job Berckheyde": {
+   "Dutch": 1
+  },
+  "Johan Barthold Jongkind": {
+   "Dutch": 1
+  },
+  "Johan Christian Dahl": {
+   "other": 0.8,
+   "German": 0.2
+  },
+  "Johann Baptist Lampi": {
+   "Austrian": 1
+  },
+  "Johann Christian Brand": {
+   "Austrian": 1
+  },
+  "Johann Fischbach": {
+   "Austrian": 1
+  },
+  "Johann Friedrich Overbeck": {
+   "German": 1
+  },
+  "Johann Georg Platzer": {
+   "Austrian": 1
+  },
+  "Johann Heinrich Tischbein the Elder": {
+   "German": 1
+  },
+  "Johann Heinrich Wilhelm Tischbein": {
+   "German": 1.0
+  },
+  "Johann Liss": {
+   "German": 0.9,
+   "Italian": 0.1
+  },
+  "Johann Michael Rottmayr": {
+   "Austrian": 1.0
+  },
+  "Johann Nepomuk Schödlberger": {
+   "Austrian": 1.0
+  },
+  "Johann Peter Krafft": {
+   "Austrian": 1.0
+  },
+  "Johann Viktor Krämer": {
+   "Austrian": 1.0
+  },
+  "Johann Zoffany": {
+   "English": 0.7,
+   "German": 0.3
+  },
+  "Johannes Itten": {
+   "other": 1.0
+  },
+  "Johannes Vermeer": {
+   "Dutch": 1.0
+  },
+  "John Atkinson Grimshaw": {
+   "English": 1.0
+  },
+  "John Brett": {
+   "English": 1.0
+  },
+  "John Callcott Horsley": {
+   "English": 1.0
+  },
+  "John Constable": {
+   "English": 1.0
+  },
+  "John Everett Millais": {
+   "English": 1.0
+  },
+  "John Flaxman": {
+   "English": 1.0
+  },
+  "John Hoppner": {
+   "English": 1.0
+  },
+  "John Lavery": {
+   "English": 0.6,
+   "other": 0.4
+  },
+  "John Linnell": {
+   "English": 1.0
+  },
+  "John Martin": {
+   "English": 1.0
+  },
+  "John Nash": {
+   "English": 1.0
+  },
+  "John Opie": {
+   "English": 1.0
+  },
+  "John Phillip": {
+   "English": 0.85,
+   "other": 0.15
+  },
+  "John Piper": {
+   "English": 1.0
+  },
+  "John Robert Cozens": {
+   "English": 1.0
+  },
+  "John Sell Cotman": {
+   "English": 1.0
+  },
+  "John Singer Sargent": {
+   "other": 0.8,
+   "English": 0.2
+  },
+  "John Singleton Copley": {
+   "other": 0.6,
+   "English": 0.4
+  },
+  "John Varley": {
+   "English": 1.0
+  },
+  "John William Inchbold": {
+   "English": 1.0
+  },
+  "John William Waterhouse": {
+   "English": 1.0
+  },
+  "John Zoffany": {
+   "English": 0.7,
+   "German": 0.3
+  },
+  "Joos de Momper": {
+   "Flemish": 1.0
+  },
+  "Joos de Momper the Younger": {
+   "Flemish": 1.0
+  },
+  "Joos van Cleve": {
+   "Flemish": 1.0
+  },
+  "Joos van Craesbeeck": {
+   "Flemish": 1.0
+  },
+  "Jorge Manuel Theotocópuli": {
+   "Spanish": 1.0
+  },
+  "Joris van Son": {
+   "Flemish": 1.0
+  },
+  "Josef Abel": {
+   "Austrian": 1.0
+  },
+  "Josef Albers": {
+   "German": 0.85,
+   "other": 0.15
+  },
+  "Josef Danhauser": {
+   "Austrian": 1.0
+  },
+  "Josef Engelhart": {
+   "Austrian": 1
+  },
+  "Josef Floch": {
+   "Austrian": 1
+  },
+  "Josef Kriehuber": {
+   "Austrian": 1
+  },
+  "Josef Maria Auchentaller": {
+   "Austrian": 1
+  },
+  "Josef Mikl": {
+   "Austrian": 1
+  },
+  "Josef Mánes": {
+   "other": 1
+  },
+  "Josef Rebell": {
+   "Austrian": 1
+  },
+  "Josef von Führich": {
+   "Austrian": 0.85,
+   "other": 0.15
+  },
+  "Joseph Anton Koch": {
+   "Austrian": 0.9,
+   "German": 0.1
+  },
+  "Joseph Wright of Derby": {
+   "English": 1
+  },
+  "Joshua Reynolds": {
+   "English": 1
+  },
+  "José Antolínez": {
+   "Spanish": 1
+  },
+  "José Aparicio": {
+   "Spanish": 1
+  },
+  "José Benlliure": {
+   "Spanish": 1
+  },
+  "José Camarón Boronat": {
+   "Spanish": 1
+  },
+  "José Casado del Alisal": {
+   "Spanish": 1
+  },
+  "José García Hidalgo": {
+   "Spanish": 1
+  },
+  "José García Ramos": {
+   "Spanish": 1
+  },
+  "José Guerrero": {
+   "Spanish": 1
+  },
+  "José Gutiérrez Solana": {
+   "Spanish": 1
+  },
+  "José Moreno Carbonero": {
+   "Spanish": 1
+  },
+  "José Villegas Cordero": {
+   "Spanish": 1
+  },
+  "José de Madrazo": {
+   "Spanish": 1
+  },
+  "José de Ribera": {
+   "Spanish": 0.6,
+   "Italian": 0.4
+  },
+  "José del Castillo": {
+   "Spanish": 1
+  },
+  "Juan Bautista Maíno": {
+   "Spanish": 1
+  },
+  "Juan Carreño de Miranda": {
+   "Spanish": 1
+  },
+  "Juan Gris": {
+   "Spanish": 0.6,
+   "French": 0.4
+  },
+  "Juan Martín Cabezalero": {
+   "Spanish": 1
+  },
+  "Juan Pantoja de la Cruz": {
+   "Spanish": 1
+  },
+  "Juan Ribalta": {
+   "Spanish": 1
+  },
+  "Juan Rizi": {
+   "Spanish": 1
+  },
+  "Juan Sariñena": {
+   "Spanish": 1
+  },
+  "Juan Simón Gutiérrez": {
+   "Spanish": 1
+  },
+  "Juan Sánchez Cotán": {
+   "Spanish": 1
+  },
+  "Juan de Espinal": {
+   "Spanish": 1
+  },
+  "Juan de Flandes": {
+   "Flemish": 0.5,
+   "Netherlandish": 0.3,
+   "Spanish": 0.2
+  },
+  "Juan de Juanes": {
+   "Spanish": 1
+  },
+  "Juan de Pareja": {
+   "Spanish": 1
+  },
+  "Juan de Roelas": {
+   "Spanish": 1
+  },
+  "Juan de Valdés Leal": {
+   "Spanish": 1
+  },
+  "Judith Leyster": {
+   "Dutch": 1
+  },
+  "Jules Bastien-Lepage": {
+   "French": 1
+  },
+  "Jules Breton": {
+   "French": 1
+  },
+  "Jules Dupré": {
+   "French": 1
+  },
+  "Julio Romero de Torres": {
+   "Spanish": 1
+  },
+  "Julius Schnorr von Carolsfeld": {
+   "German": 1
+  },
+  "Jusepe Leonardo": {
+   "Spanish": 1
+  },
+  "Justus van Egmont": {
+   "Flemish": 0.7,
+   "French": 0.2,
+   "Dutch": 0.1
+  },
+  "János Kmetty": {
+   "Hungarian": 1
+  },
+  "János Máttis-Teutsch": {
+   "Hungarian": 1
+  },
+  "János Nagy Balogh": {
+   "Hungarian": 1
+  },
+  "János Pentelei Molnár": {
+   "Hungarian": 1
+  },
+  "János Thorma": {
+   "Hungarian": 1
+  },
+  "János Vaszary": {
+   "Hungarian": 1
+  },
+  "János Vaszary Kolozsvári": {
+   "Hungarian": 1
+  },
+  "József Borsos": {
+   "Hungarian": 1
+  },
+  "József Egry": {
+   "Hungarian": 1
+  },
+  "József Koszta": {
+   "Hungarian": 1
+  },
+  "József Rippl-Rónai": {
+   "Hungarian": 1
+  },
+  "Jörg Breu the Elder": {
+   "German": 1
+  },
+  "Jörg Immendorff": {
+   "German": 1
+  },
+  "Karel Dujardin": {
+   "Dutch": 1
+  },
+  "Karel du Jardin": {
+   "Dutch": 1
+  },
+  "Karel van Mander": {
+   "Flemish": 0.5,
+   "Dutch": 0.5
+  },
+  "Karl Friedrich Lessing": {
+   "German": 1
+  },
+  "Karl Friedrich Schinkel": {
+   "German": 1
+  },
+  "Karl Schmidt-Rottluff": {
+   "German": 1
+  },
+  "Karl Wiener": {
+   "Austrian": 1
+  },
+  "Karl von Blaas": {
+   "Austrian": 1
+  },
+  "Kata Kálmán": {
+   "Hungarian": 1
+  },
+  "Kate Greenaway": {
+   "English": 1
+  },
+  "Kees van Dongen": {
+   "French": 0.6,
+   "Dutch": 0.4
+  },
+  "Kerstiaen de Keuninck": {
+   "Flemish": 1
+  },
+  "Kiki Kogelnik": {
+   "Austrian": 1
+  },
+  "Kimon Loghi": {
+   "other": 1
+  },
+  "Koloman Moser": {
+   "Austrian": 1
+  },
+  "Konrad Klapheck": {
+   "German": 1
+  },
+  "Konrad Witz": {
+   "German": 1
+  },
+  "Kurt Moldovan": {
+   "Austrian": 1
+  },
+  "Kurt Regschek": {
+   "Austrian": 1
+  },
+  "Kálmán Kandó": {
+   "other": 1
+  },
+  "Kálmán Tichy": {
+   "Hungarian": 1
+  },
+  "Kálmán Tihanyi": {
+   "other": 1
+  },
+  "Károly Ferenczy": {
+   "Hungarian": 1
+  },
+  "Károly Kernstok": {
+   "Hungarian": 1
+  },
+  "Károly Lotz": {
+   "Hungarian": 1
+  },
+  "Károly Markó the Elder": {
+   "Hungarian": 1
+  },
+  "Károly Markó the Younger": {
+   "Hungarian": 1
+  },
+  "Károly Telepy": {
+   "Hungarian": 1
+  },
+  "Käthe Kollwitz": {
+   "German": 1
+  },
+  "L.S. Lowry": {
+   "English": 1
+  },
+  "Lajos Deák-Ébner": {
+   "Hungarian": 1
+  },
+  "Lajos Gulácsy": {
+   "Hungarian": 1
+  },
+  "Lajos Tihanyi": {
+   "Hungarian": 1
+  },
+  "Lajos Vajda": {
+   "Hungarian": 1
+  },
+  "Lambert Lombard": {
+   "Flemish": 1
+  },
+  "Lancelot Blondeel": {
+   "Flemish": 1
+  },
+  "Lavinia Fontana": {
+   "Italian": 1
+  },
+  "Lawrence Alma-Tadema": {
+   "Dutch": 0.4,
+   "English": 0.6
+  },
+  "Le Nain brothers": {
+   "French": 1
+  },
+  "Leonaert Bramer": {
+   "Dutch": 1
+  },
+  "Leonardo Alenza": {
+   "Spanish": 1
+  },
+  "Leonardo da Vinci": {
+   "Italian": 1
+  },
+  "Leopold Blauensteiner": {
+   "Austrian": 1
+  },
+  "Leopold Carl Müller": {
+   "Austrian": 1
+  },
+  "Leopold Kupelwieser": {
+   "Austrian": 1
+  },
+  "Leopold Stolba": {
+   "Austrian": 1
+  },
+  "Lieven van Coppenolle": {
+   "Flemish": 1
+  },
+  "Lluís Dalmau": {
+   "Spanish": 1
+  },
+  "Lodewijk de Vadder": {
+   "Flemish": 1
+  },
+  "Lorenzo Lotto": {
+   "Italian": 1
+  },
+  "Lorenzo Monaco": {
+   "Italian": 1
+  },
+  "Lorenzo di Credi": {
+   "Italian": 1
+  },
+  "Louis Le Nain": {
+   "French": 1
+  },
+  "Lovis Corinth": {
+   "German": 1
+  },
+  "Luca Giordano": {
+   "Italian": 1
+  },
+  "Luca Signorelli": {
+   "Italian": 1
+  },
+  "Luca della Robbia": {
+   "Italian": 1
+  },
+  "Lucas Cornelisz de Kock": {
+   "Netherlandish": 1
+  },
+  "Lucas Cranach the Elder": {
+   "German": 1
+  },
+  "Lucas Cranach the Younger": {
+   "German": 1
+  },
+  "Lucas Faydherbe": {
+   "Flemish": 1
+  },
+  "Lucas Gassel": {
+   "Flemish": 0.8,
+   "Netherlandish": 0.2
+  },
+  "Lucas Horenbout": {
+   "Flemish": 0.55,
+   "English": 0.35,
+   "Netherlandish": 0.1
+  },
+  "Lucas Moser": {
+   "German": 1
+  },
+  "Lucas van Gassel": {
+   "Flemish": 0.8,
+   "Netherlandish": 0.2
+  },
+  "Lucas van Leyden": {
+   "Dutch": 0.7,
+   "Netherlandish": 0.3
+  },
+  "Lucas van Uden": {
+   "Flemish": 1
+  },
+  "Lucas van Valckenborch": {
+   "Flemish": 1
+  },
+  "Ludolf Bakhuizen": {
+   "Dutch": 1
+  },
+  "Ludovico Carracci": {
+   "Italian": 1
+  },
+  "Ludwig Ferdinand Graf": {
+   "Austrian": 0.8,
+   "other": 0.2
+  },
+  "Ludwig Halauska": {
+   "Austrian": 1
+  },
+  "Ludwig Heinrich Jungnickel": {
+   "Austrian": 1
+  },
+  "Ludwig Michalek": {
+   "Austrian": 1
+  },
+  "Ludwig Richter": {
+   "German": 1
+  },
+  "Luis Dalmau": {
+   "Spanish": 1
+  },
+  "Luis Egidio Meléndez": {
+   "Spanish": 1
+  },
+  "Luis Meléndez": {
+   "Spanish": 1
+  },
+  "Luis Paret y Alcázar": {
+   "Spanish": 1
+  },
+  "Luis Tristán": {
+   "Spanish": 1
+  },
+  "Luis de Madrazo": {
+   "Spanish": 1
+  },
+  "Luis de Morales": {
+   "Spanish": 1
+  },
+  "Luke Fildes": {
+   "English": 1
+  },
+  "Lyonel Feininger": {
+   "German": 0.6,
+   "other": 0.4
+  },
+  "László Fényes": {
+   "Hungarian": 1
+  },
+  "László Hegedűs": {
+   "Hungarian": 1
+  },
+  "László Mednyánszky": {
+   "Hungarian": 1
+  },
+  "László Moholy-Nagy": {
+   "Hungarian": 1
+  },
+  "László Paál": {
+   "Hungarian": 1
+  },
+  "Léon Bonnat": {
+   "French": 1
+  },
+  "Maarten de Vos": {
+   "Flemish": 1
+  },
+  "Maarten van Heemskerck": {
+   "Dutch": 0.7,
+   "Netherlandish": 0.3
+  },
+  "Manolo Millares": {
+   "Spanish": 1
+  },
+  "Manuel Benedito": {
+   "Spanish": 1
+  },
+  "Manuel Rivera": {
+   "Spanish": 1
+  },
+  "Marc Chagall": {
+   "French": 0.55,
+   "other": 0.45
+  },
+  "Marcel Duchamp": {
+   "French": 1
+  },
+  "Marcel Vertés": {
+   "Hungarian": 0.5,
+   "French": 0.5
+  },
+  "Marco Palmezzano": {
+   "Italian": 1
+  },
+  "Marcus Stone": {
+   "English": 1
+  },
+  "Margit Anna": {
+   "Hungarian": 1
+  },
+  "Margit Gráber": {
+   "Hungarian": 1
+  },
+  "Maria Lassnig": {
+   "Austrian": 1
+  },
+  "Maria van Oosterwijck": {
+   "Dutch": 1
+  },
+  "Marianne Csáky": {
+   "Hungarian": 1
+  },
+  "Marianne von Werefkin": {
+   "German": 0.7,
+   "other": 0.3
+  },
+  "Mariano Fortuny": {
+   "Spanish": 1
+  },
+  "Mariano Salvador Maella": {
+   "Spanish": 1
+  },
+  "Marie Egner": {
+   "Austrian": 1
+  },
+  "Marie Spartali Stillman": {
+   "English": 1
+  },
+  "Marie-Louise von Motesiczky": {
+   "Austrian": 1
+  },
+  "Marinus van Reymerswale": {
+   "Netherlandish": 0.7,
+   "Dutch": 0.3
+  },
+  "Marià Fortuny": {
+   "Spanish": 1
+  },
+  "Mark Gertler": {
+   "English": 1
+  },
+  "Markus Lüpertz": {
+   "German": 1
+  },
+  "Markus Prachensky": {
+   "Austrian": 1
+  },
+  "Marten de Vos": {
+   "Flemish": 1
+  },
+  "Marten van Valckenborch": {
+   "Flemish": 1
+  },
+  "Martha Jungwirth": {
+   "Austrian": 1
+  },
+  "Martin Archer Shee": {
+   "English": 0.7,
+   "other": 0.3
+  },
+  "Martin Johann Schmidt": {
+   "Austrian": 1
+  },
+  "Martin Johann Schmidt (Kremser Schmidt)": {
+   "Austrian": 1
+  },
+  "Martin Schaffner": {
+   "German": 1
+  },
+  "Martin Schongauer": {
+   "German": 1
+  },
+  "Martino Altomonte": {
+   "Austrian": 0.5,
+   "Italian": 0.5
+  },
+  "Martín Rico": {
+   "Spanish": 1
+  },
+  "Martín Rico y Ortega": {
+   "Spanish": 1
+  },
+  "Maruja Mallo": {
+   "Spanish": 1
+  },
+  "Mary Cassatt": {
+   "other": 0.7,
+   "French": 0.3
+  },
+  "María Blanchard": {
+   "Spanish": 0.8,
+   "French": 0.2
+  },
+  "Masaccio": {
+   "Italian": 1
+  },
+  "Master of Flémalle": {
+   "Flemish": 0.5,
+   "Netherlandish": 0.5
+  },
+  "Master of the Life of the Virgin": {
+   "German": 1
+  },
+  "Mateo Cerezo": {
+   "Spanish": 1
+  },
+  "Mathieu Le Nain": {
+   "French": 1
+  },
+  "Matthias Grünewald": {
+   "German": 1
+  },
+  "Mattia Preti": {
+   "Italian": 1
+  },
+  "Matías de Arteaga": {
+   "Spanish": 1
+  },
+  "Maurice Denis": {
+   "French": 1
+  },
+  "Maurice Quentin de La Tour": {
+   "French": 1
+  },
+  "Maurice Utrillo": {
+   "French": 1
+  },
+  "Maurice de Vlaminck": {
+   "French": 1
+  },
+  "Max Beckmann": {
+   "German": 1
+  },
+  "Max Ernst": {
+   "German": 1
+  },
+  "Max Kurzweil": {
+   "Austrian": 1
+  },
+  "Max Liebermann": {
+   "German": 1
+  },
+  "Max Oppenheimer": {
+   "Austrian": 1
+  },
+  "Max Slevogt": {
+   "German": 1
+  },
+  "Max Weiler": {
+   "Austrian": 1
+  },
+  "Maximilian Lenz": {
+   "Austrian": 1
+  },
+  "Maximilien Luce": {
+   "French": 1
+  },
+  "Meindert Hobbema": {
+   "Dutch": 1
+  },
+  "Meindert Verheyden": {
+   "Dutch": 0.6,
+   "Flemish": 0.3,
+   "other": 0.1
+  },
+  "Melchior d'Hondecoeter": {
+   "Dutch": 1
+  },
+  "Melchior de Hondecoeter": {
+   "Dutch": 1
+  },
+  "Melozzo da Forlì": {
+   "Italian": 1
+  },
+  "Michael Pacher": {
+   "German": 0.6,
+   "Austrian": 0.4
+  },
+  "Michael Sweerts": {
+   "Flemish": 1
+  },
+  "Michael Wolgemut": {
+   "German": 1
+  },
+  "Michelangelo Buonarroti": {
+   "Italian": 1
+  },
+  "Michelangelo Merisi": {
+   "Italian": 1
+  },
+  "Michiel Coxcie": {
+   "Flemish": 1
+  },
+  "Michiel Coxie": {
+   "Flemish": 1
+  },
+  "Michiel Sweerts": {
+   "Flemish": 1
+  },
+  "Michiel van Musscher": {
+   "Dutch": 1
+  },
+  "Miguel Jacinto Meléndez": {
+   "Spanish": 1
+  },
+  "Mihály Munkácsy": {
+   "Hungarian": 1
+  },
+  "Mihály Zichy": {
+   "Hungarian": 1
+  },
+  "Miklós Barabás": {
+   "Hungarian": 1
+  },
+  "Miklós Rózsa": {
+   "other": 1
+  },
+  "Miklós Vadász": {
+   "Hungarian": 1
+  },
+  "Modesto Urgell": {
+   "Spanish": 1
+  },
+  "Moretto da Brescia": {
+   "Italian": 1
+  },
+  "Moritz von Schwind": {
+   "Austrian": 0.5,
+   "German": 0.5
+  },
+  "Myles Birket Foster": {
+   "English": 1
+  },
+  "Narcisse Diaz de la Peña": {
+   "French": 1
+  },
+  "Narcisse Virgile Diaz de la Peña": {
+   "French": 1
+  },
+  "Narcisse Virgilio Diaz": {
+   "French": 1
+  },
+  "Nathaniel Hone": {
+   "English": 1
+  },
+  "Neo Rauch": {
+   "German": 1
+  },
+  "Neri di Bicci": {
+   "Italian": 1
+  },
+  "Nicasius Bernaerts": {
+   "Flemish": 1
+  },
+  "Nicholas Hilliard": {
+   "English": 1
+  },
+  "Nicolaas van der Horst": {
+   "Flemish": 1
+  },
+  "Nicolaes Berchem": {
+   "Dutch": 1
+  },
+  "Nicolaes Eliaszoon Pickenoy": {
+   "Dutch": 1
+  },
+  "Nicolaes Maes": {
+   "Dutch": 1
+  },
+  "Nicolaes Pietersz Berchem": {
+   "Dutch": 1
+  },
+  "Nicolas Lancret": {
+   "French": 1
+  },
+  "Nicolas Poussin": {
+   "French": 1
+  },
+  "Nicolas de Largillière": {
+   "French": 1
+  },
+  "Nicolas de Staël": {
+   "French": 1
+  },
+  "Nicolau Raurich": {
+   "Spanish": 1
+  },
+  "Nicolás Borrás": {
+   "Spanish": 1
+  },
+  "Nikolaus Manuel": {
+   "German": 0.5,
+   "Austrian": 0.1,
+   "other": 0.4
+  },
+  "Norbert Berkes": {
+   "Hungarian": 1
+  },
+  "Norbert van Bloemen": {
+   "Dutch": 1
+  },
+  "Noémi Ferenczy": {
+   "Hungarian": 1
+  },
+  "Odette Pauvert": {
+   "French": 1
+  },
+  "Odilon Redon": {
+   "French": 1
+  },
+  "Olga Wisinger-Florian": {
+   "Austrian": 1
+  },
+  "Orazio Borgianni": {
+   "Italian": 1
+  },
+  "Orazio Gentileschi": {
+   "Italian": 1
+  },
+  "Osias Beert": {
+   "Flemish": 1
+  },
+  "Oskar Kokoschka": {
+   "Austrian": 1
+  },
+  "Oskar Laske": {
+   "Austrian": 1
+  },
+  "Oskar Schlemmer": {
+   "German": 1
+  },
+  "Oszkár Glatz": {
+   "Hungarian": 1
+  },
+  "Othon Friesz": {
+   "French": 1
+  },
+  "Otto Dix": {
+   "German": 1
+  },
+  "Otto Marseus van Schrieck": {
+   "Dutch": 1
+  },
+  "Otto Mueller": {
+   "German": 1
+  },
+  "Otto van Veen": {
+   "Flemish": 1
+  },
+  "Ouwater Master (Geertgen tot Sint Jans)": {
+   "Netherlandish": 1
+  },
+  "Pablo Picasso": {
+   "Spanish": 1
+  },
+  "Palma Vecchio": {
+   "Italian": 1
+  },
+  "Palma il Giovane": {
+   "Italian": 1
+  },
+  "Palma il Vecchio": {
+   "Italian": 1
+  },
+  "Paolo Uccello": {
+   "Italian": 1
+  },
+  "Paolo Veronese": {
+   "Italian": 1
+  },
+  "Paris Bordone": {
+   "Italian": 1
+  },
+  "Parmigianino": {
+   "Italian": 1
+  },
+  "Paul Bril": {
+   "Flemish": 1
+  },
+  "Paul Cézanne": {
+   "French": 1
+  },
+  "Paul Delaroche": {
+   "French": 1
+  },
+  "Paul Gauguin": {
+   "French": 1
+  },
+  "Paul Klee": {
+   "German": 0.4,
+   "Swiss": 0.6,
+   "other": 0
+  },
+  "Paul Nash": {
+   "English": 1
+  },
+  "Paul Sandby": {
+   "English": 1
+  },
+  "Paul Signac": {
+   "French": 1
+  },
+  "Paul Sérusier": {
+   "French": 1
+  },
+  "Paul Troger": {
+   "Austrian": 1
+  },
+  "Paul de Vos": {
+   "Flemish": 1
+  },
+  "Paula Modersohn-Becker": {
+   "German": 1
+  },
+  "Paulus Potter": {
+   "Dutch": 1
+  },
+  "Pedro Berruguete": {
+   "Spanish": 1
+  },
+  "Pedro Fernández de Murcia": {
+   "Spanish": 1
+  },
+  "Pedro Orrente": {
+   "Spanish": 1
+  },
+  "Pedro de Moya": {
+   "Spanish": 1
+  },
+  "Peeter Neeffs the Younger": {
+   "Flemish": 1
+  },
+  "Peeter van Lint": {
+   "Flemish": 1
+  },
+  "Perugino": {
+   "Italian": 1
+  },
+  "Peter De Wint": {
+   "English": 1
+  },
+  "Peter Fendi": {
+   "Austrian": 1
+  },
+  "Peter Lely": {
+   "Dutch": 0.3,
+   "English": 0.7
+  },
+  "Peter Paul Rubens": {
+   "Flemish": 1
+  },
+  "Peter Snayers": {
+   "Flemish": 1
+  },
+  "Peter van Lint": {
+   "Flemish": 1
+  },
+  "Peter von Cornelius": {
+   "German": 1
+  },
+  "Petrus Christus": {
+   "Netherlandish": 1
+  },
+  "Philip Wilson Steer": {
+   "English": 1
+  },
+  "Philip de László": {
+   "Hungarian": 0.6,
+   "English": 0.4
+  },
+  "Philipp Otto Runge": {
+   "German": 1
+  },
+  "Philippe de Champaigne": {
+   "French": 0.8,
+   "Flemish": 0.2
+  },
+  "Philips Koninck": {
+   "Dutch": 1
+  },
+  "Philips Wouwerman": {
+   "Dutch": 1
+  },
+  "Pier Francesco Mola": {
+   "Italian": 1
+  },
+  "Piero della Francesca": {
+   "Italian": 1
+  },
+  "Piero di Cosimo": {
+   "Italian": 1
+  },
+  "Pierre Bonnard": {
+   "French": 1
+  },
+  "Pierre Puvis de Chavannes": {
+   "French": 1
+  },
+  "Pierre-Auguste Renoir": {
+   "French": 1
+  },
+  "Pierre-Paul Prud'hon": {
+   "French": 1
+  },
+  "Pieter Aertsen": {
+   "Dutch": 1
+  },
+  "Pieter Boel": {
+   "Flemish": 1
+  },
+  "Pieter Bruegel III": {
+   "Flemish": 1
+  },
+  "Pieter Bruegel the Elder": {
+   "Flemish": 1
+  },
+  "Pieter Bruegel the Younger": {
+   "Flemish": 1
+  },
+  "Pieter Brueghel the Younger": {
+   "Flemish": 1
+  },
+  "Pieter Claesz": {
+   "Dutch": 1
+  },
+  "Pieter Codde": {
+   "Dutch": 1
+  },
+  "Pieter Coecke van Aelst": {
+   "Flemish": 1
+  },
+  "Pieter Coecke van Aelst II": {
+   "Flemish": 1
+  },
+  "Pieter Lastman": {
+   "Dutch": 1
+  },
+  "Pieter Neeffs the Elder": {
+   "Flemish": 1
+  },
+  "Pieter Neeffs the Younger": {
+   "Flemish": 1
+  },
+  "Pieter Neefs the Elder": {
+   "Flemish": 1
+  },
+  "Pieter Pourbus": {
+   "Flemish": 1
+  },
+  "Pieter Saenredam": {
+   "Dutch": 1
+  },
+  "Pieter Snayers": {
+   "Flemish": 1
+  },
+  "Pieter de Bloot": {
+   "Dutch": 1
+  },
+  "Pieter de Hooch": {
+   "Dutch": 1
+  },
+  "Pieter de Molijn": {
+   "Dutch": 1
+  },
+  "Pieter van Avont": {
+   "Flemish": 1
+  },
+  "Pieter van Mol": {
+   "Flemish": 1
+  },
+  "Pieter van Roestraten": {
+   "Dutch": 1
+  },
+  "Pietro Longhi": {
+   "Italian": 1
+  },
+  "Pietro Lorenzetti": {
+   "Italian": 1
+  },
+  "Pietro da Cortona": {
+   "Italian": 1
+  },
+  "Pinturicchio": {
+   "Italian": 1
+  },
+  "Pisanello": {
+   "Italian": 1
+  },
+  "Polidoro da Caravaggio": {
+   "Italian": 1
+  },
+  "Pompeo Batoni": {
+   "Italian": 1
+  },
+  "Puvis de Chavannes": {
+   "French": 1
+  },
+  "Pál Böhm": {
+   "Hungarian": 1
+  },
+  "Pál Szinyei Merse": {
+   "Hungarian": 1
+  },
+  "Quentin Matsys": {
+   "Flemish": 1
+  },
+  "Quiringh van Brekelenkam": {
+   "Dutch": 1
+  },
+  "Rachel Ruysch": {
+   "Dutch": 1
+  },
+  "Rafael Zabaleta": {
+   "Spanish": 1
+  },
+  "Raimundo Madrazo Garreta": {
+   "Spanish": 1
+  },
+  "Raimundo de Madrazo": {
+   "Spanish": 1
+  },
+  "Raimundo de Madrazo y Garreta": {
+   "Spanish": 1
+  },
+  "Rainer Fetting": {
+   "German": 1
+  },
+  "Ramon Casas": {
+   "Spanish": 1
+  },
+  "Ramon Pichot": {
+   "Spanish": 1
+  },
+  "Ramón Bayeu": {
+   "Spanish": 1
+  },
+  "Ramón Bayéu y Subías": {
+   "Spanish": 1
+  },
+  "Randolph Caldecott": {
+   "English": 1
+  },
+  "Raoul Dufy": {
+   "French": 1
+  },
+  "Raphael": {
+   "Italian": 1
+  },
+  "Reinier Nooms": {
+   "Dutch": 1
+  },
+  "Rembrandt van Rijn": {
+   "Dutch": 1
+  },
+  "Remedios Varo": {
+   "Spanish": 0.9,
+   "other": 0.1
+  },
+  "Rezső Berény": {
+   "Hungarian": 1
+  },
+  "Ricardo Balaca": {
+   "Spanish": 1
+  },
+  "Ricardo Canals": {
+   "Spanish": 1
+  },
+  "Richard Gerstl": {
+   "Austrian": 1
+  },
+  "Richard Parkes Bonington": {
+   "English": 0.7,
+   "French": 0.3
+  },
+  "Richard Redgrave": {
+   "English": 1
+  },
+  "Richard Wilson": {
+   "English": 1
+  },
+  "Robert Campin": {
+   "Flemish": 0.7,
+   "Netherlandish": 0.3
+  },
+  "Robert Delaunay": {
+   "French": 1
+  },
+  "Robert Fuchs": {
+   "Austrian": 1
+  },
+  "Robert Russ": {
+   "Austrian": 1
+  },
+  "Robin Christian Andersen": {
+   "Austrian": 1
+  },
+  "Roelant Savery": {
+   "Flemish": 0.5,
+   "Dutch": 0.5
+  },
+  "Roelof van Vries": {
+   "Dutch": 1
+  },
+  "Rogelio de Egusquiza": {
+   "Spanish": 1
+  },
+  "Roger Fry": {
+   "English": 1
+  },
+  "Rogier van der Weyden": {
+   "Flemish": 0.6,
+   "Netherlandish": 0.4
+  },
+  "Rosa Bonheur": {
+   "French": 1
+  },
+  "Rosalba Carriera": {
+   "Italian": 1
+  },
+  "Rosso Fiorentino": {
+   "Italian": 1
+  },
+  "Rudolf Bacher": {
+   "Austrian": 1
+  },
+  "Rudolf Hausner": {
+   "Austrian": 1
+  },
+  "Rudolf Kalvach": {
+   "Austrian": 1
+  },
+  "Rudolf Ribarz": {
+   "Austrian": 1
+  },
+  "Rudolf Schlichter": {
+   "German": 1
+  },
+  "Rudolf Wacker": {
+   "Austrian": 1
+  },
+  "Rudolf von Alt": {
+   "Austrian": 1
+  },
+  "Rudolf von Ottenfeld": {
+   "Austrian": 1
+  },
+  "Rutilio Manetti": {
+   "Italian": 1
+  },
+  "Róbert Berény": {
+   "Hungarian": 1
+  },
+  "Salomon Koninck": {
+   "Dutch": 1
+  },
+  "Salomon van Ruysdael": {
+   "Dutch": 1
+  },
+  "Salvador Dalí": {
+   "Spanish": 1
+  },
+  "Salvator Rosa": {
+   "Italian": 1
+  },
+  "Samuel Cooper": {
+   "English": 1
+  },
+  "Samuel Palmer": {
+   "English": 1
+  },
+  "Samuel Prout": {
+   "English": 1
+  },
+  "Samuel Scott": {
+   "English": 1
+  },
+  "Samuel van Hoogstraten": {
+   "Dutch": 1
+  },
+  "Sandro Botticelli": {
+   "Italian": 1
+  },
+  "Santiago Rusiñol": {
+   "Spanish": 1
+  },
+  "Sassetta": {
+   "Italian": 1
+  },
+  "Sebastiaen Vrancx": {
+   "Flemish": 1
+  },
+  "Sebastian Vrancx": {
+   "Flemish": 1
+  },
+  "Sebastiano Ricci": {
+   "Italian": 1
+  },
+  "Sebastiano del Piombo": {
+   "Italian": 1
+  },
+  "Sebastián de Llanos y Valdés": {
+   "Spanish": 1
+  },
+  "Sergius Pauser": {
+   "Austrian": 1
+  },
+  "Sigmar Polke": {
+   "German": 1
+  },
+  "Simeon Solomon": {
+   "English": 1
+  },
+  "Simon Bening": {
+   "Flemish": 1
+  },
+  "Simon Hantaï": {
+   "other": 1
+  },
+  "Simon Hollósy": {
+   "Hungarian": 1
+  },
+  "Simon Luttichuys": {
+   "Dutch": 1
+  },
+  "Simon Marmion": {
+   "French": 1
+  },
+  "Simon Vouet": {
+   "French": 1
+  },
+  "Simon de Vlieger": {
+   "Dutch": 1
+  },
+  "Simon de Vos": {
+   "Flemish": 1
+  },
+  "Simone Martini": {
+   "Italian": 1
+  },
+  "Sofonisba Anguissola": {
+   "Italian": 1
+  },
+  "Sonia Delaunay": {
+   "French": 0.7,
+   "other": 0.3
+  },
+  "Sophie Anderson": {
+   "English": 1
+  },
+  "Sorolla y Bastida": {
+   "Spanish": 1
+  },
+  "Spinello Aretino": {
+   "Italian": 1
+  },
+  "Stanley Spencer": {
+   "English": 1
+  },
+  "Stefan Lochner": {
+   "German": 1
+  },
+  "Suzanne Valadon": {
+   "French": 1
+  },
+  "Sánchez Coello": {
+   "Spanish": 0.95,
+   "other": 0.05
+  },
+  "Sándor Bihari": {
+   "Hungarian": 1
+  },
+  "Sándor Bortnyik": {
+   "Hungarian": 1
+  },
+  "Sándor Liezen-Mayer": {
+   "Hungarian": 0.6,
+   "German": 0.4
+  },
+  "Sándor Nagy": {
+   "Hungarian": 1
+  },
+  "Sándor Nagy Balogh": {
+   "Hungarian": 1
+  },
+  "Sándor Vaszary": {
+   "Hungarian": 1
+  },
+  "Sándor Wagner": {
+   "Hungarian": 0.7,
+   "German": 0.3
+  },
+  "Sándor Ziffer": {
+   "Hungarian": 1
+  },
+  "Sébastien Bourdon": {
+   "French": 1
+  },
+  "Taddeo Gaddi": {
+   "Italian": 1
+  },
+  "Taddeo Zuccari": {
+   "Italian": 1
+  },
+  "Theodoor Rombouts": {
+   "Flemish": 1
+  },
+  "Theodoor van Thulden": {
+   "Flemish": 1
+  },
+  "Theodor von Hörmann": {
+   "Austrian": 1
+  },
+  "Thomas Couture": {
+   "French": 1
+  },
+  "Thomas Creswick": {
+   "English": 1
+  },
+  "Thomas Ender": {
+   "Austrian": 1
+  },
+  "Thomas Faed": {
+   "English": 0.8,
+   "other": 0.2
+  },
+  "Thomas Gainsborough": {
+   "English": 1
+  },
+  "Thomas Girtin": {
+   "English": 1
+  },
+  "Thomas Lawrence": {
+   "English": 1
+  },
+  "Thomas Phillips": {
+   "English": 1
+  },
+  "Thomas Rowlandson": {
+   "English": 1
+  },
+  "Thomas Seddon": {
+   "English": 1
+  },
+  "Thomas Willeboirts Bosschaert": {
+   "Flemish": 1
+  },
+  "Thomas Woolner": {
+   "English": 1
+  },
+  "Thomas de Keyser": {
+   "Dutch": 1
+  },
+  "Théodore Chassériau": {
+   "French": 1
+  },
+  "Théodore Géricault": {
+   "French": 1
+  },
+  "Théodore Rousseau": {
+   "French": 1
+  },
+  "Tibor Boromisza": {
+   "Hungarian": 1
+  },
+  "Tibor Csernus": {
+   "Hungarian": 1
+  },
+  "Tilman Riemenschneider": {
+   "German": 1
+  },
+  "Timoteo Viti": {
+   "Italian": 1
+  },
+  "Tina Blau": {
+   "Austrian": 1
+  },
+  "Tintoretto": {
+   "Italian": 1
+  },
+  "Titian": {
+   "Italian": 1
+  },
+  "Tivadar Csontváry Kosztka": {
+   "Hungarian": 1
+  },
+  "Tivadar Kosztka Csontváry": {
+   "Hungarian": 1
+  },
+  "Tivadar Zemplényi": {
+   "Hungarian": 1
+  },
+  "Tobias Stimmer": {
+   "German": 1
+  },
+  "Tobias Verhaecht": {
+   "Flemish": 1
+  },
+  "Umberto Boccioni": {
+   "Italian": 1
+  },
+  "Valeriano Domínguez Bécquer": {
+   "Spanish": 1
+  },
+  "Valéria Dénes": {
+   "Hungarian": 1
+  },
+  "Valéria Petrovits": {
+   "Hungarian": 0.7,
+   "other": 0.3
+  },
+  "Vanessa Bell": {
+   "English": 1
+  },
+  "Vasco Fernández": {
+   "other": 1
+  },
+  "Veit Stoss": {
+   "German": 1
+  },
+  "Vicente Carducho": {
+   "Spanish": 1
+  },
+  "Vicente Juan Macip": {
+   "Spanish": 1
+  },
+  "Vicente López": {
+   "Spanish": 1
+  },
+  "Vicente López Portaña": {
+   "Spanish": 1
+  },
+  "Vicente López y Portaña": {
+   "Spanish": 1
+  },
+  "Vicente Masip": {
+   "Spanish": 1
+  },
+  "Victor Vasarely": {
+   "French": 0.6,
+   "Hungarian": 0.4
+  },
+  "Victor Wolfvoet": {
+   "Flemish": 1
+  },
+  "Victor Wolfvoet II": {
+   "Flemish": 1
+  },
+  "Viktor Madarász": {
+   "Hungarian": 1
+  },
+  "Vilma Parlaghy": {
+   "Hungarian": 1
+  },
+  "Vilmos Aba-Novák": {
+   "Hungarian": 1
+  },
+  "Vilmos Csaba": {
+   "Hungarian": 0.8,
+   "other": 0.2
+  },
+  "Vilmos Fémes Beck": {
+   "Hungarian": 1
+  },
+  "Vilmos Fényes": {
+   "Hungarian": 1
+  },
+  "Vilmos Perlmutter": {
+   "Hungarian": 0.7,
+   "other": 0.3
+  },
+  "Vilmos Perlrott Csaba": {
+   "Hungarian": 1
+  },
+  "Vilmos Ábrahám": {
+   "Hungarian": 0.7,
+   "other": 0.3
+  },
+  "Vincent van Gogh": {
+   "Dutch": 1
+  },
+  "Vincenzo Catena": {
+   "Italian": 1
+  },
+  "Vincenzo Foppa": {
+   "Italian": 1
+  },
+  "Vittore Carpaccio": {
+   "Italian": 1
+  },
+  "Vrancke van der Stockt": {
+   "Flemish": 0.7,
+   "Netherlandish": 0.3
+  },
+  "Walter Crane": {
+   "English": 1
+  },
+  "Walter Deverell": {
+   "English": 1
+  },
+  "Walter Greaves": {
+   "English": 1
+  },
+  "Walter Sickert": {
+   "English": 1
+  },
+  "Wassily Kandinsky": {
+   "German": 0.6,
+   "other": 0.4
+  },
+  "Werner Tübke": {
+   "German": 1
+  },
+  "Wilhelm Bernatzik": {
+   "Austrian": 1
+  },
+  "Wilhelm Leibl": {
+   "German": 1
+  },
+  "Wilhelm List": {
+   "Austrian": 1
+  },
+  "Wilhelm Thöny": {
+   "Austrian": 1
+  },
+  "Wilhelm Trübner": {
+   "German": 1
+  },
+  "Wilhelm von Kaulbach": {
+   "German": 1
+  },
+  "Wilhelm von Kobell": {
+   "German": 1
+  },
+  "Wilhelm von Schadow": {
+   "German": 1
+  },
+  "Willem Buytewech": {
+   "Dutch": 1
+  },
+  "Willem Claesz Heda": {
+   "Dutch": 1
+  },
+  "Willem Claeszoon Heda": {
+   "Dutch": 1
+  },
+  "Willem Drost": {
+   "Dutch": 1
+  },
+  "Willem Duyster": {
+   "Dutch": 1
+  },
+  "Willem Kalf": {
+   "Dutch": 1
+  },
+  "Willem Key": {
+   "Flemish": 1
+  },
+  "Willem van Aelst": {
+   "Dutch": 1
+  },
+  "Willem van Herp": {
+   "Flemish": 1
+  },
+  "Willem van Mieris": {
+   "Dutch": 1
+  },
+  "Willem van de Velde the Elder": {
+   "Dutch": 1
+  },
+  "Willem van de Velde the Younger": {
+   "Dutch": 1
+  },
+  "Willi Baumeister": {
+   "German": 1
+  },
+  "William Beechey": {
+   "English": 1
+  },
+  "William Blake": {
+   "English": 1
+  },
+  "William Callow": {
+   "English": 1
+  },
+  "William Clarkson Stanfield": {
+   "English": 1
+  },
+  "William Dobson": {
+   "English": 1
+  },
+  "William Dyce": {
+   "English": 1
+  },
+  "William Etty": {
+   "English": 1
+  },
+  "William Frederick Yeames": {
+   "English": 1
+  },
+  "William Hilton": {
+   "English": 1
+  },
+  "William Hogarth": {
+   "English": 1
+  },
+  "William Holman Hunt": {
+   "English": 1
+  },
+  "William Mulready": {
+   "English": 1
+  },
+  "William Nicholson": {
+   "English": 1
+  },
+  "William Orpen": {
+   "English": 0.8,
+   "other": 0.2
+  },
+  "William Powell Frith": {
+   "English": 1
+  },
+  "William Rothenstein": {
+   "English": 1
+  },
+  "William Turner": {
+   "English": 1
+  },
+  "William-Adolphe Bouguereau": {
+   "French": 1
+  },
+  "Wilson Steer": {
+   "English": 1
+  },
+  "Winifred Nicholson": {
+   "English": 1
+  },
+  "Wolf Huber": {
+   "German": 0.8,
+   "Austrian": 0.2
+  },
+  "Wolfgang Hollegha": {
+   "Austrian": 1
+  },
+  "Wolfgang Hutter": {
+   "Austrian": 1
+  },
+  "Wolfgang Mattheuer": {
+   "German": 1
+  },
+  "Wolfgang Paalen": {
+   "Austrian": 0.5,
+   "other": 0.5
+  },
+  "Wyndham Lewis": {
+   "English": 1
+  },
+  "Yves Klein": {
+   "French": 1
+  },
+  "Yves Tanguy": {
+   "French": 1
+  },
+  "Yáñez de la Almedina": {
+   "Spanish": 1
+  },
+  "Zacarías González Velázquez": {
+   "Spanish": 1
+  },
+  "Zoltán Fényes": {
+   "Hungarian": 1
+  },
+  "Zsigmond Kisfaludi Strobl": {
+   "Hungarian": 1
+  },
+  "Zsigmond Kolos-Vary": {
+   "Hungarian": 1
+  },
+  "Ágost Canzi": {
+   "Hungarian": 0.6,
+   "Italian": 0.4
+  },
+  "Álvaro Delgado": {
+   "Spanish": 1
+  },
+  "Ángeles Santos": {
+   "Spanish": 1
+  },
+  "Édouard Detaille": {
+   "French": 1
+  },
+  "Édouard Manet": {
+   "French": 1
+  },
+  "Édouard Vuillard": {
+   "French": 1
+  },
+  "Élisabeth Louise Vigée Le Brun": {
+   "French": 1
+  },
+  "Élisabeth Vigée Le Brun": {
+   "French": 1
+  },
+  "Émile Bernard": {
+   "French": 1
+  },
+  "Óscar Domínguez": {
+   "Spanish": 1
+  },
+  "Ödön Martyn": {
+   "Hungarian": 1
+  },
+  "Ödön Márffy": {
+   "Hungarian": 1
+  },
+  "Ödön Tull": {
+   "Hungarian": 1
+  }
+ }
+}

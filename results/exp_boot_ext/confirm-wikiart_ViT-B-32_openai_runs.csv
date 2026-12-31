@@ -1,0 +1,16 @@
+setting,backbone,seed,method,bacc
+confirm-wikiart,CLIP,42,Ours,0.6294142445146356
+confirm-wikiart,CLIP,42,CGPR,0.5038817235895223
+confirm-wikiart,CLIP,42,CuPL+ZLaP,0.5321487618015766
+confirm-wikiart,CLIP,43,Ours,0.6217672917583807
+confirm-wikiart,CLIP,43,CGPR,0.49753302564904367
+confirm-wikiart,CLIP,43,CuPL+ZLaP,0.5302529672476736
+confirm-wikiart,CLIP,44,Ours,0.621548277437595
+confirm-wikiart,CLIP,44,CGPR,0.4895544940217945
+confirm-wikiart,CLIP,44,CuPL+ZLaP,0.5302460603723688
+confirm-wikiart,CLIP,45,Ours,0.6217534203635483
+confirm-wikiart,CLIP,45,CGPR,0.48956691083231896
+confirm-wikiart,CLIP,45,CuPL+ZLaP,0.5244325150215682
+confirm-wikiart,CLIP,46,Ours,0.6235220761006038
+confirm-wikiart,CLIP,46,CGPR,0.49838003616829857
+confirm-wikiart,CLIP,46,CuPL+ZLaP,0.5266465363402498

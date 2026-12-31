@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "What does a painting from 1751 to 1800 look like?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A late Rococo painting with soft pastel colors, delicate curves, and playful aristocratic garden or courtship scenes.\nA Neoclassical work featuring balanced composition, sober tones, and figures drawn from Roman or Greek historical subjects.\nA formal portrait with powdered wigs, silk fabrics, and a dark neutral background typical of the era.\nA grand history painting depicting mythological or biblical drama with theatrical lighting and heroic poses.\nA pastoral landscape showing idealized countryside, shepherds, and gentle golden-hour light.\nA genre scene capturing everyday domestic life rendered with fine detail and warm, muted color harmony.\nA still life arrangement of fruit, flowers, or hunting trophies painted with meticulous realism and rich texture.\nA society portrait showing elaborate lace, jewelry, and refined facial expression against a plain backdrop.\nAn academic-style painting with smooth brushwork, precise anatomy, and carefully staged classical drapery.\nA sentimental scene emphasizing moral virtue, tender family moments, or moments of quiet emotional reflection.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 375,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0095622,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

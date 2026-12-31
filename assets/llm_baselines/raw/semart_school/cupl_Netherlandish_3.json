@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a Netherlandish school painting\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A hazy, richly varnished panel shows a merchant family posed stiffly in a wood-paneled interior lit by a single leaded window.\nThe painting depicts a crowded winter village scene with skaters on a frozen canal beneath a pale, low sky.\nIt portrays a solemn Madonna and Child rendered with jewel-like precision and gold leaf detailing around the halos.\nA crumbling still life of oysters, lemon peel, and a silver goblet glints under dramatic chiaroscuro lighting.\nThe canvas captures a bustling market square filled with tiny, meticulously rendered figures haggling over goods.\nA triptych altarpiece unfolds religious scenes with elongated saints against a gilded, otherworldly background.\nThe image shows a woman reading a letter by a window, her blue dress luminous against muted domestic browns.\nA moralizing tavern scene depicts peasants drinking and gambling, rendered with satirical, almost caricatured detail.\nThe panel presents a serene landscape with a distant church spire, grazing cattle, and dramatic cloud formations.\nA vanitas composition arranges a skull, hourglass, and wilting flowers to remind viewers of life's brevity.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 430,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.0101202,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 31,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

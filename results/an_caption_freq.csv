@@ -1,0 +1,36 @@
+dataset,style,style_captions,style_captions_art,n_listed_painters,painters_mentioned,painter_mentions_sum,painter_mentions_art
+wikiart,Abstract Expressionism,48,35,232,122,512,82
+wikiart,Art Nouveau Modern,923,20,260,132,993,100
+wikiart,Baroque,843,22,223,115,405,81
+wikiart,Cubism,96,20,253,139,1247,146
+wikiart,Expressionism,93,53,287,147,1411,202
+wikiart,Impressionism,275,156,253,147,1522,269
+wikiart,Italian Renaissance,32,6,214,80,474,54
+wikiart,Minimalism,2373,111,222,126,654,74
+wikiart,Northern Renaissance,3,0,220,58,219,33
+wikiart,Pointillism,21,4,274,129,954,157
+wikiart,Pop Art,795,86,257,116,1067,93
+wikiart,Post Impressionism,13,6,279,159,1321,208
+wikiart,Realism,209,55,256,166,1332,237
+wikiart,Rococo,220,2,227,75,228,24
+wikiart,Symbolism,188,14,232,121,888,95
+mp100k,Abstract Expressionism,48,35,224,119,547,79
+mp100k,Art Informel,1,0,230,100,303,14
+mp100k,Art Nouveau (Modern),923,20,248,113,911,81
+mp100k,Baroque,843,22,218,114,400,73
+mp100k,Cubism,96,20,242,135,1346,151
+mp100k,Early Renaissance,5,2,238,80,267,43
+mp100k,Expressionism,93,53,270,103,996,163
+mp100k,High Renaissance,7,3,208,52,336,31
+mp100k,Impressionism,275,156,236,141,1229,218
+mp100k,Mannerism (Late Renaissance),11,2,242,60,194,22
+mp100k,Naïve Art (Primitivism),22,11,299,59,522,52
+mp100k,Neoclassicism,149,5,256,82,261,35
+mp100k,Northern Renaissance,3,0,202,60,224,37
+mp100k,Post-Impressionism,13,6,289,155,1351,206
+mp100k,Realism,209,55,246,156,874,149
+mp100k,Rococo,220,2,227,80,247,33
+mp100k,Romanticism,43,4,248,141,892,128
+mp100k,Surrealism,170,55,260,122,1387,125
+mp100k,Symbolism,188,14,265,124,897,91
+mp100k,Ukiyo-e,61,1,208,61,226,45

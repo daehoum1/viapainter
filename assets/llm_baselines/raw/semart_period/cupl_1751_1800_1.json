@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a painting from 1751 to 1800?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for craquelure patterns and pigment types consistent with mid-18th-century oil painting techniques.\n\nExamine the canvas weave and stretcher construction typical of that era's materials.\n\nCheck for rococo stylistic elements like pastel colors, ornate curves, and playful subject matter.\n\nAnalyze brushstroke technique against known masters active during that fifty-year period.\n\nLook for a signature or monogram matching artists documented as working between 1751 and 1800.\n\nExamine costume, hairstyles, and fashion depicted, which changed distinctly during those decades.\n\nConsult provenance records, auction history, or gallery documentation tracing the artwork's ownership.\n\nUse X-ray or infrared imaging to reveal underdrawings consistent with period-specific preparatory methods.\n\nCompare varnish composition and aging characteristics typical of late 18th-century finishing techniques.\n\nSend the piece for radiocarbon or dendrochronological dating if it's on a wood panel support.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 319,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0090022,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "_meta": {
+  "model": "claude-sonnet-5",
+  "system_prompt": "Complete the text the user provides. Output only the continuation, nothing else.",
+  "category_strings": {
+   "1301-1350": "painting from 1301 to 1350",
+   "1351-1400": "painting from 1351 to 1400",
+   "1401-1450": "painting from 1401 to 1450",
+   "1451-1500": "painting from 1451 to 1500",
+   "1501-1550": "painting from 1501 to 1550",
+   "1551-1600": "painting from 1551 to 1600",
+   "1601-1650": "painting from 1601 to 1650",
+   "1651-1700": "painting from 1651 to 1700",
+   "1701-1750": "painting from 1701 to 1750",
+   "1751-1800": "painting from 1751 to 1800",
+   "1801-1850": "painting from 1801 to 1850",
+   "1851-1900": "painting from 1851 to 1900"
+  },
+  "cupl_wrapper": "{q}\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering."
+ },
+ "1301-1350": [
+  "rich, gold leaf backgrounds",
+  "flat, non-realistic perspective",
+  "religious subject matter, such as saints or biblical scenes",
+  "elongated figures with somber expressions",
+  "tempera on wood panel",
+  "muted color palette with red, blue, and gold accents",
+  "halos around holy figures",
+  "symmetrical, hierarchical composition",
+  "Gothic-style architectural or decorative elements",
+  "egg tempera texture with fine linear detailing"
+ ],
+ "1351-1400": [
+  "religious or mythological subject matter",
+  "egg tempera or early oil on wood panel",
+  "gold leaf background or halos",
+  "flat, stylized figures with limited perspective",
+  "elongated proportions and somber expressions",
+  "rich blue, red, and gold pigments",
+  "linear, decorative drapery folds",
+  "ornate gothic frame"
+ ],
+ "1401-1450": [
+  "egg tempera or oil-based paint on wood panel",
+  "gold leaf background or halo details",
+  "religious subject matter, such as Madonna and Child or saints",
+  "flat, stylized figures with limited perspective",
+  "elongated proportions and stiff poses",
+  "muted or richly saturated jewel-toned colors",
+  "ornate, gilded, or carved frame",
+  "aged, cracked, or darkened varnish",
+  "symbolic objects or iconography tied to religious narratives",
+  "gold-decorated halos or religious clothing details"
+ ],
+ "1451-1500": [
+  "religious or mythological themes",
+  "egg tempera or early oil paint on wood panel",
+  "gold leaf background or halo details",
+  "flat, two-dimensional figures with limited perspective",
+  "muted earth tones with reds, blues, and gold",
+  "elongated proportions and stylized facial features",
+  "ornate frames",
+  "linear or minimal architectural backgrounds",
+  "symbolic objects (books, flowers, animals) with religious meaning"
+ ],
+ "1501-1550": [
+  "oil painting on wood panel or canvas",
+  "religious, mythological, or portrait subject matter",
+  "rich, warm color palette with deep reds, golds, and browns",
+  "realistic human figures with detailed facial features",
+  "use of linear perspective and modeled, three-dimensional forms",
+  "soft sfumato shading or subtle tonal gradations",
+  "ornate clothing, drapery, or armor with fine detail",
+  "gold leaf or gilded elements, especially in religious works",
+  "symmetrical or balanced composition",
+  "aged, cracked varnish or darkened surface",
+  "ornate wooden frame"
+ ],
+ "1551-1600": [
+  "oil on canvas or wood panel",
+  "dark, muted background tones",
+  "rich, deep colors with subtle gradations",
+  "religious, mythological, or portrait subject matter",
+  "soft chiaroscuro (light and shadow) modeling",
+  "ornate gilded frame",
+  "visible cracking or craquelure from age",
+  "elaborate clothing with fine detail and drapery",
+  "realistic but slightly formal or posed figures",
+  "symbolic objects or attire indicating status"
+ ],
+ "1601-1650": [
+  "oil on canvas texture with visible brushstrokes",
+  "dark, dramatic use of light and shadow (chiaroscuro)",
+  "rich, deep colors with muted or earthy tones",
+  "religious, mythological, or portrait subject matter",
+  "ornate gilded frame",
+  "realistic, detailed rendering of figures and drapery",
+  "aged, cracked varnish or patina on the surface",
+  "soft, indirect lighting on subjects' faces"
+ ],
+ "1651-1700": [
+  "oil on canvas texture",
+  "dark, muted color palette with rich shadows (chiaroscuro)",
+  "baroque-style ornate frame",
+  "religious, mythological, or portrait subject matter",
+  "dramatic lighting and contrast",
+  "period clothing, wigs, or armor on subjects",
+  "visible brushstrokes",
+  "aged, yellowed varnish",
+  "classical or symmetrical composition"
+ ],
+ "1701-1750": [
+  "oil on canvas or wood panel",
+  "ornate gilded frame",
+  "rich, dark background tones",
+  "portraiture or religious/mythological subjects",
+  "powdered wigs and elaborate period costumes",
+  "soft, realistic lighting (chiaroscuro)",
+  "muted color palette with earthy tones",
+  "visible brushstrokes and fine detail",
+  "aged or cracked varnish (craquelure)",
+  "formal, posed compositions"
+ ],
+ "1751-1800": [
+  "oil-based pigments with visible brushstrokes",
+  "ornate, gilded wooden frame",
+  "muted, earthy color palette (browns, golds, deep reds)",
+  "classical or neoclassical subject matter (portraits, mythological scenes, pastoral landscapes)",
+  "formal, posed composition",
+  "dramatic use of light and shadow (chiaroscuro)",
+  "fine, detailed rendering of fabric, lace, and skin tones",
+  "aged or slightly yellowed varnish",
+  "signs of craquelure (fine cracks in the paint surface)",
+  "powdered wigs, period clothing, and aristocratic attire in figures"
+ ],
+ "1801-1850": [
+  "ornate gilded frame",
+  "oil on canvas texture with visible brushstrokes",
+  "muted or richly saturated color palette",
+  "romantic or neoclassical subject matter (portraits, landscapes, historical scenes)",
+  "soft, dramatic lighting with strong contrast",
+  "formal attire on subjects (empire waistlines, cravats, military uniforms)",
+  "signs of aging such as craquelure or yellowed varnish",
+  "balanced, classical composition"
+ ],
+ "1851-1900": [
+  "oil on canvas texture with visible brushstrokes",
+  "ornate wooden or gilded frame",
+  "muted, earthy, or academic color palette",
+  "realistic or impressionistic style",
+  "subjects such as portraits, landscapes, or historical scenes",
+  "signs of aging like cracks or yellowing varnish",
+  "signature and date in a corner",
+  "hung on a wall or displayed on an easel"
+ ]
+}

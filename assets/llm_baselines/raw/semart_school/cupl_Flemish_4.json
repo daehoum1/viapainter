@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of a Flemish school painting:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A quiet interior scene rendered with meticulous attention to light and domestic detail.\n\nFigures gathered in muted tones, typical of the Flemish genre tradition.\n\nThe composition reveals a rich interplay of shadow and warm candlelight.\n\nAn unnamed workshop piece reflecting the influence of the Antwerp school.\n\nPeasants at rest, captured with earthy realism and subtle humor.\n\nThe painting's varnish has darkened, obscuring some of its original vibrancy.\n\nA still life of fruit and pewter arranged with symbolic precision.\n\nAttributed tentatively to a follower of Pieter Bruegel the Elder.\n\nThe panel shows craquelure consistent with seventeenth-century oak supports.\n\nA tavern gathering rendered in the loose brushwork of the Baroque period.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 263,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1318,
+   "webSearchRequests": 0,
+   "costUSD": 0.0084342,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

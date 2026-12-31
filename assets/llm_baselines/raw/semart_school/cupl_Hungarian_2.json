@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "What does a Hungarian school painting look like?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A Hungarian school painting often shows folk-costumed children in a sunlit classroom with wooden desks and rustic decor.\n\nMany depict a stern teacher at a blackboard, framed by tall windows and simple whitewashed walls typical of village schools.\n\nThey frequently capture a rural Hungarian classroom scene, warm earthy tones, and students absorbed in reading or writing.\n\nExpect impressionistic brushstrokes portraying a countryside schoolhouse, national folk motifs, and soft natural lighting.\n\nSuch paintings may show children in traditional embroidered clothing gathered around a map of Hungary on the wall.\n\nThe style could reflect late 19th-century Hungarian genre painting, emphasizing everyday rural education and community life.\n\nSome depict outdoor lessons under trees near a village, with peasant attire and modest wooden benches.\n\nOthers show a crowded one-room schoolhouse with mismatched furniture, worn textbooks, and a wood-burning stove.\n\nA Hungarian school painting might feature muted colors, realistic detail, and a nostalgic, pastoral mood.\n\nIt could portray a religious or historical figure teaching, blending folk tradition with academic classroom imagery.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 396,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1316,
+   "webSearchRequests": 0,
+   "costUSD": 0.0097562,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

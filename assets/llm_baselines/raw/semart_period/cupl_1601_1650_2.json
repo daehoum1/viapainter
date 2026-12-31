@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "What does a painting from 1601 to 1650 look like?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Rich chiaroscuro contrasts dramatic light and shadow across richly textured, dark-toned Baroque canvases.\n\nDynamic diagonal compositions convey emotional intensity, often depicting religious or mythological subjects.\n\nDeep, warm color palettes dominate, with reds, browns, and golds creating a somber, theatrical mood.\n\nFigures appear in dramatic, twisting poses, capturing movement and heightened emotional expression.\n\nPortraits show meticulous detail in fabrics, lace, and jewelry, reflecting wealth and status.\n\nStill lifes feature symbolic objects like skulls, flowers, and fruit, hinting at mortality and vanity.\n\nReligious scenes emphasize spiritual ecstasy or suffering, rendered with intense realism and drama.\n\nGroup portraits, especially in the Dutch style, show lifelike, individualized faces within complex compositions.\n\nLandscapes remain rare but detailed, often serving as backdrops rather than central subjects.\n\nBrushwork is often smooth and blended, prioritizing realism over visible, expressive strokes.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 364,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.009452200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

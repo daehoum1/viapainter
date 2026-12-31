@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a painting from 1851 to 1900?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for Realist or early Impressionist brushwork, since this period bridges academic realism and the birth of Impressionism around the 1860s-70s.\nCheck for rich, dark varnished palettes typical of mid-century academic salon painting before Impressionist brightness took hold.\nNotice visible, loose brushstrokes and plein-air lighting effects if it resembles Monet, Renoir, or Pissarro's mature styles.\nLook for signs of Pre-Raphaelite detail and vivid color if the subject or style suggests English painting from the 1850s-60s.\nExamine canvas and stretcher construction, since machine-made stretchers became standard by mid-century, aiding date estimation.\nConsider photographic influence on composition, as photography's spread after 1850 changed how painters framed and cropped scenes.\nLook for Post-Impressionist traits like Van Gogh's expressive color or C\u00e9zanne's structured forms if dated near the 1880s-90s.\nCheck pigment analysis, since synthetic colors like cobalt violet and viridian became available only after mid-century.\nStudy costume and setting details depicted, as clothing styles shift distinctly across Victorian-era decades within this range.\nResearch provenance records and auction history, which often specify a documented creation date within this fifty-year span.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 424,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0100522,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

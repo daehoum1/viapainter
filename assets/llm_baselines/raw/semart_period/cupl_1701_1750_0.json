@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a painting from 1701 to 1750 looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A richly detailed portrait with powdered wigs, lace cuffs, and a dark, dignified background typical of Rococo elegance.\nA pastel-toned Rococo scene of aristocrats flirting amid gardens, swirling drapery, and ornate gilded frames.\nA dramatic Baroque religious scene with intense chiaroscuro lighting and swirling, emotional figures in motion.\nA grand history painting depicting mythological gods rendered with idealized anatomy and theatrical composition.\nA still life of fruit, flowers, and silver vessels arranged with meticulous realism and soft natural light.\nA pastoral landscape with shepherds, ruins, and golden atmospheric light in a classical Arcadian style.\nAn opulent court portrait showing a monarch in silk robes, jewels, and a richly patterned tapestry backdrop.\nA lively genre scene of tavern life or domestic chores painted with earthy tones and candid detail.\nA delicate miniature featuring soft brushwork, romantic themes, and playful cherubs against pale skies.\nA grand ceiling fresco bursting with clouds, angels, and dynamic perspective typical of late Baroque churches.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 394,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.0097602,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

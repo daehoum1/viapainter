@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a painting from 1801 to 1850 looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A richly varnished canvas glows with warm ochre and umber tones, depicting a solemn portrait framed in gilded shadow.\nThe scene captures a dramatic seascape, waves crashing beneath turbulent skies rendered in bold romantic brushstrokes.\nA pastoral landscape unfolds with soft, hazy light, grazing cattle, and distant hills touched by early industrial change.\nRich crimson drapery frames a historical battle scene, figures frozen mid-motion amid smoke and chaos.\nA tender domestic interior shows candlelit figures, delicate lace, and muted earth tones typical of the era.\nAn exotic Orientalist scene displays vivid color, ornate architecture, and figures in flowing, imagined costume.\nA moody Gothic ruin stands beneath a stormy sky, evoking melancholy and romantic fascination with decay.\nA finely detailed still life presents fruit, flowers, and silver vessels arranged with meticulous realism.\nA grand allegorical composition features mythological figures draped in classical robes amid golden light.\nA quiet river scene shows fishermen and cottages rendered with loose, atmospheric brushwork and soft naturalism.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 421,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.0100302,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 22,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+setting,backbone,seed,method,bacc
+semart-period,MetaCLIP,42,Ours,0.3856621843472847
+semart-period,MetaCLIP,42,CGPR,0.3063514624239381
+semart-period,MetaCLIP,42,ZLaP,0.3044921400537392
+semart-period,MetaCLIP,43,Ours,0.3802394600804389
+semart-period,MetaCLIP,43,CGPR,0.30582048810578
+semart-period,MetaCLIP,43,ZLaP,0.29979208412404024
+semart-period,MetaCLIP,44,Ours,0.38078209617165787
+semart-period,MetaCLIP,44,CGPR,0.30390356099845334
+semart-period,MetaCLIP,44,ZLaP,0.30068204986522235
+semart-period,MetaCLIP,45,Ours,0.3796973489254923
+semart-period,MetaCLIP,45,CGPR,0.310346932049194
+semart-period,MetaCLIP,45,ZLaP,0.309217599724233
+semart-period,MetaCLIP,46,Ours,0.37734815222437756
+semart-period,MetaCLIP,46,CGPR,0.3013213552284703
+semart-period,MetaCLIP,46,ZLaP,0.3173723608180203

@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a French school painting\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A row of children in blue smocks sit at wooden desks, quills in hand, beneath a tricolor flag.\n\nA sunlit classroom scene shows a stern teacher pointing at a chalkboard covered in cursive script.\n\nThe painting depicts a village schoolhouse with a fireplace warming barefoot students on a winter morning.\n\nChildren in aprons cluster around an open book while an elderly instructor gestures with a wooden pointer.\n\nA rustic interior reveals rows of pupils writing on slates, watched by a portrait of Marianne on the wall.\n\nThe artwork captures a nun-led lesson, with girls in white collars reciting from a shared primer.\n\nA boy stands nervously before the class, reciting a lesson while classmates watch from tiered benches.\n\nThe scene shows a crowded one-room school with a map of France pinned above the blackboard.\n\nSoft brushstrokes render a teacher leaning over a young student's shoulder, correcting handwriting by lamplight.\n\nA group of children share a laugh at recess in the schoolyard, framed by tall shuttered windows.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 352,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1317,
+   "webSearchRequests": 0,
+   "costUSD": 0.0093202,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

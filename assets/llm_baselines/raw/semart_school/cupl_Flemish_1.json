@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a Flemish school painting?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for tightly rendered oil glazes with luminous, jewel-like color built from thin translucent layers over a smooth panel ground.\n\nCheck for meticulous, almost microscopic detail in textiles, jewelry, and background landscapes visible through a window.\n\nNotice a preference for oak panel supports rather than canvas, common in 15th\u201317th century Flemish workshops.\n\nIdentify Northern realism: careful rendering of light, texture, and everyday domestic objects imbued with symbolic meaning.\n\nLook for a low, distant horizon with tiny background figures and hazy blue-green atmospheric perspective.\n\nExamine signatures, monograms, or guild marks, and cross-reference with known Antwerp or Bruges workshop records.\n\nNotice genre scenes of peasant life, taverns, or markets, especially if attributed to Bruegel's circle or followers.\n\nCheck for religious triptychs with donor portraits kneeling in side panels, a hallmark of Flemish altarpieces.\n\nLook for rich, saturated reds and blues achieved through layered glazing techniques typical of Van Eyck-era painters.\n\nConsult provenance records, dendrochronological panel dating, and infrared reflectography to confirm regional and period attribution.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 406,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1316,
+   "webSearchRequests": 0,
+   "costUSD": 0.009856199999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "paintings": 3546,
+ "creators_with_movement": 2864,
+ "creator_agree": 0.7384776536312849,
+ "dated": 3480,
+ "within_period": 0.9824712643678161,
+ "per_class_within_period": {
+  "High Renaissance": 0.9966386554621849,
+  "Mannerism": 0.9910179640718563,
+  "Baroque": 0.9784615384615385,
+  "Dutch Golden Age": 0.9974093264248705,
+  "Rococo": 0.9806763285024155,
+  "Neoclassicism": 0.9753694581280788,
+  "Romanticism": 0.9648648648648649,
+  "Realism": 0.9378238341968912,
+  "Impressionism": 0.9820627802690582,
+  "Post-Impressionism": 0.963302752293578,
+  "Art Nouveau": 0.9935897435897436
+ }
+}

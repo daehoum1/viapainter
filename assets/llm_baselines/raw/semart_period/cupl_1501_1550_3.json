@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a painting from 1501 to 1550\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A somber Venetian oil portrait from the 1530s shows a velvet-robed merchant with a jeweled ring resting on a marble ledge.\nA cracked tempera panel labeled circa 1510 depicts the Madonna and Child beneath a gold leaf halo in a Florentine workshop style.\nThe thumbnail reveals a Northern Renaissance altarpiece from 1545, its tiny figures rendered in meticulous oil detail against a walled city.\nA Mannerist canvas dated 1545 shows elongated saints twisting dramatically beneath a stormy painted sky.\nThe digitized fresco fragment, dated to 1525, portrays a biblical feast scene with faded ochre and blue pigments.\nA German engraving-style oil painting from 1520 depicts a stern nobleman in a fur-trimmed coat holding gloves.\nThe museum scan shows a 1540 Italian panel of a reclining nude goddess attended by cherubs in a wooded grove.\nA darkened Flemish triptych from 1505 illustrates the Last Judgment with crowded, tormented figures in vivid detail.\nThe online gallery image presents a 1550 court portrait of a young prince in ornate armor against a crimson curtain.\nA weathered devotional panel from 1515 shows Saint Jerome in his study, surrounded by books and a small skull.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 450,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1324,
+   "webSearchRequests": 0,
+   "costUSD": 0.0103282,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

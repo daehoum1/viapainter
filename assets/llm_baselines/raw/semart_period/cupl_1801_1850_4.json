@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of a painting from 1801 to 1850:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A romantic landscape painting depicting a stormy sea with ships battling turbulent waves under a dramatic sky.\nAn oil portrait of a distinguished gentleman in formal attire, seated against a dark, muted background.\nA pastoral countryside scene showing peasants harvesting wheat beneath a golden afternoon sun.\nA neoclassical composition portraying mythological figures draped in flowing robes amid ancient ruins.\nA still life arrangement featuring ripe fruit, wine, and porcelain on a richly textured tablecloth.\nAn equestrian portrait of a military officer astride a rearing horse on a battlefield.\nA serene view of a European village nestled among rolling hills and a winding river.\nA candlelit interior scene depicting a family gathered quietly around a wooden table.\nAn allegorical painting representing liberty, rendered with dramatic lighting and symbolic figures.\nA woodland scene with hunters and dogs pausing beneath tall, autumnal trees.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 327,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.0090902,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

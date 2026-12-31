@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of a German school painting:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A group of schoolchildren stands rigidly before their weathered building, awaiting the photographer's signal.\n\nThe dark academic robes of the instructors contrast sharply with the pale, curious faces of the students.\n\nSunlight filters through tall windows onto rows of wooden desks worn smooth by generations of restless hands.\n\nA stern-faced teacher points to a chalkboard filled with careful, looping German script.\n\nChildren in matching uniforms sit shoulder to shoulder, clutching slates and leather satchels.\n\nThe painting captures a quiet moment of discipline within the vaulted halls of a nineteenth-century schoolhouse.\n\nMuted earth tones dominate the canvas, lending the classroom scene a solemn, timeless atmosphere.\n\nA young boy stares directly outward, his expression caught between boredom and quiet defiance.\n\nRows of students bow their heads over open books, pens scratching softly in the hushed room.\n\nThe artist renders the school's brick facade with meticulous detail, framing the children beneath its imposing arches.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 339,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1315,
+   "webSearchRequests": 0,
+   "costUSD": 0.0091822,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

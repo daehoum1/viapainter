@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a painting from 1701 to 1750\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A richly dressed noblewoman in a powdered wig sits stiffly beside a marble column, her silk gown gleaming under soft chiaroscuro light.\n\nA pastoral scene shows shepherds reclining beneath gnarled oak trees while distant hills fade into a hazy golden atmosphere.\n\nAn allegorical ceiling fresco depicts cherubs and classical deities swirling amid billowing clouds and dramatic diagonal light.\n\nA Baroque still life presents overripe fruit, a cracked pomegranate, and a silver goblet arranged on a dark wooden table.\n\nA formal court portrait captures a bewigged aristocrat in a velvet coat, one hand resting on an ornate cane.\n\nA religious painting shows the Virgin Mary ascending amid radiant clouds, surrounded by adoring angels with outstretched wings.\n\nA naval battle scene depicts wooden ships firing cannons amid churning gray-green waves and thick plumes of smoke.\n\nA domestic interior painting shows a woman reading a letter by candlelight, her face illuminated in warm amber tones.\n\nAn equestrian portrait presents a general on a rearing horse, banners fluttering behind him on a smoke-filled battlefield.\n\nA garden scene shows aristocrats in pastel silks strolling among fountains, statues, and manicured hedges at dusk.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 448,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1324,
+   "webSearchRequests": 0,
+   "costUSD": 0.0103082,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

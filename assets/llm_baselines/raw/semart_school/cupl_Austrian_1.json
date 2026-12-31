@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify an Austrian school painting?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for muted, earthy palettes with strong tonal contrasts reminiscent of 19th-century Biedermeier and Romantic traditions.\nCheck for meticulous academic technique, often tied to the Vienna Academy of Fine Arts training methods.\nNotice landscape subjects featuring the Alps, Danube region, or Vienna Woods rendered with atmospheric realism.\nLook for genre scenes depicting Austrian peasant life, folk customs, or provincial towns with warm, nostalgic detail.\nExamine brushwork for Secessionist decorative flourishes if the piece dates to the Klimt-Schiele era around 1900.\nCheck signatures and inscriptions for German-language notations or Austrian place names like Salzburg or Graz.\nLook for gilded, ornamental framing typical of Viennese decorative arts workshops of the period.\nNotice elongated, expressive figures with psychological intensity, characteristic of Austrian Expressionism.\nExamine provenance records for ties to Viennese academies, guilds, or imperial court patronage.\nLook for symbolic, melancholic undertones blending realism with dreamlike allegory, a hallmark of Austrian fin-de-si\u00e8cle art.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 404,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1316,
+   "webSearchRequests": 0,
+   "costUSD": 0.0098362,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

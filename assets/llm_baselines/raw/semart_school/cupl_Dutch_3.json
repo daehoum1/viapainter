@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a Dutch school painting\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A 17th-century Dutch schoolroom scene shows a stern master instructing barefoot children seated on low wooden benches.\nThe painting depicts a dimly lit interior where a schoolmaster corrects a boy's slate while others whisper nearby.\nSoft daylight filters through leaded windows onto rows of children hunched over quills and parchment.\nA cluttered classroom scene captures a dozing pupil while the teacher raises a switch in mock warning.\nThe muted brown palette highlights a woman teaching young children letters beside a crackling hearth.\nIn the foreground, a boy is punished with a dunce cap while classmates snicker from their seats.\nThe composition centers on an elderly instructor pointing sternly at an open book before attentive students.\nA hazy, candlelit room shows children clustered around a table practicing handwriting under close supervision.\nThe scene depicts a chaotic classroom with paper airplanes, spilled ink, and an exasperated schoolmistress.\nA quiet corner of the painting reveals a young girl reciting from a hornbook while others await their turn.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 354,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0093522,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

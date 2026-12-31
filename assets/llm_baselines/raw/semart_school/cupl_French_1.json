@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a French school painting?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for characteristic French academic brushwork, refined color harmony, and elegant composition typical of Ecole de Paris traditions.\n\nCheck for a signature, monogram, or inscription in French, often on the reverse or lower corner of the canvas.\n\nExamine the stretcher bars and canvas weave, since French ateliers often used specific manufacturers like Lefranc or Bourgeois.\n\nCompare stylistic elements to known movements such as Barbizon, Impressionism, or Fauvism, which are distinctly French in origin.\n\nLook for gallery labels, auction stickers, or customs stamps from Paris dealers on the back of the frame.\n\nConsult period documentation, provenance records, or exhibition catalogs referencing French Salon exhibitions.\n\nNotice subject matter typical of French schools, like pastoral landscapes, Parisian street scenes, or academic nudes.\n\nAnalyze the palette for muted earth tones or soft pastels associated with French Impressionist and Post-Impressionist traditions.\n\nSeek expert authentication from a specialist in French art history or a recognized auction house department.\n\nStudy the frame style, since French frames often feature gilded rococo or Louis XV-style ornamentation.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 394,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1313,
+   "webSearchRequests": 0,
+   "costUSD": 0.009724199999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

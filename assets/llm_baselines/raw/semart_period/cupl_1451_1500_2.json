@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "What does a painting from 1451 to 1500 look like?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A painting from this period often shows serene Madonnas rendered in egg tempera with gold leaf backgrounds and precise linear detail.\n\nIt might depict a mythological scene like Botticelli's figures, with flowing drapery and idealized, elongated forms.\n\nNorthern European panels from this era feature meticulous oil-painted textures, hidden symbolism, and richly detailed interior settings.\n\nThe composition likely employs newly mastered linear perspective, creating convincing architectural spaces and receding backgrounds.\n\nPortraits typically present sitters in profile or three-quarter view against dark or landscape backgrounds, rendered with restrained realism.\n\nReligious altarpieces from this time combine narrative clarity with balanced, harmonious arrangements of saints and biblical figures.\n\nThe palette often includes deep blues from lapis lazuli, warm earth tones, and touches of gilding for divine emphasis.\n\nAnatomical studies influenced by humanism appear in muscular, naturalistic figures inspired by classical sculpture.\n\nFresco cycles from this period display grand narrative scenes with careful attention to spatial depth and human emotion.\n\nOverall, the work blends late Gothic decorative elements with emerging Renaissance ideals of proportion, realism, and rational space.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 543,
+   "outputTokens": 417,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.005256,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

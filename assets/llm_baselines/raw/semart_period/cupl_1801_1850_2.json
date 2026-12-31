@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "What does a painting from 1801 to 1850 look like?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Rich, dark, glossy oil colors with dramatic light and shadow define much of the Romantic era's canvases.\n\nLandscapes often feature turbulent skies, sublime mountains, and tiny human figures dwarfed by nature's power.\n\nPortraits show meticulous realism, formal poses, and elegant period costume rendered in smooth brushwork.\n\nNapoleonic and historical scenes burst with heroic energy, swirling movement, and intense emotional drama.\n\nNeoclassical works retain crisp linear outlines, balanced compositions, and idealized, statuesque figures.\n\nWarm golden or muted earthy palettes dominate, often layered with heavy varnish giving an aged glow.\n\nExotic and Orientalist subjects appear with vivid color, ornate detail, and imaginative, dreamlike settings.\n\nGenre scenes of everyday rural or domestic life are painted with tender sentimentality and soft lighting.\n\nBrushwork remains highly refined and blended, with barely visible strokes creating polished surfaces.\n\nReligious and mythological themes are rendered with theatrical composition, deep symbolism, and emotional intensity.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 378,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0095922,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

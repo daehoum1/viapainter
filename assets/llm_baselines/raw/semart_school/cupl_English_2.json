@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "What does an English school painting look like?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A muted rural landscape with grazing cattle, soft golden light, and a distant church spire.\n\nA stormy seascape with tossing waves, dramatic clouds, and a small fishing vessel struggling ashore.\n\nA grand aristocratic portrait showing a stiff pose, powdered wig, and richly detailed silk clothing.\n\nA hunting scene with galloping horses, eager hounds, and gentlemen in red coats crossing open fields.\n\nA serene countryside view featuring rolling hills, grazing sheep, and a weathered stone cottage.\n\nA moody woodland scene with tall trees, dappled sunlight, and a narrow winding dirt path.\n\nA naval battle painting with billowing smoke, tall-masted ships, and choppy gray-green water.\n\nA formal garden scene with manicured hedges, classical statues, and elegantly dressed strolling figures.\n\nA misty harbor view with anchored ships, gulls overhead, and fishermen unloading their catch.\n\nA pastoral farm scene with haystacks, laboring workers, and a warm hazy summer afternoon glow.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 358,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1312,
+   "webSearchRequests": 0,
+   "costUSD": 0.009360199999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

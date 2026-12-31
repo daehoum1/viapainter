@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of a painting from 1601 to 1650:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A dimly lit portrait of a nobleman in a starched ruff collar, painted with rich chiaroscuro shadows.\n\nA Baroque still life featuring overripe fruit, a silver goblet, and a half-peeled lemon on a dark table.\n\nAn oil painting depicting a biblical scene with dramatic light streaming across weeping figures.\n\nA seated woman in a velvet gown, her pale skin luminous against a shadowy background.\n\nA mythological scene showing cherubs and a reclining goddess draped in flowing fabric.\n\nA group portrait of merchants gathered around a table, rendered in muted earthen tones.\n\nA religious altarpiece depicting saints ascending toward a burst of golden heavenly light.\n\nA hunting scene with hounds, a fallen stag, and huntsmen dressed in seventeenth-century attire.\n\nA vanitas painting featuring a skull, an hourglass, and a guttering candle on worn wood.\n\nA dramatic depiction of soldiers in armor clashing beneath a stormy, turbulent sky.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 344,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.0092602,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

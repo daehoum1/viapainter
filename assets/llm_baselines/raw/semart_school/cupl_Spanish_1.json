@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a Spanish school painting?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for dark, dramatic chiaroscuro lighting influenced by Caravaggio and Italian tenebrism.\n\nNotice intense religious fervor and mysticism, often depicting saints, martyrs, or ascetic figures.\n\nCheck for a somber, restrained color palette dominated by browns, blacks, and earthy tones.\n\nObserve a strong emphasis on naturalism and unidealized, almost brutal realism in figures and faces.\n\nLook for stark contrasts between light and shadow that heighten emotional and spiritual intensity.\n\nIdentify Baroque compositions with monumental, sculptural figures set against plain dark backgrounds.\n\nSearch for themes tied to Counter-Reformation Catholicism, such as visions, penitence, or martyrdom.\n\nNote the influence of masters like Zurbar\u00e1n, Ribera, Vel\u00e1zquez, Murillo, or Goya in style and subject.\n\nExamine still-life or bodeg\u00f3n elements rendered with austere simplicity and meticulous detail.\n\nLook for signatures, provincial workshop marks, or archival records linking the work to Spanish regional schools.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 362,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1316,
+   "webSearchRequests": 0,
+   "costUSD": 0.0094162,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

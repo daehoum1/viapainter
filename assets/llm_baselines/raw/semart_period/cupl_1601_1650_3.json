@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of a painting from 1601 to 1650\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Caravaggio's \"The Denial of Saint Peter\" shows dramatic chiaroscuro lighting illuminating three figures in a tense nighttime confrontation.\n\nArtemisia Gentileschi's \"Judith Slaying Holofernes\" depicts a violent biblical scene rendered with intense realism and dark tenebrism.\n\nDiego Vel\u00e1zquez's \"Las Meninas\" portrays the Spanish royal court with masterful use of perspective, light, and mirror reflection.\n\nRembrandt's \"The Night Watch\" captures a militia company in motion, bathed in golden light against deep shadow.\n\nNicolas Poussin's classical landscape painting features idealized figures amid ruins, framed by balanced, harmonious composition.\n\nAnthony van Dyck's aristocratic portrait shows a nobleman in elegant silk attire, rendered with refined brushwork and dignity.\n\nPeter Paul Rubens' mythological scene bursts with dynamic movement, voluptuous figures, and rich Baroque coloration.\n\nFrans Hals' \"The Laughing Cavalier\" presents a jovial mustached man with loose, energetic brushstrokes and intricate lace details.\n\nGeorges de La Tour's candlelit interior scene uses a single flame to create striking contrasts of warm light and shadow.\n\nGuido Reni's religious altarpiece depicts saints ascending toward heaven, painted with soft pastel tones and graceful idealism.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 547,
+   "outputTokens": 482,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.005913999999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

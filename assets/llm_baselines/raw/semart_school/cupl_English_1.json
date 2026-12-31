@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify an English school painting?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for a restrained, cool palette dominated by greens, greys, and silvery light typical of English landscape traditions.\n\nCheck for reserved, understated brushwork rather than the bravura strokes common in French or Italian schools.\n\nExamine the subject matter for country houses, parkland, horses, or genteel portraiture reflecting English aristocratic taste.\n\nNotice a preference for naturalistic, atmospheric skies influenced by artists like Constable and Gainsborough.\n\nLook at the composition for a topographical accuracy suggesting influence from English map-making and estate documentation traditions.\n\nIdentify a muted, tonal harmony rather than the vivid saturation favored by continental European schools.\n\nCheck for conversation-piece portrait formats showing families in domestic or outdoor settings, distinctly English in origin.\n\nLook for watercolor techniques, since English artists pioneered and favored this medium for landscape work.\n\nExamine brushwork and glazing methods for links to the Royal Academy's teaching traditions established in the eighteenth century.\n\nConsult provenance records and auction house attributions, since documented ownership history often confirms English school origin.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 536,
+   "outputTokens": 369,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.004762000000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "dataset": "mp100k",
+ "dataset_artists": 1731,
+ "artists_resolved": 1682,
+ "kb_entities": 3899,
+ "removed_by_qid": 875,
+ "removed_by_string_only": 9,
+ "kb_after_entity_removal": 3015,
+ "residual_exact": 0,
+ "residual_tokens": 7,
+ "residual_initial": 34,
+ "residual_contain": 23,
+ "residual_fuzzy": 21,
+ "residual_surname": 259,
+ "kb_after_lexical": 2949,
+ "kb_after_surname": 2729
+}

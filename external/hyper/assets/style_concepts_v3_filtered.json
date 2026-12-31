@@ -1,0 +1,72 @@
+{
+  "Abstract Expressionism": [
+    "Willem de Kooning's slashing strokes",
+    "Jackson Pollock's drip technique",
+    "gestural, energetic brushstrokes",
+    "muted earth tones with bursts of color",
+    "spontaneous drips and splatters"
+  ],
+  "Art Nouveau Modern": [
+    "Alphonse Mucha's poster illustrations",
+    "nature-inspired stained glass aesthetics"
+  ],
+  "Baroque": [
+    "ornate, grandiose scale",
+    "dramatic chiaroscuro lighting"
+  ],
+  "Cubism": [
+    "Georges Braque's collage elements"
+  ],
+  "Expressionism": [
+    "Edvard Munch's anguished figures",
+    "raw emotional brushwork",
+    "distorted, exaggerated forms"
+  ],
+  "Impressionism": [
+    "Claude Monet's water lily series",
+    "shimmering reflections on water"
+  ],
+  "Italian Renaissance": [
+    "Leonardo da Vinci's sfumato technique"
+  ],
+  "Minimalism": [
+    "Donald Judd's industrial materials",
+    "large empty negative space",
+    "flat, unmodulated color fields",
+    "monochrome or limited palette",
+    "serial, modular arrangements"
+  ],
+  "Northern Renaissance": [
+    "Albrecht Durer's engraving precision",
+    "Jan van Eyck's realism"
+  ],
+  "Pointillism": [
+    "Georges Seurat's dot technique",
+    "stippled, granular texture",
+    "Paul Signac's harbor scenes"
+  ],
+  "Pop Art": [
+    "Roy Lichtenstein's bold outlines",
+    "Andy Warhol's repeated silkscreen imagery",
+    "comic-strip Ben-Day dots",
+    "bright saturated primary colors"
+  ],
+  "Post Impressionism": [
+    "Vincent van Gogh's swirling impasto"
+  ],
+  "Realism": [
+    "precise, detailed rendering",
+    "rejection of romantic idealization",
+    "careful attention to texture and material"
+  ],
+  "Rococo": [
+    "Jean-Honore Fragonard's frivolous scenes"
+  ],
+  "Symbolism": [
+    "occult and spiritual themes",
+    "ambiguous, suggestive iconography",
+    "allegorical and mystical subjects",
+    "dreamlike, mysterious imagery",
+    "femme fatale iconography"
+  ]
+}

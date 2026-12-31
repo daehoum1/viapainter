@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of a painting from 1751 to 1800:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A portrait of a nobleman in a powdered wig, seated against a dark background, oil on canvas.\nA pastoral landscape with shepherds and grazing sheep beneath a golden evening sky, oil on canvas.\nStill life with fruit, a silver goblet, and a bouquet of flowers arranged on a wooden table.\nA rococo scene of aristocrats picnicking in a lush garden, painted in soft pastel tones.\nPortrait of a young woman in a silk gown adorned with lace and pearls, three-quarter view.\nAn allegorical painting depicting classical figures amid clouds and drapery, oil on canvas.\nA naval battle scene with tall ships and cannon smoke rendered in dramatic detail.\nA domestic interior showing a family gathered around a table by candlelight.\nAn equestrian portrait of a military officer astride a rearing horse on a battlefield.\nA mythological scene of nymphs bathing in a forest grotto, painted in the rococo style.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 326,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.0090802,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

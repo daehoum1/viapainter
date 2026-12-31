@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a painting from 1551 to 1600 looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A richly modeled Mannerist portrait with elongated figures, cool enamel-like flesh tones, and elaborate courtly costume.\n\nA dark, dramatically lit religious scene showing early tenebrism with warm ochre and umber shadows.\n\nA Venetian composition glowing with saturated reds and golds, loose brushwork, and atmospheric perspective.\n\nA crowded allegorical scene with twisting, serpentine poses and artificially vivid, almost acidic color contrasts.\n\nA Northern European genre panel with meticulous detail, muted earth tones, and moralizing symbolic objects.\n\nA formal royal portrait with stiff posture, black silk garments, and a stark, shadowless background.\n\nA biblical narrative rendered with theatrical gestures, crowded compositions, and exaggerated musculature.\n\nA serene landscape with layered blue-green distances, tiny figures, and a hazy golden horizon.\n\nA still life-like corner within a larger scene, showing meticulous textile folds and glinting metallic highlights.\n\nAn altarpiece with gilded framing, luminous saints, and softly blended sfumato transitions between light and shadow.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 378,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.0096002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

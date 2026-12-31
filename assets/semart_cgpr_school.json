@@ -1,0 +1,200 @@
+{
+ "prompt": "Style: \"{display_name}\"\n\nList 10 to 12 short visual concept phrases (3-6 words each) that describe how a\nviewer could visually recognize a painting in this style, WITHOUT naming the\nstyle itself. Cover a mix of:\n- brushwork / paint application technique\n- color palette / use of light\n- composition / form / spatial treatment\n- recurring subject matter or motifs\n- 1-2 representative artists or landmark works associated with the style\n  (named explicitly)\n\nDo not include the style name or a direct synonym of it in any phrase.\nOutput ONLY a JSON array of strings, nothing else.",
+ "display": {
+  "Italian": "Italian school",
+  "Dutch": "Dutch school",
+  "French": "French school",
+  "Flemish": "Flemish school",
+  "German": "German school",
+  "Spanish": "Spanish school",
+  "English": "English school",
+  "Netherlandish": "Netherlandish school",
+  "Austrian": "Austrian school",
+  "Hungarian": "Hungarian school"
+ },
+ "raw": {
+  "Italian": [
+   "soft sfumato blended shadows",
+   "linear perspective vanishing point",
+   "warm golden atmospheric light",
+   "idealized balanced human proportions",
+   "pyramidal composition of figures",
+   "Madonna and Child motif",
+   "classical architecture and columns",
+   "rich ultramarine and red pigments",
+   "smooth invisible brushstrokes",
+   "Leonardo da Vinci's Mona Lisa",
+   "Raphael's harmonious figure groupings",
+   "religious and mythological narrative scenes"
+  ],
+  "Dutch": [
+   "subtle tonal gradations of light",
+   "meticulous fine detailed brushwork",
+   "muted earthy color palette",
+   "dramatic chiaroscuro interior lighting",
+   "quiet domestic interior scenes",
+   "still life with food and objects",
+   "tranquil canal and landscape views",
+   "candid genre scenes of daily life",
+   "group portraits of guild members",
+   "Vermeer's luminous window light",
+   "Rembrandt's shadowed expressive portraits",
+   "balanced symmetrical spatial arrangement"
+  ],
+  "French": [
+   "Smooth polished brushwork with blended edges",
+   "Soft diffused lighting with pastel undertones",
+   "Balanced symmetrical compositions with classical framing",
+   "Idealized figures draped in flowing fabric",
+   "Pastoral garden scenes with courtly figures",
+   "Mythological and historical narrative subjects",
+   "Delicate rendering of lace, silk, and skin",
+   "Warm golden light evoking salon interiors",
+   "Elegant gestures and refined courtly poses",
+   "Jacques-Louis David's Oath of the Horatii",
+   "Jean-Honoré Fragonard's swing in a garden",
+   "Crisp linear contours with restrained color harmony"
+  ],
+  "Flemish": [
+   "minute oil glazes on panel",
+   "near-invisible smooth brushstrokes",
+   "rich jewel-toned color saturation",
+   "soft raking light from windows",
+   "meticulous textile and fur detail",
+   "symbolic domestic interior scenes",
+   "hidden religious symbolism in objects",
+   "linear perspective through open doorways",
+   "detailed landscape glimpsed through windows",
+   "Jan van Eyck's Arnolfini Portrait",
+   "Rogier van der Weyden's Descent from the Cross",
+   "polished mirror and reflective surfaces"
+  ],
+  "German": [
+   "meticulous linear outlines and fine detail",
+   "sharp, crisp edges with minimal blur",
+   "cool, muted palette with pale skies",
+   "dramatic contrast between light and shadow",
+   "dense forests and solitary wanderers",
+   "symbolic, melancholic atmosphere in landscapes",
+   "tightly controlled, almost engraving-like brushwork",
+   "figures dwarfed by vast natural scenery",
+   "precise anatomical rendering of hands and faces",
+   "moral or allegorical undertones in scenes",
+   "Albrecht Dürer's engraved portrait precision",
+   "Caspar David Friedrich's misty mountain vistas"
+  ],
+  "Spanish": [
+   "stark tenebrism with deep shadows",
+   "dramatic single-source lighting effects",
+   "somber earthy color palette",
+   "thick impasto brushwork on textures",
+   "austere dark neutral backgrounds",
+   "intense religious mysticism and devotion",
+   "realistic depiction of humble subjects",
+   "still life bodegones with simple objects",
+   "psychological intensity in portraiture",
+   "Diego Velázquez's Las Meninas composition",
+   "Francisco de Zurbarán's monastic figures",
+   "coarse textured canvas visible beneath paint"
+  ],
+  "English": [
+   "Soft feathery brushstrokes on fabric",
+   "Pastoral greens with silvery light",
+   "Elegant full-length aristocratic portraits",
+   "Rolling countryside with grazing livestock",
+   "Loose atmospheric cloud studies",
+   "Formal pose against classical columns",
+   "Thomas Gainsborough's shimmering silk gowns",
+   "John Constable's cloud-filled skies",
+   "Turner-esque golden hazy horizons",
+   "Dappled light through parkland trees",
+   "Restrained elegant color harmonies",
+   "Country estates and rural cottages"
+  ],
+  "Netherlandish": [
+   "minute oil glazes on wood panels",
+   "jewel-like saturated color accents",
+   "meticulous rendering of tiny details",
+   "soft diffused interior light sources",
+   "linear perspective with deep recession",
+   "crowded domestic interior scenes",
+   "symbolic everyday objects and still life",
+   "crisp edges and smooth finish",
+   "religious triptychs with donor portraits",
+   "Jan van Eyck's Arnolfini Portrait",
+   "Hieronymus Bosch fantastical creatures",
+   "small-scale intimate panel paintings"
+  ],
+  "Austrian": [
+   "Shimmering gold leaf surfaces",
+   "Flattened decorative ornamental patterning",
+   "Sinuous elongated linear contours",
+   "Byzantine mosaic-inspired textures",
+   "Symbolist embracing female figures",
+   "Rich jewel-toned color accents",
+   "Nervous angular distorted anatomy",
+   "Dense allegorical figural compositions",
+   "Spiral and geometric motif borders",
+   "Gustav Klimt's golden embrace scenes",
+   "Egon Schiele's raw expressive figures",
+   "Dreamlike eroticized intimate portraiture"
+  ],
+  "Hungarian": [
+   "Thick impasto dark brown shadows",
+   "Dramatic chiaroscuro peasant interiors",
+   "Loose plein-air broken brushstrokes",
+   "Sunlit forest and meadow scenes",
+   "Earthy ochre and burnt sienna tones",
+   "Rustic village life and markets",
+   "Mihály Munkácsy's somber genre scenes",
+   "Nagybánya colony outdoor light studies",
+   "Pointillist dabs of warm color",
+   "Flattened decorative pattern surfaces",
+   "József Rippl-Rónai's intimate domestic scenes",
+   "Puszta landscapes with grazing cattle"
+  ]
+ },
+ "filtered": {
+  "Italian": [
+   "Madonna and Child motif",
+   "Leonardo da Vinci's Mona Lisa"
+  ],
+  "Dutch": [
+   "Rembrandt's shadowed expressive portraits"
+  ],
+  "French": [
+   "Jacques-Louis David's Oath of the Horatii",
+   "Jean-Honoré Fragonard's swing in a garden",
+   "Crisp linear contours with restrained color harmony"
+  ],
+  "Flemish": [
+   "Rogier van der Weyden's Descent from the Cross"
+  ],
+  "German": [
+   "Caspar David Friedrich's misty mountain vistas"
+  ],
+  "Spanish": [
+   "still life bodegones with simple objects"
+  ],
+  "English": [
+   "Pastoral greens with silvery light",
+   "Elegant full-length aristocratic portraits",
+   "Rolling countryside with grazing livestock",
+   "Loose atmospheric cloud studies",
+   "Turner-esque golden hazy horizons",
+   "Dappled light through parkland trees",
+   "Restrained elegant color harmonies",
+   "Country estates and rural cottages"
+  ],
+  "Netherlandish": [
+   "Jan van Eyck's Arnolfini Portrait"
+  ],
+  "Austrian": [
+   "Gustav Klimt's golden embrace scenes"
+  ],
+  "Hungarian": [
+   "Nagybánya colony outdoor light studies",
+   "Puszta landscapes with grazing cattle"
+  ]
+ }
+}

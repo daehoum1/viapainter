@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe an image from the internet of an Austrian school painting\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A faded sepia photograph shows rows of uniformed schoolchildren standing stiffly before an ornate Habsburg-era schoolhouse facade.\n\nThe painting depicts a modest Austrian classroom with wooden desks, a chalkboard, and a portrait of the emperor hanging on the wall.\n\nA watercolor sketch captures children in traditional dirndls and lederhosen gathered outside an Alpine village school.\n\nThe artwork shows a stern teacher in dark robes lecturing students seated at long wooden benches in a dim room.\n\nA vintage illustration portrays snow-capped mountains visible through tall windows of a rustic Tyrolean schoolhouse.\n\nThe image reveals cracked oil paint depicting a nineteenth-century Vienna schoolroom filled with attentive, well-dressed pupils.\n\nA muted color plate shows barefoot village children clutching slates while walking toward a small stone schoolhouse.\n\nThe composition centers on an elderly schoolmaster holding a wooden pointer beside a large map of the Austrian Empire.\n\nA softly lit painting captures golden afternoon sunlight streaming across rows of children bent over handwriting exercises.\n\nThe artwork depicts a cheerful outdoor scene of students playing in a cobblestone courtyard beside their Baroque-style school building.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 434,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0101522,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

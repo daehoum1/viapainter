@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a painting from 1851 to 1900 looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A canvas rendered in rich, layered oil glazes with dramatic chiaroscuro emphasizing a romantic or historical narrative scene.\nA muted, earthy palette of browns and greens depicts rural laborers with dignified, naturalistic realism.\nLoose, visible brushstrokes capture fleeting outdoor light on a garden or riverside scene in vibrant, unblended color.\nA formal portrait shows a wealthy sitter in dark, ornate attire against a somber, shadowed studio background.\nSoft focus and hazy atmospheric perspective render a coastal or misty landscape in delicate silvery tones.\nIdealized classical figures in flowing drapery occupy a symmetrical composition rendered with polished academic precision.\nThick impasto strokes build a bustling urban street or caf\u00e9 scene bathed in artificial gaslight glow.\nA quiet domestic interior shows a woman in modest dress absorbed in needlework or reading by a window.\nExotic Orientalist details\u2014tiled patterns, robes, and sunlit courtyards\u2014fill an intricately detailed genre scene.\nSomber battlefield or historical drama unfolds across a large canvas with heroic figures and turbulent, smoky skies.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 406,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.0098802,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "What does a painting from 1501 to 1550 look like?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A High Renaissance work marked by balanced composition, soft sfumato shading, and idealized human figures.\n\nRich oil glazes create luminous, jewel-toned colors typical of Venetian painters like Titian.\n\nReligious subjects dominate, often depicting Madonnas, saints, or biblical scenes with serene expressions.\n\nLinear perspective creates convincing depth, with figures arranged in harmonious pyramidal or triangular groupings.\n\nPortraits show meticulous attention to fabric texture, jewelry, and facial detail against dark, neutral backgrounds.\n\nNorthern European works, like those by D\u00fcrer, display intricate detail and symbolic still-life elements.\n\nMythological themes appear more frequently, celebrating classical antiquity with nude or semi-nude figures.\n\nChiaroscuro techniques emphasize dramatic contrasts between light and shadow to model three-dimensional form.\n\nFrescoes on church ceilings and walls showcase monumental scale, as seen in Michelangelo's Sistine Chapel.\n\nMannerist tendencies begin emerging, with elongated proportions and slightly artificial, twisting poses.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 380,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.009612200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

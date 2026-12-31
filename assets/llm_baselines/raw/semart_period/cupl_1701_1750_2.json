@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "What does a painting from 1701 to 1750 look like?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A Rococo scene of pastel colors, ornate curves, and playful aristocratic leisure, often painted by Watteau or Boucher.\nA Baroque portrait with dramatic chiaroscuro lighting, rich velvet fabrics, and a formally posed noble subject.\nA still life of fruit, flowers, and silverware rendered with meticulous realism and soft, glowing light.\nA grand historical or mythological scene filled with dynamic figures, swirling drapery, and heroic gestures.\nA pastoral landscape depicting idyllic countryside life with shepherds, grazing animals, and golden light.\nAn intimate genre scene showing everyday domestic life, often in a warmly lit interior with muted tones.\nA religious altarpiece with saints and angels rendered in luminous colors and idealized, graceful poses.\nA courtly group portrait featuring elegant costumes, powdered wigs, and an atmosphere of refined leisure.\nA whimsical f\u00eate galante depicting aristocrats flirting and dancing in a lush, dreamlike garden setting.\nA finely detailed animal or hunting scene capturing texture and movement with delicate brushwork.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 386,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0096722,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

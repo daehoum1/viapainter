@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of a painting from 1351 to 1400:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A gilded panel painting from the late medieval period, showing a saint surrounded by ornate tracery.\n\nA tempera and gold leaf altarpiece fragment depicting the Madonna and Child, likely from Northern Italy.\n\nA weathered fresco detail portraying religious figures in flowing robes against a faded blue background.\n\nA devotional triptych panel illustrating scenes from the life of Christ, rendered in vivid pigments.\n\nA late 14th-century manuscript illumination showing courtly figures in elaborate medieval dress.\n\nAn anonymous artist's depiction of the Crucifixion, characterized by elongated figures and Gothic linearity.\n\nA wooden panel painting with cracked varnish, showing angels attending a heavenly scene.\n\nA richly detailed altar piece featuring saints with golden halos against a patterned backdrop.\n\nA medieval tempera work illustrating a biblical narrative with stylized architectural elements.\n\nA faded devotional image of the Virgin enthroned, surrounded by attendant figures in period costume.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 341,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1322,
+   "webSearchRequests": 0,
+   "costUSD": 0.009230200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

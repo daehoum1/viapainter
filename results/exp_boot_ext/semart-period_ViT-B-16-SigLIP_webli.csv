@@ -1,0 +1,3 @@
+setting,backbone,baseline,role,mean,lo,hi,p_gt0
+semart-period,SigLIP,CGPR,CGPR,12.1117882140131,10.329102802280483,13.877515899649199,1.0
+semart-period,SigLIP,ZLaP,strongest,9.910897434197366,8.428105722987624,11.419858237952509,1.0

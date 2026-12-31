@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "A caption of an image of a Spanish school painting:\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A group of children pose stiffly in a sunlit classroom, brushstrokes softening their uniforms into warm ochre tones.\nThe painting captures a quiet courtyard where nuns guide young students beneath arched stone doorways.\nMuted earth tones dominate the canvas, evoking the humble atmosphere of a rural Spanish schoolhouse.\nA teacher stands before a chalkboard, her dark habit contrasting sharply with the pale light of the room.\nBarefoot children cluster around a wooden table, their faces rendered with careful, tender realism.\nThe scene depicts an austere classroom interior, sunlight streaming through a single high window.\nRows of desks recede into shadow, drawing the eye toward a solitary figure reading aloud.\nThe artist's loose brushwork suggests movement among the pupils despite their otherwise formal poses.\nA rustic schoolroom scene unfolds, blending everyday domesticity with quiet Catholic devotion.\nChildren in simple smocks study intently, their expressions caught between curiosity and obedience.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 350,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1318,
+   "webSearchRequests": 0,
+   "costUSD": 0.0093042,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

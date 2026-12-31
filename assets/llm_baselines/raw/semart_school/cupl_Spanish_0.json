@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "Describe what a Spanish school painting looks like\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A Spanish school painting often features dramatic chiaroscuro with deep shadows and a single strong light source illuminating the subject.\n\nIt typically depicts intensely realistic, almost sculptural figures rendered with somber, earthy color palettes.\n\nReligious themes dominate, showing saints, martyrs, or biblical scenes with raw emotional intensity and spiritual gravity.\n\nThe brushwork tends to be loose yet confident, prioritizing psychological depth over polished refinement.\n\nDark, muted backgrounds contrast sharply with luminous flesh tones, drawing focus to the human figure.\n\nStill lifes, or bodegones, present humble objects like food and vessels with austere, meditative precision.\n\nPortraits convey stern dignity, often rendered in black and somber attire against neutral backdrops.\n\nCompositions favor austere simplicity, avoiding excessive ornamentation in favor of emotional and spiritual weight.\n\nTextures are meticulously detailed, especially fabrics, skin, and metal, rendered with tactile realism.\n\nOverall, the style blends Italian naturalism with Spanish austerity, producing works of solemn intensity and devotional power.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 385,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1317,
+   "webSearchRequests": 0,
+   "costUSD": 0.009650200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

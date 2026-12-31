@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "How can you identify a painting from 1651 to 1700?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "Look for chiaroscuro lighting and rich Baroque drama typical of mid-17th-century European painting.\n\nCheck for a signature or inscribed date directly on the canvas surface.\n\nExamine pigments for materials like smalt or lead-tin yellow common to that period.\n\nAnalyze canvas weave and stretcher construction consistent with 1650s\u20131690s workshop practices.\n\nConsult provenance records, inventories, or auction catalogs documenting the work's early ownership history.\n\nCompare brushwork and composition to dated works by known artists active in that era.\n\nLook at costume, hairstyles, and fashion details depicted, which changed distinctly by decade.\n\nUse dendrochronology on wooden panels or infrared imaging to reveal underdrawings typical of the period.\n\nCheck for craquelure patterns and varnish aging consistent with roughly 350 years of natural deterioration.\n\nResearch the depicted subject matter, such as historical events or figures, for chronological clues.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 314,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0089522,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}

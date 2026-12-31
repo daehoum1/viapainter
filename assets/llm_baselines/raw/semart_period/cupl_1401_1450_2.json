@@ -1,0 +1,21 @@
+{
+ "system": "Complete the text the user provides. Output only the continuation, nothing else.",
+ "prompt": "What does a painting from 1401 to 1450 look like?\n\nGive 10 different independent responses to the text above, each a single sentence of at most 50 tokens, one per line, with no numbering.",
+ "result": "A painting from this period often shows tempera on wood panel with gold leaf backgrounds and religious iconography.\n\nEarly Renaissance works display emerging linear perspective, giving scenes a new sense of architectural depth.\n\nFigures tend to appear somewhat stiff and elongated, though increasingly modeled with soft light and shadow.\n\nMany pieces depict Madonna and Child compositions framed by ornate gilded, pointed-arch altarpiece structures.\n\nColors are typically rich and jewel-toned, using expensive pigments like ultramarine blue derived from lapis lazuli.\n\nFlemish paintings from this era show meticulous oil-based detail, capturing fabric textures and light with striking realism.\n\nCompositions often blend flattened medieval symbolism with new naturalistic attempts at three-dimensional spatial arrangement.\n\nPortraits from this period usually show subjects in profile, dressed in rich fabrics against dark or patterned backgrounds.\n\nBiblical narrative scenes frequently include multiple figures, saints, and detailed architectural or landscape backdrops.\n\nOverall, the artwork balances lingering Gothic ornamentation with pioneering Renaissance techniques in realism and proportion.",
+ "modelUsage": {
+  "claude-sonnet-5": {
+   "inputTokens": 2,
+   "outputTokens": 402,
+   "cacheReadInputTokens": 2641,
+   "cacheCreationInputTokens": 1320,
+   "webSearchRequests": 0,
+   "costUSD": 0.0098322,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ }
+}
